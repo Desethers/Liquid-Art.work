@@ -439,7 +439,17 @@ export function GlideHero({
       }`}
     >
       <div className="mx-auto flex max-w-6xl flex-col items-center pt-12 text-center md:pt-20">
-        <h1 className="m-0 mx-auto max-w-5xl text-balance font-display text-[clamp(30px,9vw,44px)] font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] md:text-[68px]">
+        {/* FR phones: lines break only at the <br>s, so an object opening its
+            slot widens its own line instead of pushing words (or the final
+            period) onto a new one. One object shows at a time, so the widest
+            line, "ce qui ne se vend pas", fits down to a 300px-wide screen. */}
+        <h1
+          className={`m-0 mx-auto max-w-5xl font-display font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] md:text-[68px] ${
+            fr
+              ? "whitespace-nowrap text-[clamp(28px,9vw,44px)] md:whitespace-normal md:text-balance"
+              : "text-balance text-[clamp(30px,9vw,44px)]"
+          }`}
+        >
           {fr ? (
             <>
               <span className="hero-reveal hero-d-1 md:block lg:whitespace-nowrap">
