@@ -86,12 +86,12 @@ export type DemoCaseCopy = {
   more: string;
 };
 
-/** The demo case in one card: Marie asks, Good Artworks prepares the reply, a person reviews and sends. */
+/** The demo case in one card: Marie asks, Liquid Artwork prepares the reply, a person reviews and sends. */
 export const DEMO_CASE_EN: DemoCaseCopy = {
   channel: "WhatsApp",
   who: "Marie Beaumont",
   question: "Anything new from Sacha Elron?",
-  prepared: "Prepared by Good Artworks",
+  prepared: "Prepared by Liquid Artwork",
   reply:
     "Hello Marie, a new Elron just arrived, the large format you liked in March. Shall I send you more images?",
   work: {
@@ -324,8 +324,8 @@ export default function LandingNav() {
             href="/"
             className="font-wordmark text-lg tracking-tight text-[#111110] transition-opacity duration-200 hover:opacity-80 md:text-xl"
           >
-            <span className="font-semibold">Good Art</span>
-            <span className="font-normal">works</span>
+            <span className="font-semibold">Liquid Art</span>
+            <span className="font-normal">work</span>
           </a>
 
           <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">

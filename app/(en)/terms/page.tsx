@@ -9,7 +9,7 @@ const UPDATED = "25 November 2026";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that apply when a gallery uses Good Artworks.",
+  description: "The terms that apply when a gallery uses Liquid Artwork.",
   alternates: { canonical: "/terms" },
 };
 
@@ -18,9 +18,9 @@ const sections: { title: string; body: React.ReactNode }[] = [
     title: "The service",
     body: (
       <p>
-        Good Artworks is a workspace for art galleries and dealers: an artwork inventory, a record
+        Liquid Artwork is a workspace for art galleries and dealers: an artwork inventory, a record
         of exchanges with collectors, and tools inside Gmail and WhatsApp that use them. These terms
-        apply to anyone who uses it, including through the Good Artworks add-on for Gmail.
+        apply to anyone who uses it, including through the Liquid Artwork add-on for Gmail.
       </p>
     ),
   },
@@ -39,7 +39,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     title: "Acceptable use",
     body: (
       <p>
-        Do not use Good Artworks to send unsolicited messages, to break the law, or to access data
+        Do not use Liquid Artwork to send unsolicited messages, to break the law, or to access data
         that is not yours. Do not try to disrupt the service or get around its security.
       </p>
     ),
@@ -48,7 +48,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     title: "Availability",
     body: (
       <p>
-        We work to keep Good Artworks available and your data safe, but the service is provided “as
+        We work to keep Liquid Artwork available and your data safe, but the service is provided “as
         is”. To the extent the law allows, we are not liable for indirect losses or for losses
         caused by services we do not control, such as Gmail or WhatsApp.
       </p>
@@ -58,9 +58,10 @@ const sections: { title: string; body: React.ReactNode }[] = [
     title: "Stopping",
     body: (
       <p>
-        You can stop using Good Artworks at any time: remove the add-on from Gmail, disconnect Gmail
-        from your settings, and ask us at <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> to
-        delete your data. We may suspend an account that breaks these terms.
+        You can stop using Liquid Artwork at any time: remove the add-on from Gmail, disconnect
+        Gmail from your settings, and ask us at{" "}
+        <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> to delete your data. We may suspend
+        an account that breaks these terms.
       </p>
     ),
   },

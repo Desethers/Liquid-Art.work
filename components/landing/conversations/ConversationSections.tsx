@@ -25,7 +25,7 @@ import { WA, WaBubble, WaTyping, type WaMessage } from "@/components/whatsapp/Wa
  * WhatsApp. Each is a scene that plays in beats, in step with three numbered
  * steps beside it. Only what the product does today:
  *  - email: the site's real Gmail mockup (`IntegrationsFrame`): search a work
- *    from the Good Artworks panel and insert it into the reply;
+ *    from the Liquid Artwork panel and insert it into the reply;
  *  - WhatsApp: the assistant number (`src/lib/whatsapp/i18n.ts`, `inventory.ts`).
  */
 
@@ -52,7 +52,7 @@ export type FeedEvent = {
 };
 
 export type ConversationSectionsCopy = {
-  /** Spreadsheet → Good Artworks inventory → Gmail and WhatsApp, and who does the move. */
+  /** Spreadsheet → Liquid Artwork inventory → Gmail and WhatsApp, and who does the move. */
   migration: {
     eyebrow: string;
     title: string;
@@ -108,12 +108,12 @@ export type ConversationSectionsCopy = {
 export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
   migration: {
     eyebrow: "Migration",
-    title: "We move your spreadsheet into Good Artworks.",
+    title: "We move your spreadsheet into Liquid Artwork.",
     sub: "Then every work is ready in Gmail and WhatsApp.",
     stages: [
       { k: "Your spreadsheet", v: "Excel, Google Sheets or an Artlogic export. As it is." },
       {
-        k: "Your Good Artworks inventory",
+        k: "Your Liquid Artwork inventory",
         v: "Cleaned up and loaded by us: images, prices, statuses.",
       },
       { k: "Gmail and WhatsApp", v: "Find a work and send it where the collector wrote." },
@@ -122,7 +122,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     file: "inventory.xlsx",
     drop: "Drop your spreadsheet or Artlogic export",
     importing: "Importing",
-    inventory: "Good Artworks · Inventory",
+    inventory: "Liquid Artwork · Inventory",
     imported: "works imported",
     gmail: "Insert in your reply",
     whatsapp: "Ready to forward",
@@ -235,7 +235,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
         who: "Marie Beaumont",
         initials: "MB",
         title: "You forwarded “Evening field” to Marie Beaumont",
-        body: "Prepared in Good Artworks, sent from your WhatsApp.",
+        body: "Prepared in Liquid Artwork, sent from your WhatsApp.",
         when: "Today",
       },
     ],
@@ -243,7 +243,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
   statement: {
     lines: ["Your inventory.", "Your CRM."],
     linked: "Linked to",
-    body: "Your stock and your collector records live in Good Artworks, linked to the conversations where you sell. Nothing to retype.",
+    body: "Your stock and your collector records live in Liquid Artwork, linked to the conversations where you sell. Nothing to retype.",
   },
   email: {
     eyebrow: "Gmail",
@@ -251,7 +251,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     sub: "Answer with the work, not a search.",
     steps: [
       { k: "You reply", v: "Write to Marie as you always do, in Gmail." },
-      { k: "You search", v: "Open Good Artworks in the draft and type “Elron”." },
+      { k: "You search", v: "Open Liquid Artwork in the draft and type “Elron”." },
       {
         k: "You send",
         v: "The work goes into your reply, with its image and price. You hit send.",
@@ -268,11 +268,14 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
         k: "You ask",
         v: "Type the artist and a title. The card comes back with its price and availability.",
       },
-      { k: "You prepare", v: "Tap “Send to…”, pick Marie. Good Artworks notes it in her history." },
-      { k: "You forward", v: "The card, from your own WhatsApp. Good Artworks never sends." },
+      {
+        k: "You prepare",
+        v: "Tap “Send to…”, pick Marie. Liquid Artwork notes it in her history.",
+      },
+      { k: "You forward", v: "The card, from your own WhatsApp. Liquid Artwork never sends." },
     ],
     line: "Your usual WhatsApp is never read.",
-    assistant: { name: "Good Artworks", status: "assistant", initials: "GA" },
+    assistant: { name: "Liquid Artwork", status: "assistant", initials: "GA" },
     collector: { name: "Marie Beaumont", status: "online", initials: "MB" },
     ask: [
       { from: "me", time: "10:41", text: "elron evening field" },
@@ -307,12 +310,12 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
 export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
   migration: {
     eyebrow: "Migration",
-    title: "Nous transférons votre tableur dans Good Artworks.",
+    title: "Nous transférons votre tableur dans Liquid Artwork.",
     sub: "Ensuite, chaque œuvre est prête dans Gmail et WhatsApp.",
     stages: [
       { k: "Votre tableur", v: "Excel, Google Sheets ou un export Artlogic. Tel quel." },
       {
-        k: "Votre inventaire Good Artworks",
+        k: "Votre inventaire Liquid Artwork",
         v: "Nettoyé et chargé par nous : images, prix, statuts.",
       },
       {
@@ -324,7 +327,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     file: "inventaire.xlsx",
     drop: "Déposez votre tableur ou votre export Artlogic",
     importing: "Import en cours",
-    inventory: "Good Artworks · Inventaire",
+    inventory: "Liquid Artwork · Inventaire",
     imported: "œuvres importées",
     gmail: "À insérer dans votre réponse",
     whatsapp: "Prête à transférer",
@@ -443,7 +446,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
         who: "Marie Beaumont",
         initials: "MB",
         title: "Vous avez transféré « Evening field » à Marie Beaumont",
-        body: "Préparée dans Good Artworks, envoyée depuis votre WhatsApp.",
+        body: "Préparée dans Liquid Artwork, envoyée depuis votre WhatsApp.",
         when: "Aujourd’hui",
       },
     ],
@@ -451,7 +454,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
   statement: {
     lines: ["Votre inventaire.", "Votre CRM."],
     linked: "Relié à",
-    body: "Votre stock et vos fiches collectionneurs vivent dans Good Artworks, reliés aux conversations où vous vendez. Rien à ressaisir.",
+    body: "Votre stock et vos fiches collectionneurs vivent dans Liquid Artwork, reliés aux conversations où vous vendez. Rien à ressaisir.",
   },
   email: {
     eyebrow: "Gmail",
@@ -459,7 +462,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     sub: "Répondez avec l’œuvre, pas avec une recherche.",
     steps: [
       { k: "Vous répondez", v: "Écrivez à Marie comme d’habitude, dans Gmail." },
-      { k: "Vous cherchez", v: "Ouvrez Good Artworks dans le brouillon et tapez « Elron »." },
+      { k: "Vous cherchez", v: "Ouvrez Liquid Artwork dans le brouillon et tapez « Elron »." },
       {
         k: "Vous envoyez",
         v: "L’œuvre entre dans votre réponse, avec son image et son prix. C’est vous qui envoyez.",
@@ -478,15 +481,15 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
       },
       {
         k: "Vous préparez",
-        v: "Touchez « Envoyer à… », choisissez Marie. Good Artworks le note dans son historique.",
+        v: "Touchez « Envoyer à… », choisissez Marie. Liquid Artwork le note dans son historique.",
       },
       {
         k: "Vous transférez",
-        v: "La fiche, depuis votre propre WhatsApp. Good Artworks n’envoie rien.",
+        v: "La fiche, depuis votre propre WhatsApp. Liquid Artwork n’envoie rien.",
       },
     ],
     line: "Votre WhatsApp habituel n’est jamais lu.",
-    assistant: { name: "Good Artworks", status: "assistant", initials: "GA" },
+    assistant: { name: "Liquid Artwork", status: "assistant", initials: "GA" },
     collector: { name: "Marie Beaumont", status: "en ligne", initials: "MB" },
     ask: [
       { from: "me", time: "10:41", text: "elron evening field" },
@@ -1620,7 +1623,7 @@ function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"
                 <div>
                   <p className="text-[15px] font-semibold text-zinc-900">Connect your inventory</p>
                   <p className="mt-0.5 text-[12px] text-zinc-700">
-                    Choose how to bring your works into Good Artworks
+                    Choose how to bring your works into Liquid Artwork
                   </p>
                 </div>
                 <div className="space-y-2">

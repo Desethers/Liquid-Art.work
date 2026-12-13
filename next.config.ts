@@ -19,16 +19,17 @@ const nextConfig: NextConfig = {
      * fait rediriger une seconde fois — une chaîne que Google suit mais qui
      * dilue le signal. */
     return [
-      /* Vitreen est devenu Good Artworks (2026-11). L'ancien domaine renvoie
-       * chaque chemin vers goodart.works en 301, pour transférer le
-       * référencement. En tête de liste : l'hôte passe avant tout le reste. */
-      ...["vitreen.art", "www.vitreen.art"].map((value) => ({
+      /* Vitreen est devenu Good Artworks (2026-11), puis Liquid Artwork
+       * (2026-12). Les anciens domaines renvoient chaque chemin directement vers
+       * liquidart.work en 301, sans chaîne, pour transférer le référencement.
+       * En tête de liste : l'hôte passe avant tout le reste. */
+      ...["goodart.works", "www.goodart.works", "vitreen.art", "www.vitreen.art"].map((value) => ({
         source: "/:path*",
         has: [{ type: "host" as const, value }],
-        destination: "https://goodart.works/:path*",
+        destination: "https://liquidart.work/:path*",
         statusCode: 301 as const,
       })),
-      /* Studio a quitté Good Artworks : le site vit désormais sur son propre domaine.
+      /* Studio a quitté Liquid Artwork : le site vit désormais sur son propre domaine.
        * La redirection préserve la structure de chemin, donc /studio/fr arrive
        * sur forart.world/fr et les anciennes URL d'images retombent sur leurs
        * équivalentes — un seul saut dans tous les cas. */

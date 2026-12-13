@@ -95,7 +95,7 @@ export default function Footer() {
                 href={href("/")}
                 className="font-display text-[18px] tracking-[-0.025em] text-white"
               >
-                Good Artworks
+                Liquid Artwork
               </a>
               <p className="mt-5 max-w-[23rem] text-[14px] leading-[1.65] text-[#ADADAA]">
                 {t.footer.tagline}
@@ -136,7 +136,7 @@ export default function Footer() {
 
           <div className="mt-16 grid gap-3 pt-6 text-[12px] text-[#6B6A67] sm:grid-cols-[1fr_auto_1fr] sm:items-center md:mt-20">
             <p>
-              © 2026 Good Artworks ·{" "}
+              © 2026 Liquid Artwork ·{" "}
               {/* English only: the policy is written for Google's OAuth review. */}
               <a href="/privacy" className="transition-colors duration-200 hover:text-white">
                 {lang === "fr" ? "Confidentialité" : "Privacy"}

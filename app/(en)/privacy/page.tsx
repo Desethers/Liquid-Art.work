@@ -11,7 +11,7 @@ const UPDATED = "25 November 2026";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "How Good Artworks collects, uses and protects data, including data from Google accounts.",
+    "How Liquid Artwork collects, uses and protects data, including data from Google accounts.",
   alternates: { canonical: "/privacy" },
 };
 
@@ -20,7 +20,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     title: "Who we are",
     body: (
       <p>
-        Good Artworks is a workspace for art galleries and dealers. It keeps their artwork records
+        Liquid Artwork is a workspace for art galleries and dealers. It keeps their artwork records
         and their exchanges with collectors in one place, inside the tools they already use: Gmail
         and WhatsApp. For any question about this policy, write to{" "}
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>.
@@ -37,7 +37,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
           Conversation records: who a gallery is talking with, on which channel, when the exchange
           last moved and its subject line.
         </li>
-        <li>Messages sent to the Good Artworks assistant on WhatsApp, to answer them.</li>
+        <li>Messages sent to the Liquid Artwork assistant on WhatsApp, to answer them.</li>
       </ul>
     ),
   },
@@ -46,8 +46,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <>
         <p>
-          When a gallery connects Gmail, Good Artworks asks Google for read-only access to the
-          mailbox and permission to manage labels. With it, Good Artworks:
+          When a gallery connects Gmail, Liquid Artwork asks Google for read-only access to the
+          mailbox and permission to manage labels. With it, Liquid Artwork:
         </p>
         <ul>
           <li>reads the email address of the connected account;</li>
@@ -58,13 +58,13 @@ const sections: { title: string; body: React.ReactNode }[] = [
           </li>
         </ul>
         <p>
-          Good Artworks does not store the body or attachments of emails, and never sends, edits or
+          Liquid Artwork does not store the body or attachments of emails, and never sends, edits or
           deletes an email. This data is used only to show the gallery its own conversations with
           collectors. It is not sold, not used for advertising, and not used to train artificial
           intelligence models.
         </p>
         <p>
-          Good Artworks’ use and transfer of information received from Google APIs to any other app
+          Liquid Artwork’ use and transfer of information received from Google APIs to any other app
           will adhere to the{" "}
           <a href="https://developers.google.com/terms/api-services-user-data-policy">
             Google API Services User Data Policy
@@ -79,8 +79,8 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <p>
         Data is stored with our hosting providers (Vercel and Sanity) and travels over encrypted
-        connections. The key that lets Good Artworks reach a Gmail account is encrypted before it is
-        stored. Only the gallery’s own team, and Good Artworks staff when the gallery asks for
+        connections. The key that lets Liquid Artwork reach a Gmail account is encrypted before it
+        is stored. Only the gallery’s own team, and Liquid Artwork staff when the gallery asks for
         support, can access a gallery’s data.
       </p>
     ),
@@ -90,7 +90,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <p>
         We do not sell or rent personal data. We share it only with the service providers that run
-        Good Artworks (hosting, email delivery, messaging), under contracts that limit them to that
+        Liquid Artwork (hosting, email delivery, messaging), under contracts that limit them to that
         purpose, or when the law requires it.
       </p>
     ),
@@ -100,7 +100,7 @@ const sections: { title: string; body: React.ReactNode }[] = [
     body: (
       <p>
         A gallery can disconnect Gmail at any time from its settings, or from its Google account’s
-        security page. Good Artworks then deletes its access key at once. A gallery can ask us at{" "}
+        security page. Liquid Artwork then deletes its access key at once. A gallery can ask us at{" "}
         <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a> to delete all its data; we do so
         within 30 days. Under the GDPR, anyone can ask to see, correct or delete the personal data
         we hold about them.

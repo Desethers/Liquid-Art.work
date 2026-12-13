@@ -66,7 +66,7 @@ const COPY: Record<"en" | "fr", Copy> = {
       },
     ],
     terms: "Sans engagement. Résiliable à tout moment.",
-    cta: "Rejoindre Good Artworks",
+    cta: "Rejoindre Liquid Artwork",
     footer:
       "Offre réservée aux 3 premières galeries. Conservez votre tarif tant que votre abonnement reste actif. Puis 99 €/mois pour les nouveaux clients.",
   },

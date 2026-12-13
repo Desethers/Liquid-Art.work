@@ -502,7 +502,7 @@ export const PILLARS = [
   {
     number: "02",
     title: "Connect & build",
-    desc: "Good Artworks connects artwork files, selections and collector communication into one flow.",
+    desc: "Liquid Artwork connects artwork files, selections and collector communication into one flow.",
     Mock: ConnectMock,
   },
   {

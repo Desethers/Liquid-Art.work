@@ -37,12 +37,12 @@ const TOOLS_ITEMS = [
   },
 ];
 
-/** Le cas de démo : Marie demande, Good Artworks prépare, quelqu’un relit et envoie. */
+/** Le cas de démo : Marie demande, Liquid Artwork prépare, quelqu’un relit et envoie. */
 const DEMO_CASE_FR: DemoCaseCopy = {
   channel: "WhatsApp",
   who: "Marie Beaumont",
   question: "Du nouveau chez Sacha Elron ?",
-  prepared: "Préparé par Good Artworks",
+  prepared: "Préparé par Liquid Artwork",
   reply:
     "Bonjour Marie, un nouvel Elron vient d’arriver, le grand format que vous aimiez en mars. Je vous envoie plus d’images ?",
   work: {
@@ -128,8 +128,8 @@ export default function LandingNavFr() {
             href="/fr"
             className="font-wordmark text-lg tracking-tight text-[#111110] transition-opacity duration-200 hover:opacity-80 md:text-xl"
           >
-            <span className="font-semibold">Good Art</span>
-            <span className="font-normal">works</span>
+            <span className="font-semibold">Liquid Art</span>
+            <span className="font-normal">work</span>
           </a>
 
           <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">
