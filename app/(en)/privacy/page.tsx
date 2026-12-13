@@ -5,7 +5,7 @@ import type { Metadata } from "next";
  * statement Google requires word for word. Keep it in step with
  * gallery-OS/docs/gmail-capture.md whenever the Gmail scopes change. */
 
-const CONTACT_EMAIL = "rrstudio.forartworld@gmail.com";
+const CONTACT_EMAIL = "studio@rrstudio.online";
 const UPDATED = "13 December 2026";
 
 export const metadata: Metadata = {

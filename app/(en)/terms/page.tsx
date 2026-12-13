@@ -4,7 +4,7 @@ import type { Metadata } from "next";
  * alongside /privacy. Plain and short on purpose: what the service is, who
  * owns what, and how to stop. */
 
-const CONTACT_EMAIL = "rrstudio.forartworld@gmail.com";
+const CONTACT_EMAIL = "studio@rrstudio.online";
 const UPDATED = "13 December 2026";
 
 export const metadata: Metadata = {

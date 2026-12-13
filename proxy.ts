@@ -9,6 +9,8 @@ const COOKIE_MAX_AGE = 60 * 60 * 24 * 365; // 1 year
  * exemption, un visiteur français partirait sur /fr/studio, qui n'existe pas
  * et que la redirection ne couvre pas. */
 const NO_FRENCH_VERSION = [
+  "/privacy",
+  "/terms",
   "/portfolio-preview",
   "/tools/inquiries",
   "/tools/mobile",
