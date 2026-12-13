@@ -3,7 +3,8 @@
 > **Renommage (2026-12-13) :** Good Artworks (ex-Vitreen) est devenu **Liquid
 > Artwork**, domaine canonique https://liquidart.work (goodart.works et
 > vitreen.art redirigent en 301). Des identifiants gardent un ancien nom :
-> l'e-mail `contact@goodart.works`, le cookie `vitreen-lang`, le composant
+> l'e-mail d'envoi du formulaire `site@goodart.works` (les demandes arrivent à
+> `rrstudio.forartworld@gmail.com`), le cookie `vitreen-lang`, le composant
 > `WhoVitreenIsFor`, le fichier `vitreen-playbook.md`, le projet Vercel et les
 > entrées de `.claude/launch.json`. Les mentions « Vitreen » du playbook sont
 > à lire comme « Liquid Artwork ».
