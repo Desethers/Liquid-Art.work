@@ -8,8 +8,8 @@
 > `.claude/launch.json`). Gardent un ancien nom : l'e-mail d'envoi du
 > formulaire `site@goodart.works` (les demandes arrivent à
 > `rrstudio.forartworld@gmail.com`), la lecture de secours du cookie
-> `vitreen-lang` dans `proxy.ts`, le dépôt GitHub `Desethers/Vitreen` et le
-> projet Vercel. Les archives (`docs/`, `prospective/`, `WA-Studio/`, `.ai/`,
+> `vitreen-lang` dans `proxy.ts` et le projet Vercel. Dépôt GitHub :
+> `Desethers/Liquid-Art.work`. Les archives (`docs/`, `prospective/`, `WA-Studio/`, `.ai/`,
 > brouillons social datés) ne sont pas réécrites.
 
 Ce fichier est lu à chaque session. Il sert de mémoire stable du projet :
