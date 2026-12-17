@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/icon.png",
-    shortcut: "/favicon.png",
-    apple: "/icon.png",
+    icon: "/icon.png?v=la",
+    shortcut: "/favicon.png?v=la",
+    apple: "/icon.png?v=la",
   },
   category: "technology",
 };
