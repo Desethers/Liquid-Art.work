@@ -1,6 +1,6 @@
-# Twitter / X — Vitreen
+# Twitter / X — Liquid Artwork
 
-> Pré-rempli depuis la page Notion _Idées à developper_ et le positionnement Vitreen. Ton plus _founder mode_ qu'Instagram.
+> Pré-rempli depuis la page Notion _Idées à developper_ et le positionnement Liquid Artwork. Ton plus _founder mode_ qu'Instagram.
 
 ## 1. Voix & ton
 
@@ -87,7 +87,7 @@ Idées :
 
 - **Tweet 1** : hook + tease (la promesse de ce qu'on va apprendre)
 - **Tweets 2-N** : un point par tweet, pas de wall of text
-- **Dernier tweet** : récap court + lien vitreen.art OU follow CTA discret
+- **Dernier tweet** : récap court + lien liquidart.work OU follow CTA discret
 - Pas de "1/" à la fin du premier tweet — la numérotation indispose
 
 ### Reply
@@ -97,12 +97,12 @@ Idées :
 
 ### Quote-tweet
 
-- Pour rebondir sur un take avec un angle Vitreen
+- Pour rebondir sur un take avec un angle Liquid Artwork
 - Toujours avec une opinion ajoutée, jamais "this 👆"
 
 ## 5. CTA
 
-- Lien direct vers vitreen.art OU une page produit spécifique (pas de bio link inutile sur X)
+- Lien direct vers liquidart.work OU une page produit spécifique (pas de bio link inutile sur X)
 - "DM open if you run a gallery" — ouvert, conversationnel
 - Pas de "Sign up now" ou "Book a demo" en hook
 
@@ -134,7 +134,7 @@ _(à remplir avec les brouillons rejetés et la raison)_
 - [ ] **Thread "Pourquoi le marché de l'art digital reste cassé en 2026"** — 7 tweets
 - [ ] **Thread "Le workflow réel d'une expo dans une galerie de 5 personnes"** — 8 tweets, perspective opérationnelle
 - [ ] **Thread "Building in public : ce qu'on a appris en 6 mois avec 5 galeries"** — 6 tweets
-- [ ] **Thread "Artlogic vs Vitreen : ce n'est pas une question d'outil, c'est une question de positionnement"** — 5 tweets
+- [ ] **Thread "Artlogic vs Liquid Artwork : ce n'est pas une question d'outil, c'est une question de positionnement"** — 5 tweets
 
 ### Building in public
 

@@ -64,7 +64,7 @@ const TOOLS_FEATURED = {
   href: "/fr/product/sales-conversations",
 };
 
-/** Mêmes quatre profils que WhoVitreenIsFor sur la home. */
+/** Mêmes quatre profils que WhoItIsFor sur la home. */
 const SOLUTIONS_ITEMS = [
   {
     title: "Galeries d’art",

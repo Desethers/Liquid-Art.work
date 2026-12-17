@@ -3,9 +3,9 @@
 import React, { useState } from "react";
 
 /* ──────────────────────────────────────────────────────────────────────
- * Mockups statiques du dashboard Gallery OS — 4 piliers Liquid Artwork.
+ * Mockups statiques du dashboard Liquid Artwork — 4 piliers Liquid Artwork.
  * Visuels calqués sur le vrai produit (palette zinc, lucide-style icons,
- * typo/density identiques à app.galleryos / dashboard).
+ * typo/density identiques à le dashboard).
  * ────────────────────────────────────────────────────────────────────── */
 
 const STROKE = 1.75;
@@ -381,7 +381,7 @@ const Icon = {
   ),
 };
 
-/* ─── Sidebar Gallery OS (reproduit fidèlement) ─────────────────────── */
+/* ─── Sidebar Liquid Artwork (reproduit fidèlement) ─────────────────────── */
 
 type NavId =
   | "overview"
@@ -413,7 +413,7 @@ const NAV: {
   { id: "tools", label: "Tools", icon: Icon.Wrench },
 ];
 
-export function GalleryOsSidebar({
+export function DashboardSidebar({
   active,
   onSelect,
 }: {
@@ -640,7 +640,7 @@ function StatusBadge({ s }: { s: "available" | "reserved" | "sold" }) {
   );
 }
 
-/** The inventory's own navigation, as in the current Gallery OS: four sections, no app sidebar. */
+/** The inventory's own navigation, as in the current Liquid Artwork: four sections, no app sidebar. */
 const INVENTORY_NAV: {
   label: string;
   icon: (p: { size?: number; className?: string }) => React.JSX.Element;
@@ -688,7 +688,7 @@ function ArtworkStatusBadge({ s }: { s: "available" | "reserved" | "sold" }) {
   );
 }
 
-/** The Artworks screen of the Gallery OS inventory, shown small: header card, filters, then the list. */
+/** The Artworks screen of the Liquid Artwork inventory, shown small: header card, filters, then the list. */
 export function ArchiveMock({
   interactive = false,
   headerActions,
@@ -1046,7 +1046,7 @@ function RoomBadge({ s }: { s: "active" | "expired" | "draft" }) {
 export function PublishingMock() {
   return (
     <div className="w-full h-full bg-white font-sans flex overflow-hidden pointer-events-none">
-      <GalleryOsSidebar active="selection" />
+      <DashboardSidebar active="selection" />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         <PageHeader
@@ -1163,7 +1163,7 @@ const COLLECTORS = [
 export function CollectorsMock() {
   return (
     <div className="w-full h-full bg-white font-sans flex overflow-hidden pointer-events-none">
-      <GalleryOsSidebar active="collectors" />
+      <DashboardSidebar active="collectors" />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         <PageHeader title="Collectionneurs" sub="214 contacts · 38 actifs · 12 VIP" />
@@ -1274,7 +1274,7 @@ const TOOLS: {
 export function AssistantMock() {
   return (
     <div className="w-full h-full bg-white font-sans flex overflow-hidden pointer-events-none">
-      <GalleryOsSidebar active="tools" />
+      <DashboardSidebar active="tools" />
 
       <div className="flex-1 flex flex-col overflow-hidden">
         <PageHeader

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { motion } from "framer-motion";
 
 /*
- * Réplique fidèle de la fiche œuvre du vrai dashboard Gallery OS :
+ * Réplique fidèle de la fiche œuvre du vrai dashboard Liquid Artwork :
  * ArtworkForm.tsx (Field/TextInput, pills de statut, prix + devise) et
  * ArtworkGalleryEditor.tsx (panneau Images, dropzone → image "Principale").
  * L'action animée reproduit l'upload de l'image principale.

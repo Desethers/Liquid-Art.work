@@ -109,7 +109,7 @@ function ChevronIcon({ direction }: { direction: "up" | "down" }) {
   );
 }
 
-function GalleryOsEditor({ status }: { status: "published" | "changes" | "publishing" }) {
+function DashboardEditor({ status }: { status: "published" | "changes" | "publishing" }) {
   const published = status === "published";
 
   return (
@@ -308,7 +308,7 @@ export default function ArtistWebsiteSyncVisual() {
       className="flex h-full w-full items-center justify-center"
     >
       <div className="grid h-[122%] w-[122%] origin-center scale-[0.82] grid-rows-[1.2fr_0.8fr] gap-2 sm:h-full sm:w-full sm:scale-100 sm:grid-cols-[0.92fr_1.08fr] sm:grid-rows-1 sm:items-stretch">
-        <GalleryOsEditor status={status} />
+        <DashboardEditor status={status} />
         <PublicPreview showNewWork={showNewWork} />
       </div>
     </motion.div>

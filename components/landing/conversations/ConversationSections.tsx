@@ -39,7 +39,7 @@ type Who = { name: string; status: string; initials: string };
 const EMAIL_STEP_ICONS: LucideIcon[] = [Reply, Search, Send];
 const WHATSAPP_STEP_ICONS: LucideIcon[] = [Search, UserRound, Forward];
 
-/** One line of the simulated feed, shaped like a Gallery OS Conversations event. */
+/** One line of the simulated feed, shaped like a Liquid Artwork Conversations event. */
 export type FeedEvent = {
   /** Index into `feed.kinds`: inquiry waiting, new exchange, reminder, keep in touch. */
   kind: 0 | 1 | 2 | 3;
@@ -1090,7 +1090,7 @@ function WhatsAppSection({ c }: { c: ConversationSectionsCopy["whatsapp"] }) {
   );
 }
 
-/* ─── Feed: the exchanges, as Gallery OS keeps them (simulated) ─────────── */
+/* ─── Feed: the exchanges, as Liquid Artwork keeps them (simulated) ─────────── */
 
 /** The app's own pill colours, in the order of `feed.kinds`. */
 const KIND_TONES = [
@@ -1449,9 +1449,9 @@ export function StatementSection({
   );
 }
 
-/* ─── Migration: the spreadsheet dropped into the Gallery OS artworks ───── */
+/* ─── Migration: the spreadsheet dropped into the Liquid Artwork artworks ───── */
 
-/** The works as Gallery OS lists them once imported (demo gallery). */
+/** The works as Liquid Artwork lists them once imported (demo gallery). */
 const SCREEN_ROWS = [
   {
     title: "Evening field",
@@ -1603,7 +1603,7 @@ const ONBOARDING_METHODS = [
   },
 ];
 
-/** Gallery OS onboarding, step "Inventory", as OnboardingWizard renders it. */
+/** Liquid Artwork onboarding, step "Inventory", as OnboardingWizard renders it. */
 function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"]; beat: number }) {
   const picking = beat <= 1;
   return (
@@ -1769,7 +1769,7 @@ function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"
   );
 }
 
-/** Gallery OS · Artworks, as workspace/inventory/artworks renders it. */
+/** Liquid Artwork · Artworks, as workspace/inventory/artworks renders it. */
 function ArtworksScreen({
   loaded,
   holding,

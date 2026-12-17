@@ -1,6 +1,6 @@
 #!/bin/bash
 API="3406b232-833e-4a75-a25a-afd1a53e41b2:PczbFc4joged5wBSPoJkv8xohdeC4aOP"
-OUT="/Users/raphael/Travail/Web/Vitreen/galerie-studio/output"
+OUT="$(cd "$(dirname "$0")/.." && pwd)/output"
 SOURCE_URL="https://app-uploads.krea.ai/6a4b67d3-3135-4b33-ad00-2c214bb8b5be/1774863586204-Monochrome4.png"
 mkdir -p "$OUT"
 

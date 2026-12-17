@@ -1,6 +1,9 @@
 import { NextResponse, type NextRequest } from "next/server";
 
-const COOKIE = "vitreen-lang";
+const COOKIE = "la-lang";
+/* Nom porté avant le renommage en Liquid Artwork : encore lu pour garder le
+ * choix de langue des visiteurs qui l’ont posé avant le changement. */
+const LEGACY_COOKIE = "vitreen-lang";
 const COOKIE_MAX_AGE = 60 * 60 * 24 * 365; // 1 year
 
 /* Chemins sans contrepartie française — ne jamais les rediriger, sinon un
@@ -46,7 +49,7 @@ export function proxy(request: NextRequest) {
   /* Geo/cookie redirect is a production-only concern (it relies on Vercel's
    * x-vercel-ip-country header, which is absent locally). In dev it only
    * causes confusion: whichever URL you type stays stuck once a stray
-   * vitreen-lang cookie is set, since every "/" request bounces to "/fr". */
+   * la-lang cookie is set, since every "/" request bounces to "/fr". */
   if (process.env.NODE_ENV !== "production") {
     return NextResponse.next();
   }
@@ -67,7 +70,8 @@ export function proxy(request: NextRequest) {
     return NextResponse.next();
   }
 
-  const storedLang = request.cookies.get(COOKIE)?.value;
+  const storedLang =
+    request.cookies.get(COOKIE)?.value ?? request.cookies.get(LEGACY_COOKIE)?.value;
 
   if (storedLang === "en") {
     return NextResponse.next();

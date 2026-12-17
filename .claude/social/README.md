@@ -1,12 +1,12 @@
-# Vitreen — Social Content
+# Liquid Artwork — Social Content
 
 Ce dossier guide la rédaction de contenu social. Chaque fichier suit le même squelette : Voix & ton, Audience, Piliers, Formats, Exemples, Queue.
 
 Quand tu me demandes un post ou un thread, je lis le fichier concerné, j'écris dans le ton défini, et je m'aligne sur les piliers existants.
 
-## Voix globale Vitreen
+## Voix globale Liquid Artwork
 
-Vitreen parle comme un **partenaire des galeries qui vendent**, pas comme une agence ou un SaaS. La voix est :
+Liquid Artwork parle comme un **partenaire des galeries qui vendent**, pas comme une agence ou un SaaS. La voix est :
 
 - **Posée et précise** — pas d'effets, pas d'exclamations gratuites
 - **Côté marchand d'art**, pas côté tech — on n'utilise jamais "CMS", "Responsive", "stack"
@@ -42,14 +42,14 @@ Vitreen parle comme un **partenaire des galeries qui vendent**, pas comme une ag
 | **Cadence cible**   | 2-3 posts/sem + stories quotidiennes      | 5-10 tweets/sem + 1 thread/sem              |
 | **CTA typique**     | Bio link, "DM us", inviter au dialogue    | Lien direct site, follow, reply             |
 | **Hashtags**        | 3-5 max, art-world (#contemporaryart, …)  | Aucun, ou 1 niche                           |
-| **Voix**            | "Nous" (galerie / Vitreen)                | Plutôt "je" (founder Raphael)               |
+| **Voix**            | "Nous" (galerie / Liquid Artwork)         | Plutôt "je" (founder Raphael)               |
 
 ## Piliers de contenu (transverses)
 
 Quatre piliers qui se déclinent par réseau :
 
 1. **Workflow / Inside the gallery** — montrer le métier réel : accrochages, viewing rooms, demandes collectionneurs, coulisses
-2. **Product moments** — fonctionnalités Vitreen mises en scène (Distribute, Private Room, Story export)
+2. **Product moments** — fonctionnalités Liquid Artwork mises en scène (Distribute, Private Room, Story export)
 3. **Industry takes** — opinions sur le marché de l'art numérique, comparaisons avec Artlogic / Artcloud / Artsy
 4. **Curation & culture** — quotes, références d'artistes, vidéos YouTube art & digital, citations de marchands
 

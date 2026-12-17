@@ -161,7 +161,7 @@ export function ConnectInventoryMockup({
   );
 }
 
-export function GalleryOsSearchWidget({
+export function InventorySearchWidget({
   insertLabel = "Insert an artwork",
   searchLabel = "Search Liquid Artwork",
   searchCta = "Search",

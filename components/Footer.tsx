@@ -68,7 +68,7 @@ function LanguageSwitch() {
               href={option.url}
               hrefLang={option.hrefLang}
               onClick={() => {
-                document.cookie = `vitreen-lang=${option.code}; path=/; max-age=31536000`;
+                document.cookie = `la-lang=${option.code}; path=/; max-age=31536000`;
               }}
               className="transition-colors duration-200 hover:text-white"
             >

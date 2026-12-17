@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 import { motion, useInView } from "framer-motion";
-import { GalleryOsOverviewMock } from "@/components/GalleryOsOverviewMock";
+import { DashboardOverviewMock } from "@/components/DashboardOverviewMock";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 
@@ -191,7 +191,7 @@ function HeroWorkflowAnimation() {
               marginLeft: `${(-curtainLeft / (100 - curtain - curtainLeft)) * 100}%`,
             }}
           >
-            <GalleryOsOverviewMock glass />
+            <DashboardOverviewMock glass />
           </div>
         </div>
         <div
@@ -457,11 +457,11 @@ export default function HeroDashboardMock() {
             className="object-cover object-[25%_center]"
           />
           <div className="absolute left-[15px] top-[15px] w-[680px] max-w-none origin-top-left scale-[0.98]">
-            <GalleryOsOverviewMock glass />
+            <DashboardOverviewMock glass />
           </div>
         </motion.div>
 
-        {/* Desktop: framed photo with the draggable Gallery OS stage. */}
+        {/* Desktop: framed photo with the draggable Liquid Artwork stage. */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}

@@ -140,7 +140,7 @@ const ACTIVITIES = [
   },
 ] as const;
 
-function GalleryOsMark() {
+function DashboardMark() {
   return (
     <div className="flex h-6 w-6 items-center justify-center rounded bg-zinc-900">
       <svg
@@ -208,7 +208,7 @@ function QueueHeader({
   );
 }
 
-export function GalleryOsOverviewMock({ glass = false }: { glass?: boolean }) {
+export function DashboardOverviewMock({ glass = false }: { glass?: boolean }) {
   return (
     <div
       className={`h-full w-full overflow-hidden rounded-[12px] border shadow-[0_28px_70px_rgba(0,0,0,0.14)] ${
@@ -223,7 +223,7 @@ export function GalleryOsOverviewMock({ glass = false }: { glass?: boolean }) {
         >
           <div className="px-5 py-6">
             <div className="flex items-center gap-2.5">
-              <GalleryOsMark />
+              <DashboardMark />
               <span className="text-[13px] font-semibold tracking-tight text-zinc-900">
                 Liquid Artwork
               </span>

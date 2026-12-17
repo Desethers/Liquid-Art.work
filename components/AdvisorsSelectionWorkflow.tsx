@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { GalleryOsSidebar, PageHeader } from "@/components/showcase/PillarMocks";
+import { DashboardSidebar, PageHeader } from "@/components/showcase/PillarMocks";
 
 const works = [
   {
@@ -43,7 +43,7 @@ function Workspace({
 }) {
   return (
     <div className="flex h-full w-full overflow-hidden bg-white font-sans text-zinc-900">
-      <GalleryOsSidebar active={active} />
+      <DashboardSidebar active={active} />
       <div className="flex min-w-0 flex-1 flex-col overflow-hidden">
         <PageHeader title={title} sub={sub} action={action} />
         <div className="min-h-0 flex-1 overflow-hidden px-4 pb-4 md:px-5">{children}</div>
@@ -694,7 +694,7 @@ function TypingDots() {
 
 /*
  * Vignette du step « Keep the conversation connected », rejouant la séquence
- * réelle de Gallery OS : le client répond depuis une sélection privée (frappe →
+ * réelle de Liquid Artwork : le client répond depuis une sélection privée (frappe →
  * bulle), et l’inquiry arrive déjà rattachée à son contexte — vignette œuvre,
  * disponibilité/prix, et sélection d’origine en sous-titre, comme dans la liste
  * d’inquiries du dashboard (CompactInquiryRow : artwork + ovrTitle).
@@ -740,7 +740,7 @@ function ConnectedInquiry() {
 
   return (
     <div className="flex h-full w-full flex-col overflow-hidden bg-white font-sans text-zinc-900">
-      {/* header d’écran, comme les autres visuels Gallery OS (cf. SearchSelection) */}
+      {/* header d’écran, comme les autres visuels Liquid Artwork (cf. SearchSelection) */}
       <div className="flex h-14 shrink-0 items-center justify-between border-b border-zinc-100 px-5 lg:h-[62px] lg:px-7">
         <div>
           <h3 className="text-[13px] font-medium text-zinc-900 lg:text-[15px]">Inquiries</h3>

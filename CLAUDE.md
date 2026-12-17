@@ -2,17 +2,20 @@
 
 > **Renommage (2026-12-13) :** Good Artworks (ex-Vitreen) est devenu **Liquid
 > Artwork**, domaine canonique https://liquidart.work (goodart.works et
-> vitreen.art redirigent en 301). Des identifiants gardent un ancien nom :
-> l'e-mail d'envoi du formulaire `site@goodart.works` (les demandes arrivent à
-> `rrstudio.forartworld@gmail.com`), le cookie `vitreen-lang`, le composant
-> `WhoVitreenIsFor`, le fichier `vitreen-playbook.md`, le projet Vercel et les
-> entrées de `.claude/launch.json`. Les mentions « Vitreen » du playbook sont
-> à lire comme « Liquid Artwork ».
+> vitreen.art redirigent en 301). Identifiants nettoyés le 2026-12-17
+> (package `liquid-artwork`, cookie `la-lang`, `WhoItIsFor`,
+> `DashboardOverviewMock`, `liquid-artwork-playbook.md`, entrées de
+> `.claude/launch.json`). Gardent un ancien nom : l'e-mail d'envoi du
+> formulaire `site@goodart.works` (les demandes arrivent à
+> `rrstudio.forartworld@gmail.com`), la lecture de secours du cookie
+> `vitreen-lang` dans `proxy.ts`, le dépôt GitHub `Desethers/Vitreen` et le
+> projet Vercel. Les archives (`docs/`, `prospective/`, `WA-Studio/`, `.ai/`,
+> brouillons social datés) ne sont pas réécrites.
 
 Ce fichier est lu à chaque session. Il sert de mémoire stable du projet :
 positionnement, conventions, pièges à éviter. À enrichir au fil du temps.
 
-> **Obligatoire :** lire `vitreen-playbook.md` en entier au début de chaque
+> **Obligatoire :** lire `liquid-artwork-playbook.md` en entier au début de chaque
 > session, avant toute décision produit, UX, copywriting, design ou
 > implémentation. Le playbook est la source de vérité sur la stratégie ; ce
 > fichier n'en garde que l'essentiel et les conventions du repo.
@@ -187,8 +190,8 @@ communiquer, pas un modèle de prix** : l'installation reste personnelle.
 npm run dev
 ```
 
-Port défini dans `.claude/launch.json` (entrée `vitreen` sur 3001, entrée
-`vitreen-3000` sur 3000).
+Port défini dans `.claude/launch.json` (entrée `liquid-artwork` sur 3001,
+entrée `liquid-artwork-3000` sur 3000).
 
 Un hook pre-commit lance **Prettier en mode check** : lancer
 `npx prettier --write` sur les fichiers touchés avant de committer, sinon le
@@ -221,10 +224,8 @@ public/
   viewing room côté Liquid Artwork ». À renommer (« private selections ») ou retirer.
 - `/about`, `/solutions/*` : discours antérieur au recentrage du 2026-09-28,
   à relire.
-- Footer : garde une colonne « Vitreen Studio » qui pointe vers forart.world —
-  à confirmer ou retirer.
-- `GalleryOsSearchWidget` dans `ArtworkAddInMocks.tsx` : le texte affiché dit
-  « Liquid Artwork », mais le **nom de la fonction** garde l'ancien nom.
+- `lib/lang/strings.ts` (anciennes pages) affiche encore « Gallery OS » comme
+  nom de produit : à réécrire.
 - `.claude/launch.json` est suivi par git alors qu'il est propre à chaque
   machine/worktree.
 
@@ -248,7 +249,7 @@ doctrine :
 
 ```text
 LandingNav → LandingHero → LandingOutputs → LandingRecognition →
-WhoVitreenIsFor → LandingOffers → LandingFaq → StatementSplit → LandingCta
+WhoItIsFor → LandingOffers → LandingFaq → StatementSplit → LandingCta
 ```
 
 - `LandingFaq` : la question « What is the difference between Send and
@@ -282,7 +283,7 @@ Deux systèmes coexistent :
 
 Français : apostrophes courbes `’`, tirets cadratins `—`, guillemets `« »`.
 Les mockups partagés acceptent des props de libellés pour rester dans la bonne
-langue (`GalleryOsSearchWidget`, `WhatsAppPdfMockup`) — les passer côté FR.
+langue (`InventorySearchWidget`, `WhatsAppPdfMockup`) — les passer côté FR.
 
 ---
 

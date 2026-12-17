@@ -41,7 +41,7 @@ const TOOLS_FEATURED = {
   href: "/product/sales-conversations",
 };
 
-/** Same four personas as WhoVitreenIsFor on the home page. */
+/** Same four personas as WhoItIsFor on the home page. */
 const SOLUTIONS_ITEMS = [
   {
     title: "Art Galleries",

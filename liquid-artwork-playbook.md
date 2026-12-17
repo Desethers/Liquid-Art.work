@@ -1,8 +1,8 @@
-# VITREEN
+# LIQUID ARTWORK
 
 Keep artwork information moving. Keep collector conversations in memory.
 Because in art and design, the relationship is the business.
-Vitreen exists for businesses where selling is built on relationships.
+Liquid Artwork exists for businesses where selling is built on relationships.
 A collector does not only buy an artwork.
 They buy through trust, taste, timing, context and a history of conversations.
 They remember the gallery.
@@ -15,17 +15,17 @@ Prices live in spreadsheets.
 Conversations live in Gmail and WhatsApp.
 Context lives in people's heads.
 And every time information gets disconnected, part of the relationship is lost.
-Vitreen connects it.
+Liquid Artwork connects it.
 It keeps artwork information moving into the conversations where sales happen.
 And it keeps what happens in those conversations in memory for the next interaction.
 That is the product.
 
 ## IN SHORT
 
-Vitreen exists for businesses where selling is built on relationships.
+Liquid Artwork exists for businesses where selling is built on relationships.
 A collector buys through trust, taste, timing and a history of conversations.
 As a gallery grows, that memory becomes fragmented: inventory, images, prices, Gmail, WhatsApp, and people's heads.
-Vitreen connects it.
+Liquid Artwork connects it.
 It keeps artwork information moving into the conversations where sales happen.
 It keeps what happens in those conversations in memory for the next interaction.
 The AI prepares. The human reviews and sends.
@@ -40,7 +40,7 @@ Information should move. Relationships should remember.
 - **The product** — 18 Gmail and WhatsApp · 19 Conversations is the home · 20 Collector view · 21 Artwork view · 22 Relationship graph · 23 The moat · 24 Proactive · 25 Never blast · 26 Relationships belong to the gallery · 27 Team continuity
 - **Strategy** — 28 Artlogic · 29 The ICP · 30 Art first · 31 Product priority · 32 Stop building · 33 Connect before adding · 34 What we sell · 35 Business model
 - **Positioning** — 36 Positioning · 37 The demo · 38 North star metric · 39 Founder rules · 40 When in doubt · 41 Things we believe · North Star
-- **Today** — 42 Where Vitreen is today
+- **Today** — 42 Where Liquid Artwork is today
 
 ## 1. THE BELIEF
 
@@ -65,19 +65,19 @@ The gallery learns:
 
 This information rarely exists in one database.
 It exists in fragments.
-Vitreen turns those fragments into continuity.
+Liquid Artwork turns those fragments into continuity.
 Every conversation should make the relationship richer, not disappear into an inbox.
 
 ## 2. THE THESIS
 
-Vitreen connects:
+Liquid Artwork connects:
 Artworks.
 Collectors.
 Conversations.
 The inventory knows the works.
 The conversations reveal the relationship.
 The memory connects the past to the next action.
-Vitreen keeps information circulating between them.
+Liquid Artwork keeps information circulating between them.
 
 ```
 ARTWORK
@@ -136,14 +136,14 @@ PDFs
 people's memory
 ```
 
-Vitreen should make the inside of the gallery feel as continuous as the relationship feels from the outside.
+Liquid Artwork should make the inside of the gallery feel as continuous as the relationship feels from the outside.
 
 ## 4. THE CATEGORY
 
-Vitreen is relationship intelligence for selling art and collectible design.
+Liquid Artwork is relationship intelligence for selling art and collectible design.
 But internally, we think of it more precisely as:
 The relationship layer between inventory and conversation.
-Vitreen is not:
+Liquid Artwork is not:
 
 - an inventory database with AI;
 - a generic CRM;
@@ -153,11 +153,11 @@ Vitreen is not:
 - Salesforce for galleries;
 - an autonomous sales agent.
 
-Vitreen connects existing information to real relationships.
+Liquid Artwork connects existing information to real relationships.
 
 ## 5. THE CORE MODEL
 
-Everything in Vitreen revolves around:
+Everything in Liquid Artwork revolves around:
 Collector × Artwork × Conversation × Context × Next Action
 A collector record alone is not enough.
 An artwork record alone is not enough.
@@ -182,7 +182,7 @@ waiting for follow-up
 ```
 
 That is useful commercial knowledge.
-Vitreen should create this structure from real activity.
+Liquid Artwork should create this structure from real activity.
 Not from administrative work.
 
 ## 6. INVENTORY IS THE FOUNDATION
@@ -190,7 +190,7 @@ Not from administrative work.
 _Status: Built — structured inventory with CSV / Excel import._
 
 The relationship cannot function without reliable object information.
-Vitreen needs structured records for:
+Liquid Artwork needs structured records for:
 
 - artists;
 - artworks;
@@ -260,8 +260,8 @@ That is a core product rule.
 
 _Status: Not built — nothing reads intent, budget or preference out of messages yet._
 
-Inventory tells Vitreen what exists.
-Conversation tells Vitreen what matters.
+Inventory tells Liquid Artwork what exists.
+Conversation tells Liquid Artwork what matters.
 A collector saying:
 Do you have anything larger by Elron around €15,000? Ideally blue.
 contains:
@@ -278,15 +278,15 @@ That information should not remain trapped inside a message.
 The message belongs to WhatsApp.
 The insight belongs to the relationship.
 Conversation is raw relationship data.
-Vitreen should convert meaningful conversation into durable context.
+Liquid Artwork should convert meaningful conversation into durable context.
 
 ## 9. MEMORY IS NOT A DATABASE
 
 _Status: Partial — records, threads and interactions exist; sources and inferred / confirmed markers do not._
 
-Vitreen memory is not a contact form full of fields.
+Liquid Artwork memory is not a contact form full of fields.
 It is the accumulated history of the relationship.
-For every collector, Vitreen should know, where possible:
+For every collector, Liquid Artwork should know, where possible:
 
 - what they asked about;
 - what they received;
@@ -305,26 +305,26 @@ Every piece of memory has a source.
 A preference is not a fact until the collector said it.
 So every element of memory points to where it came from:
 the message, the thread, the send, the note.
-Vitreen shows that source next to the memory.
+Liquid Artwork shows that source next to the memory.
 The gallery can correct it.
 The gallery can delete it.
 A correction is never overwritten by a later extraction.
-What Vitreen infers is marked as inferred.
+What Liquid Artwork infers is marked as inferred.
 What the gallery confirmed is marked as confirmed.
-If Vitreen is not sure, it does not write it into memory.
+If Liquid Artwork is not sure, it does not write it into memory.
 A wrong memory is worse than a missing one.
 A collector notices when the gallery remembers wrongly.
 
 ## 10. THE LOOP
 
-Vitreen has one fundamental loop.
+Liquid Artwork has one fundamental loop.
 
 ```
 1. A collector conversation happens.
 
-2. Vitreen recognises the person.
+2. Liquid Artwork recognises the person.
 
-3. Vitreen understands the object and intent.
+3. Liquid Artwork understands the object and intent.
 
 4. Relevant artwork information is retrieved.
 
@@ -332,14 +332,14 @@ Vitreen has one fundamental loop.
 
 6. A human reviews and sends.
 
-7. Vitreen remembers what happened.
+7. Liquid Artwork remembers what happened.
 
 8. The relationship now has more context.
 
 9. The next interaction starts from that context.
 ```
 
-This loop is Vitreen.
+This loop is Liquid Artwork.
 It is the only loop. Sections 2, 14 and 31 refer to its steps.
 Every feature must strengthen at least one step.
 If it does not:
@@ -375,13 +375,13 @@ Context compounds.
 
 ## 12. THE CRM SHOULD DISAPPEAR
 
-_Status: Partial — memory fills itself from what Vitreen captures, not from everything._
+_Status: Partial — memory fills itself from what Liquid Artwork captures, not from everything._
 
 Traditional CRM logic says:
 Do the work.
 Then:
 Document the work.
-Vitreen should collapse these into one action.
+Liquid Artwork should collapse these into one action.
 If a work is sent, remember it.
 If a price is discussed, remember it.
 If a collector asks about an artist, connect it.
@@ -395,7 +395,7 @@ Not the job.
 
 _Status: Partial — "To follow up today" exists; states are not yet deduced from activity._
 
-Vitreen does not treat collectors as leads moving through a funnel.
+Liquid Artwork does not treat collectors as leads moving through a funnel.
 No:
 
 - lead scoring;
@@ -405,7 +405,7 @@ No:
 - funnel obsession.
 
 But relationships have states.
-Vitreen can understand:
+Liquid Artwork can understand:
 
 ```
 new inquiry
@@ -419,7 +419,7 @@ sold
 
 The difference is important.
 A pipeline asks the user to maintain a model.
-Vitreen observes what actually happened.
+Liquid Artwork observes what actually happened.
 The state should emerge from the relationship.
 
 ## 14. AI HAS ONE PURPOSE
@@ -447,7 +447,7 @@ Not more synthetic.
 
 ## 15. GROUNDED, NOT GENERIC
 
-Vitreen works from the gallery's own records.
+Liquid Artwork works from the gallery's own records.
 Never invent:
 
 - price;
@@ -469,7 +469,7 @@ In this market, trust matters more than fluency.
 
 ## 16. HUMAN BY DESIGN
 
-Vitreen should never confuse assistance with substitution.
+Liquid Artwork should never confuse assistance with substitution.
 The gallery owns the relationship.
 The dealer knows things the software cannot fully represent.
 Tone.
@@ -491,15 +491,15 @@ Technology should strengthen the relationship, not impersonate it.
 
 _Status: Partial — a collector can be deleted; no full export, no private notes, no per-collector visibility. Deleting "everything about them" is not verified._
 
-Vitreen holds the conversations between a gallery and its collectors.
+Liquid Artwork holds the conversations between a gallery and its collectors.
 That is the most sensitive information a gallery has.
 The data belongs to the gallery.
-Not to Vitreen. Not to the AI.
+Not to Liquid Artwork. Not to the AI.
 The gallery can export everything, at any time.
 The gallery can delete a collector, and everything about them.
-Vitreen never uses one gallery's data to serve another.
-Vitreen never sends anything on its own.
-Vitreen says plainly what it reads and what it does not.
+Liquid Artwork never uses one gallery's data to serve another.
+Liquid Artwork never sends anything on its own.
+Liquid Artwork says plainly what it reads and what it does not.
 It reads what the gallery connects. Nothing else.
 A collector's information is not a lead list.
 It is never sold, never shared, never used to train models.
@@ -512,7 +512,7 @@ Continuity must not force people to expose everything to everyone.
 ## 18. GMAIL AND WHATSAPP ARE THE ENTRY POINT
 
 The gallery should not have to abandon the tools where relationships already exist.
-Vitreen enters through:
+Liquid Artwork enters through:
 
 - Gmail;
 - WhatsApp.
@@ -530,7 +530,7 @@ A shared memory of the relationship.
 
 _Status: Built — today, last week and a collectors book._
 
-The home of Vitreen should not be a dashboard of generic metrics.
+The home of Liquid Artwork should not be a dashboard of generic metrics.
 The home should answer:
 Who needs attention?
 What is happening in our relationships?
@@ -542,7 +542,7 @@ Follow up
 Information was sent and the relationship needs attention.
 New requests
 A collector is asking about a work.
-Vitreen should orient the team toward relationships requiring action.
+Liquid Artwork should orient the team toward relationships requiring action.
 Not toward abstract reporting.
 
 ## 20. THE COLLECTOR VIEW
@@ -606,7 +606,7 @@ reserved by → Thomas
 ```
 
 This matters because the relationship runs both ways.
-Vitreen should know:
+Liquid Artwork should know:
 who has a relationship with the work
 as well as:
 which works belong to the collector relationship.
@@ -615,7 +615,7 @@ which works belong to the collector relationship.
 
 _Status: Partial — the links exist; the graph as a model does not._
 
-Over time Vitreen creates a connected graph:
+Over time Liquid Artwork creates a connected graph:
 
 ```
 COLLECTOR
@@ -694,7 +694,7 @@ Context compounds.
 
 _Status: Not built._
 
-The first Vitreen loop is reactive.
+The first Liquid Artwork loop is reactive.
 A collector asks.
 The gallery answers.
 But once memory becomes reliable, the loop can reverse.
@@ -703,7 +703,7 @@ An artist becomes available.
 A reservation expires.
 A fair approaches.
 A collector has gone quiet.
-Vitreen can ask:
+Liquid Artwork can ask:
 Who should know?
 Then explain why.
 
@@ -726,7 +726,7 @@ Not marketing automation.
 
 _Status: Built — nothing is sent without a human._
 
-Vitreen should not turn relationship selling into mass marketing.
+Liquid Artwork should not turn relationship selling into mass marketing.
 No:
 Send this artwork to 472 contacts.
 Instead:
@@ -749,14 +749,14 @@ One assistant knows where the images are.
 Then someone leaves.
 Or is unavailable.
 The gallery should retain the relationship context without turning it into bureaucracy.
-Vitreen should make institutional memory possible while preserving personal relationships.
+Liquid Artwork should make institutional memory possible while preserving personal relationships.
 The collector should feel known by the gallery, not trapped inside one employee's inbox.
 
 ## 27. TEAM CONTINUITY
 
 _Status: Not built._
 
-Vitreen should eventually answer:
+Liquid Artwork should eventually answer:
 Who last spoke with Marie?
 What was promised?
 What did we send?
@@ -774,14 +774,14 @@ The product should make a small team behave like a team with excellent memory.
 
 ## 28. ARTLOGIC AND EXISTING SYSTEMS
 
-Vitreen does not need to replace inventory software to create value.
+Liquid Artwork does not need to replace inventory software to create value.
 Artlogic may remain the system where the gallery stores works.
-Vitreen can be the system that makes those records useful in relationships.
+Liquid Artwork can be the system that makes those records useful in relationships.
 
 ```
 ARTLOGIC / SPREADSHEET
         ↓
-      VITREEN
+      LIQUID ARTWORK
         ↓
 GMAIL / WHATSAPP / PDF
         ↓
@@ -792,7 +792,7 @@ COLLECTOR RELATIONSHIP
 
 Do not begin with replacement.
 Begin with connection.
-But do not permanently define Vitreen as a small add-on.
+But do not permanently define Liquid Artwork as a small add-on.
 Start as a layer. Earn the right to become infrastructure.
 
 ## 29. THE ICP
@@ -822,7 +822,7 @@ They are relationship continuity problems.
 
 ## 30. ART FIRST. DESIGN NEXT.
 
-Vitreen starts with art galleries.
+Liquid Artwork starts with art galleries.
 Focus creates learning.
 But the deeper pattern is:
 High-value objects sold through relationships rather than checkout.
@@ -976,10 +976,10 @@ Saying yes once opens the boundary for good.
 
 Who we are next to.
 Artlogic stores the works.
-Vitreen is what makes them useful in the relationship.
+Liquid Artwork is what makes them useful in the relationship.
 Arternal, ArtCloud: inventory and CRM, per user.
 Wati: a shared WhatsApp inbox. It does not know the works.
-Vitreen knows the works, the collector and the history,
+Liquid Artwork knows the works, the collector and the history,
 in the tools the gallery already uses.
 
 ## 36. POSITIONING
@@ -989,19 +989,19 @@ Keep artwork information moving. Keep collector conversations in memory.
 Market belief
 Because in art and design, the relationship is the business.
 Short definition
-Vitreen connects inventory, collectors and conversations.
+Liquid Artwork connects inventory, collectors and conversations.
 Expanded definition
-Vitreen brings artwork information into the conversations where galleries sell, remembers what happens with each collector, and carries that context into the next interaction.
+Liquid Artwork brings artwork information into the conversations where galleries sell, remembers what happens with each collector, and carries that context into the next interaction.
 Internal definition
-Vitreen is the relationship layer between gallery information and collector conversations.
+Liquid Artwork is the relationship layer between gallery information and collector conversations.
 Homepage hero (chosen 2026-09-29)
 Title: Relationship intelligence for selling art & design.
-Subtitle: Vitreen connects your inventory to Gmail and WhatsApp, and keeps each collector's history in one place.
-The subtitle is true for what Vitreen captures. It does not say "everything", and it promises no feature that does not exist (section 42).
+Subtitle: Liquid Artwork connects your inventory to Gmail and WhatsApp, and keeps each collector's history in one place.
+The subtitle is true for what Liquid Artwork captures. It does not say "everything", and it promises no feature that does not exist (section 42).
 
 French hero
 Title: L'intelligence relationnelle pour vendre l'art et le design.
-Subtitle: Vitreen connecte votre inventaire à Gmail et WhatsApp, et garde l'historique de chaque collectionneur au même endroit.
+Subtitle: Liquid Artwork connecte votre inventaire à Gmail et WhatsApp, et garde l'historique de chaque collectionneur au même endroit.
 "Couche" (layer) stays internal in French too.
 
 ## 37. THE DEMO
@@ -1010,18 +1010,18 @@ Never demo a feature list.
 Demo a relationship.
 Marie writes:
 Anything new from Sacha Elron?
-Vitreen knows:
+Liquid Artwork knows:
 
 - who Marie is;
 - that she received two Elron works previously;
 - that she tends to prefer larger formats;
 - that one price was previously discussed.
 
-Vitreen retrieves the available works.
+Liquid Artwork retrieves the available works.
 It prepares the reply.
 The gallery reviews.
 The gallery sends.
-Vitreen remembers:
+Liquid Artwork remembers:
 
 ```
 Marie
@@ -1035,10 +1035,10 @@ today
 
 Then ask:
 What has Marie seen from Elron this year?
-Vitreen answers.
+Liquid Artwork answers.
 Then:
 Who else asked about large Elron works?
-Vitreen answers.
+Liquid Artwork answers.
 That is the product.
 
 ## 38. NORTH STAR METRIC
@@ -1109,7 +1109,7 @@ Does this connect something currently fragmented?
 Does it reduce repeated work?
 Does it improve the next interaction?
 Will the gallery remember more because this exists?
-Will Vitreen know more tomorrow because it was used today?
+Will Liquid Artwork know more tomorrow because it was used today?
 If not:
 Do not build it.
 
@@ -1138,7 +1138,7 @@ The product should know more tomorrow because it was used today.
 
 Keep artwork information moving. Keep collector conversations in memory.
 Because in art and design, the relationship is the business.
-Vitreen makes artwork information available wherever the relationship happens.
+Liquid Artwork makes artwork information available wherever the relationship happens.
 It remembers what was discussed, what was sent, what mattered and what should happen next.
 The inventory gives the relationship substance.
 The conversation gives it context.
@@ -1149,7 +1149,7 @@ Nothing valuable gets rebuilt.
 Nothing important gets forgotten.
 Every conversation makes the relationship stronger.
 
-## 42. WHERE VITREEN IS TODAY
+## 42. WHERE LIQUID ARTWORK IS TODAY
 
 _Added 2026-09-29, checked against the code in `gallery-OS/dashboard`. Update
 it as the product moves; the thesis above does not change with it._
@@ -1183,16 +1183,16 @@ Not built:
 
 The status lines under section titles must be re-read each time the product moves.
 
-So "Vitreen remembers" is true only for what Vitreen captures. Never promise
+So "Liquid Artwork remembers" is true only for what Liquid Artwork captures. Never promise
 beyond that.
 
 Offer today: 3 founding galleries at €149/month (3 months minimum, then month
 to month); public price €249/month, or €199/month billed yearly. Per gallery,
 unlimited users, setup included, about a week. Partner is paused.
 
-Not part of Vitreen: viewingroom.studio (a separate product, no shared data)
+Not part of Liquid Artwork: viewingroom.studio (a separate product, no shared data)
 and R.R Studio (forart.world).
 
-Internal, never public copy: Vitreen prepares physical galleries for a web
+Internal, never public copy: Liquid Artwork prepares physical galleries for a web
 where collectors and AI agents ask galleries questions instead of browsing
 them. Clean, structured, connected information is what lets a gallery answer.

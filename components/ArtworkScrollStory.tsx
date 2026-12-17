@@ -1017,7 +1017,7 @@ function AvailabilitySession({ phase }: { phase: number }) {
   );
 }
 
-export function GalleryOSContinuousDemo({ step }: { step: number }) {
+export function ProductContinuousDemo({ step }: { step: number }) {
   const [phase, setPhase] = useState(0);
   const reduceMotion = useReducedMotion();
 
@@ -1146,7 +1146,7 @@ export default function ArtworkScrollStory() {
         subtitle="Every artwork, ready when it matters."
         hideHeader
         steps={STEPS}
-        renderVisual={(index) => <GalleryOSContinuousDemo step={index} />}
+        renderVisual={(index) => <ProductContinuousDemo step={index} />}
         compactMobileVisual
       />
     </div>

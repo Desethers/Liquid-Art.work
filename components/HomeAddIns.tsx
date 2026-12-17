@@ -3,7 +3,7 @@
 import { useLang } from "@/lib/lang";
 import {
   ConnectInventoryMockup,
-  GalleryOsSearchWidget,
+  InventorySearchWidget,
   WhatsAppPdfMockup,
 } from "@/components/shared/ArtworkAddInMocks";
 
@@ -16,7 +16,7 @@ export default function HomeAddIns() {
       logoClassName: "h-9 w-11",
       background:
         "radial-gradient(circle at 72% 34%, rgba(255,255,255,0.62) 0%, rgba(255,255,255,0.28) 24%, transparent 55%), radial-gradient(circle at 20% 14%, rgba(255,255,255,0.26) 0%, transparent 42%), linear-gradient(135deg, #D2E2F7 0%, #CFE0F5 100%)",
-      mock: <GalleryOsSearchWidget />,
+      mock: <InventorySearchWidget />,
     },
     {
       key: "whatsapp",

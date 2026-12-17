@@ -193,7 +193,7 @@ async function main() {
   const outputDir = path.resolve("./output");
   fs.mkdirSync(outputDir, { recursive: true });
 
-  console.log("🎨  Vitreen — Générateur de variations (Krea API)");
+  console.log("🎨  Liquid Artwork — Générateur de variations (Krea API)");
   console.log(`   Modèle génération : Flux Kontext (img2img, ${GEN_WIDTH}×${GEN_HEIGHT})`);
   console.log(`   Upscale           : Topaz Standard V2 → 4K (${OUT_WIDTH}×${OUT_HEIGHT})`);
   console.log(`   Source            : ${imagePath}\n`);

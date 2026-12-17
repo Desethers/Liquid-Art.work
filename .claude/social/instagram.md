@@ -1,6 +1,6 @@
-# Instagram — Vitreen
+# Instagram — Liquid Artwork
 
-> Pré-rempli depuis la page Notion _Idées à developper_ et le positionnement Vitreen. À enrichir avec les retours utilisateurs et les premiers posts validés.
+> Pré-rempli depuis la page Notion _Idées à developper_ et le positionnement Liquid Artwork. À enrichir avec les retours utilisateurs et les premiers posts validés.
 
 ## 1. Voix & ton
 
@@ -8,14 +8,14 @@
 - Texte court d'accroche en première ligne, puis caption longue OK
 - Pas d'emojis (sauf un point typographique style `—` ou `·`)
 - Pas de hashtag spam : 3-5 max, en bas de caption
-- "Nous" / "Vitreen" pour la marque ; on peut aussi laisser parler une œuvre, un accrochage, un workflow
+- "Nous" / "Liquid Artwork" pour la marque ; on peut aussi laisser parler une œuvre, un accrochage, un workflow
 
 ### Hooks qui marchent (à tester)
 
 - _"Aujourd'hui, dans la plupart des galeries…"_
 - _"Une œuvre. Quatre canaux. Un seul clic."_
 - _"Ce que les collectionneurs voient. Ce qu'ils ne voient pas."_
-- _"Avant Vitreen / Après Vitreen"_ (visuel split)
+- _"Avant Liquid Artwork / Après Liquid Artwork"_ (visuel split)
 
 ### Hooks à éviter
 
@@ -45,7 +45,7 @@ Idées :
 
 ### Pilier 2 — _Product moments_ — 25%
 
-Vitreen en action, mais raconté côté usage galeriste, pas côté UI.
+Liquid Artwork en action, mais raconté côté usage galeriste, pas côté UI.
 
 Idées :
 
@@ -80,7 +80,7 @@ Idées issues du Notion :
 
 - **Slide 1** : hook fort + visuel pleine page
 - **Slides 2-5** : l'idée déroulée, un point par slide, beaucoup d'air
-- **Dernière slide** : signature `Vitreen — le partenaire digital des galeries qui vendent` + CTA discret en bio
+- **Dernière slide** : signature `Liquid Artwork — le partenaire digital des galeries qui vendent` + CTA discret en bio
 
 ### Post unique (1 image)
 
@@ -100,7 +100,7 @@ Idées issues du Notion :
 
 ## 5. CTA
 
-- "Lien en bio" (renvoyer vers vitreen.art ou un cas client)
+- "Lien en bio" (renvoyer vers liquidart.work ou un cas client)
 - "DM us" pour les demandes spécifiques galeristes
 - Pas de "Cliquez ici", pas de "Profitez maintenant"
 
@@ -125,5 +125,5 @@ _(à remplir avec les brouillons rejetés et la raison)_
 - [ ] **Reel 15s** — Une œuvre → 4 canaux en split-screen
 - [ ] **Post** — Quote de Larry Gagosian sur la relation collectionneur (à vérifier)
 - [ ] **Carrousel industry take** — _"Pourquoi votre site galerie n'est pas une Viewing Room"_
-- [ ] **Story série** — _"24h dans une galerie qui utilise Vitreen"_
-- [ ] **Post** — Avant/Après — workflow expo en 4 outils vs workflow Vitreen
+- [ ] **Story série** — _"24h dans une galerie qui utilise Liquid Artwork"_
+- [ ] **Post** — Avant/Après — workflow expo en 4 outils vs workflow Liquid Artwork

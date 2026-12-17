@@ -82,7 +82,7 @@ const content = {
   },
 } as const;
 
-export default function WhoVitreenIsFor({ lang = "en" }: { lang?: Language }) {
+export default function WhoItIsFor({ lang = "en" }: { lang?: Language }) {
   const section = content[lang];
 
   return (

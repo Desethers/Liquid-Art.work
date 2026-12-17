@@ -1,4 +1,4 @@
-# Daily log tweets — Vitreen / Gallery OS
+# Daily log tweets — Liquid Artwork
 
 > Différent de `twitter.md` : ce fichier n'est **pas marketing**. Pas de growth, pas de campagne de lancement, pas de "building in public" générique. C'est de la documentation à faible effort : on analyse le log/note de la journée pour en ressortir des tweets concrets sur ce qui a été construit.
 >
@@ -6,7 +6,7 @@
 
 ## 1. Contexte produit
 
-Vitreen / Gallery OS aide les galeries à connecter :
+Liquid Artwork aide les galeries à connecter :
 
 - données d'œuvres, artistes, expositions
 - site web galerie
@@ -14,7 +14,7 @@ Vitreen / Gallery OS aide les galeries à connecter :
 - PDFs, sélections privées
 - communication collectionneurs
 
-Idée centrale : une galerie ne devrait pas avoir à ressaisir la même information d'œuvre dans les emails, PDFs, site et sélections. Vitreen n'est pas "une plateforme de plus" — c'est de l'infrastructure autour des workflows existants de la galerie.
+Idée centrale : une galerie ne devrait pas avoir à ressaisir la même information d'œuvre dans les emails, PDFs, site et sélections. Liquid Artwork n'est pas "une plateforme de plus" — c'est de l'infrastructure autour des workflows existants de la galerie.
 
 ## 2. Objectif éditorial
 
@@ -87,13 +87,13 @@ Documenter :
 
 > "Changed the Gmail mockup today.
 >
-> Instead of opening another dashboard, Vitreen opens inside the email flow.
+> Instead of opening another dashboard, Liquid Artwork opens inside the email flow.
 >
 > Small difference, but it makes the product feel less like software to manage and more like context available where the work happens."
 
 ### Note to self
 
-> "Note to self while building Vitreen:
+> "Note to self while building Liquid Artwork:
 >
 > Don't make galleries adapt to the software too early.
 >
@@ -119,7 +119,7 @@ Si la note est mince : ne pas inventer de grandes affirmations. Prendre le plus 
 - Tweets en anglais, pas de hashtags, pas d'emojis, pas de ton marketing
 - Courts pour la plupart (format X) ; ok si un peu plus long quand l'idée a besoin d'espace
 - Préférer les détails de workflow concrets aux affirmations abstraites
-- Ne pas sur-expliquer Vitreen à chaque tweet
+- Ne pas sur-expliquer Liquid Artwork à chaque tweet
 - Ne pas faire sonner le produit plus gros que ce qui a été réellement construit
 
 ## 7. Exemples
