@@ -3,7 +3,7 @@ import type { NextConfig } from "next";
 /* Sites autorisés à afficher celui-ci dans une iframe. Ajouter ici l'origine
  * exacte (https://…) d'un site tiers, un portfolio par exemple. Pas de
  * X-Frame-Options : il ne sait pas lister d'origines et ferait doublon. */
-const FRAME_ANCESTORS = ["'self'"];
+const FRAME_ANCESTORS = ["'self'", "https://rr-design.vercel.app"];
 
 /* CSP volontairement partielle : ni script-src ni connect-src, car l'agenda
  * Cal.com, Vercel Analytics et les scripts inline de Next devraient d'abord
