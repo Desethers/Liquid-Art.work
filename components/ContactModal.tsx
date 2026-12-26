@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { AnimatePresence, motion } from "framer-motion";
 import { useLang } from "@/lib/lang";
+import { CONTACT_ERRORS, CONTACT_LIMITS, type ContactErrorCode } from "@/lib/contact";
 import Cal, { getCalApi } from "@calcom/embed-react";
 import { Button } from "@/components/ui/Button";
 
@@ -23,7 +24,7 @@ const inputClass =
  * CTA without duplicating the form.
  */
 export default function ContactModal() {
-  const { t } = useLang();
+  const { t, lang } = useLang();
   const [open, setOpen] = useState(false);
   const [form, setForm] = useState({ nom: "", galerie: "", email: "", projet: "" });
   const [view, setView] = useState<"book" | "write">("book");
@@ -90,12 +91,13 @@ export default function ContactModal() {
         body: JSON.stringify(form),
       });
       if (!res.ok) {
-        const data = await res.json().catch(() => ({}));
-        throw new Error(data.error || "Erreur lors de l'envoi");
+        const data: { code?: ContactErrorCode } = await res.json().catch(() => ({}));
+        setSendError(CONTACT_ERRORS[lang][data.code ?? "server"] ?? CONTACT_ERRORS[lang].server);
+        return;
       }
       setSubmitted(true);
-    } catch (err) {
-      setSendError(err instanceof Error ? err.message : "Erreur lors de l'envoi");
+    } catch {
+      setSendError(CONTACT_ERRORS[lang].server);
     } finally {
       setSending(false);
     }
@@ -220,6 +222,7 @@ export default function ContactModal() {
                   placeholder={t.nav.modal.fields.nom}
                   value={form.nom}
                   onChange={handleFormChange}
+                  maxLength={CONTACT_LIMITS.nom}
                   required
                   className={inputClass}
                 />
@@ -229,6 +232,7 @@ export default function ContactModal() {
                   placeholder={t.nav.modal.fields.galerie}
                   value={form.galerie}
                   onChange={handleFormChange}
+                  maxLength={CONTACT_LIMITS.galerie}
                   required
                   className={inputClass}
                 />
@@ -238,6 +242,7 @@ export default function ContactModal() {
                   placeholder={t.nav.modal.fields.email}
                   value={form.email}
                   onChange={handleFormChange}
+                  maxLength={CONTACT_LIMITS.email}
                   required
                   className={inputClass}
                 />
@@ -246,6 +251,7 @@ export default function ContactModal() {
                   placeholder={t.nav.modal.fields.projet}
                   value={form.projet}
                   onChange={handleFormChange}
+                  maxLength={CONTACT_LIMITS.projet}
                   required
                   rows={4}
                   className={`${inputClass} resize-none`}

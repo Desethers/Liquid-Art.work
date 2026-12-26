@@ -1,5 +1,32 @@
 import type { NextConfig } from "next";
 
+/* Sites autorisés à afficher celui-ci dans une iframe. Ajouter ici l'origine
+ * exacte (https://…) d'un site tiers, un portfolio par exemple. Pas de
+ * X-Frame-Options : il ne sait pas lister d'origines et ferait doublon. */
+const FRAME_ANCESTORS = ["'self'"];
+
+/* CSP volontairement partielle : ni script-src ni connect-src, car l'agenda
+ * Cal.com, Vercel Analytics et les scripts inline de Next devraient d'abord
+ * être vérifiés un par un en conditions réelles. */
+const SECURITY_HEADERS = [
+  {
+    key: "Content-Security-Policy",
+    value: [
+      `frame-ancestors ${FRAME_ANCESTORS.join(" ")}`,
+      "base-uri 'self'",
+      "object-src 'none'",
+      "form-action 'self'",
+    ].join("; "),
+  },
+  { key: "Strict-Transport-Security", value: "max-age=63072000" },
+  { key: "X-Content-Type-Options", value: "nosniff" },
+  { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+  {
+    key: "Permissions-Policy",
+    value: "camera=(), microphone=(), geolocation=(), browsing-topics=()",
+  },
+];
+
 const nextConfig: NextConfig = {
   devIndicators: false,
   turbopack: {
@@ -11,6 +38,9 @@ const nextConfig: NextConfig = {
     qualities: [75, 92],
     // Photos Unsplash (licence libre) servies depuis leur CDN.
     remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }],
+  },
+  async headers() {
+    return [{ source: "/:path*", headers: SECURITY_HEADERS }];
   },
   async redirects() {
     /* L'ordre compte : Next applique la première règle qui matche et renvoie
