@@ -25,7 +25,7 @@ const COPY: Record<"en" | "fr", Copy> = {
     label: "Early Access",
     price: "€49",
     per: "/month",
-    description: "Your artwork inventory, connected to Gmail and WhatsApp.",
+    description: "The assistant, your inventory and your collectors’ history.",
     features: [
       {
         title: "Artwork inventory",
@@ -36,8 +36,9 @@ const COPY: Record<"en" | "fr", Copy> = {
         detail: "Find and share artwork information directly from your conversations.",
       },
       {
-        title: "Artwork activity",
-        detail: "Keep track of which works you’ve shared and with whom.",
+        title: "Conversations",
+        detail:
+          "See who is waiting for a reply, who to follow up with and which works each collector received.",
       },
     ],
     terms: "No commitment. Cancel anytime.",
@@ -49,7 +50,7 @@ const COPY: Record<"en" | "fr", Copy> = {
     label: "Offre de lancement",
     price: "49 €",
     per: "/mois",
-    description: "Votre inventaire d’œuvres, connecté à Gmail et WhatsApp.",
+    description: "L’assistant, votre inventaire et l’historique de vos collectionneurs.",
     features: [
       {
         title: "Inventaire des œuvres",
@@ -61,8 +62,9 @@ const COPY: Record<"en" | "fr", Copy> = {
           "Retrouvez et partagez les informations de vos œuvres directement depuis vos conversations.",
       },
       {
-        title: "Suivi des œuvres",
-        detail: "Retrouvez quelles œuvres ont été partagées et avec quels contacts.",
+        title: "Conversations",
+        detail:
+          "Voyez qui attend une réponse, qui relancer et quelles œuvres chaque collectionneur a reçues.",
       },
     ],
     terms: "Sans engagement. Résiliable à tout moment.",

@@ -8,20 +8,28 @@ const ease = [0.16, 1, 0.3, 1] as const;
 
 const ITEMS = [
   {
-    q: "Liquid Artwork remplace-t-il Artlogic ?",
-    a: "Non. Liquid Artwork fonctionne à côté, à partir de vos exports Artlogic — ou de vos tableurs et dossiers — et rend ces informations utilisables dans vos conversations WhatsApp.",
+    q: "L’assistant écrit-il seul à mes collectionneurs ?",
+    a: "Non. Il prépare la fiche ou la réponse. Une personne de votre équipe la relit et l’envoie, depuis votre Gmail ou votre WhatsApp.",
   },
   {
-    q: "Dois-je d’abord migrer ma base ?",
-    a: "Non. Nous connectons ce que vous avez déjà. Si vos informations d’œuvres ne sont pas encore structurées, Liquid Artwork peut s’en charger.",
+    q: "Peut-il se tromper de prix ?",
+    a: "Il prend les prix et les disponibilités dans vos fiches et n’en invente jamais. Si l’information manque, il le dit. Gardez vos fiches à jour et ses réponses le seront aussi.",
   },
   {
-    q: "Liquid Artwork envoie-t-il des messages aux collectionneurs automatiquement ?",
-    a: "Non. Liquid Artwork prépare la fiche et note pour qui elle est. Une personne de votre équipe la transfère toujours, depuis son propre WhatsApp.",
+    q: "Lit-il tous mes messages ?",
+    a: "Non. Dans Gmail, il garde les fils que vous ouvrez avec le module et les réponses à vos envois faits avec Liquid Artwork. Votre WhatsApp habituel n’est pas lu : seules les œuvres préparées pour un collectionneur sont notées.",
+  },
+  {
+    q: "Dois-je remplir un CRM ?",
+    a: "Pas pour ce que vous envoyez avec Liquid Artwork : l’œuvre, le collectionneur et la date rejoignent son historique. Vous pouvez y ajouter des notes et des relances.",
+  },
+  {
+    q: "Remplace-t-il Artlogic ?",
+    a: "Non. Il fonctionne à côté, à partir de vos exports Artlogic ou de vos tableurs.",
   },
   {
     q: "Que se passe-t-il si j’arrête ?",
-    a: "Vous gardez vos données : elles appartiennent à votre galerie. Votre inventaire vous est rendu sur simple demande.",
+    a: "Vos données appartiennent à votre galerie. Votre inventaire vous est rendu sur simple demande.",
   },
 ] as const;
 

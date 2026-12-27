@@ -12,16 +12,16 @@ import { alternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: {
-    absolute: "Liquid Artwork — Votre inventaire dans Gmail et WhatsApp",
+    absolute: "Liquid Artwork — L’assistant de vente des galeries d’art",
   },
   description:
-    "Retrouvez n’importe quelle œuvre de votre inventaire et envoyez sa fiche depuis Gmail ou WhatsApp. Pour les galeries d’art, marchands de design et antiquaires.",
+    "Un assistant qui connaît vos œuvres, prépare vos envois dans Gmail et WhatsApp, et garde l’historique de chaque collectionneur. C’est toujours vous qui envoyez.",
   alternates: alternates("fr", "/"),
   openGraph: {
     url: "/fr",
-    title: "Liquid Artwork — Votre inventaire dans Gmail et WhatsApp",
+    title: "Liquid Artwork — L’assistant de vente des galeries d’art",
     description:
-      "Retrouvez n’importe quelle œuvre de votre inventaire et envoyez sa fiche depuis Gmail ou WhatsApp. Pour les galeries d’art, marchands de design et antiquaires.",
+      "Un assistant qui connaît vos œuvres, prépare vos envois dans Gmail et WhatsApp, et garde l’historique de chaque collectionneur. C’est toujours vous qui envoyez.",
   },
 };
 

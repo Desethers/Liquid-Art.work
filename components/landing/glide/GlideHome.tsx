@@ -159,7 +159,7 @@ type HeroLang = "en" | "fr";
 const HERO_COPY = {
   en: {
     gmail: [
-      { name: "Marie Beaumont", text: "Is Van Gogh’s Self-Portrait available?", time: "09:41" },
+      { name: "Marie Beaumont", text: "Anything new from Sacha Elron?", time: "09:41" },
       { name: "Thomas Baur", text: "Price and provenance for Breuer’s B64 chair?", time: "10:12" },
       {
         name: "Clara Fournier",
@@ -181,7 +181,7 @@ const HERO_COPY = {
     gmail: [
       {
         name: "Marie Beaumont",
-        text: "L’Autoportrait de Van Gogh est-il disponible ?",
+        text: "Avez-vous du nouveau de Sacha Elron ?",
         time: "09:41",
       },
       {
@@ -439,56 +439,38 @@ export function GlideHero({
       }`}
     >
       <div className="mx-auto flex max-w-6xl flex-col items-center pt-12 text-center md:pt-20">
-        {/* FR phones: lines break only at the <br>s, so an object opening its
-            slot widens its own line instead of pushing words (or the final
-            period) onto a new one. One object shows at a time, so the widest
-            line, "ce qui ne se vend pas", fits down to a 300px-wide screen. */}
         <h1
-          className={`m-0 mx-auto max-w-5xl font-display font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] md:text-[68px] ${
-            fr
-              ? "whitespace-nowrap text-[clamp(28px,9vw,44px)] md:whitespace-normal md:text-balance"
-              : "text-balance text-[clamp(30px,9vw,44px)]"
+          className={`m-0 mx-auto max-w-5xl whitespace-nowrap font-display font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] md:text-[68px] ${
+            fr ? "text-[clamp(28px,9vw,44px)]" : "text-[clamp(30px,10vw,48px)]"
           }`}
         >
+          {/* Phones: lines break only at the <br>s, so a slot that opens never
+              pushes a word onto the next line. */}
           {fr ? (
             <>
-              <span className="hero-reveal hero-d-1 md:block lg:whitespace-nowrap">
-                Vendez
-                <HeroObjects object="poster" order={1} />
-                <br className="md:hidden" /> ce qui ne se vend pas
+              <span className="hero-reveal hero-d-1 md:block">
+                L’intelligence
+                <br className="md:hidden" /> relationnelle
                 <br className="md:hidden" />
               </span>{" "}
-              <span className="hero-reveal hero-d-2 md:block lg:whitespace-nowrap">
-                {/* Phones: the chair opens the last line, just before "comme". */}
-                <span className="md:hidden">
-                  <HeroObjects object="chair" order={2} spaceBefore={false} />
-                </span>{" "}
-                comme
-                <span className="hidden md:contents">
-                  <HeroObjects object="chair" order={2} />
-                </span>{" "}
-                le reste
-                <HeroObjects object="dog" order={3} spaceAfter={false} />.
+              <span className="hero-reveal hero-d-2 md:block">
+                pour vendre
+                <HeroObjects object="poster" order={1} />
+                <br className="md:hidden" /> l’art et le design.
               </span>
             </>
           ) : (
             <>
-              <span className="hero-reveal hero-d-1 md:block lg:whitespace-nowrap">
-                Sell what
-                <HeroObjects object="poster" order={1} />
-                <br className="md:hidden" /> doesn&rsquo;t sell
-                {/* Phones: the chair sits between "sell" and "like". */}
-                <span className="md:hidden">
-                  <HeroObjects object="chair" order={2} />
-                </span>
+              <span className="hero-reveal hero-d-1 md:block">
+                Relationship
+                <br className="md:hidden" /> intelligence
+                <br className="md:hidden" />
               </span>{" "}
-              <span className="hero-reveal hero-d-2 md:block lg:whitespace-nowrap">
-                like
-                <span className="hidden md:contents">
-                  <HeroObjects object="chair" order={2} />
-                </span>
-                <br className="md:hidden" /> everything
-                <HeroObjects object="dog" order={3} /> else.
+              <span className="hero-reveal hero-d-2 md:block">
+                for selling
+                <HeroObjects object="poster" order={1} />
+                <br className="md:hidden" /> art &amp;
+                <HeroObjects object="chair" order={2} /> design.
               </span>
             </>
           )}
@@ -496,8 +478,8 @@ export function GlideHero({
 
         <p className="hero-soft hero-d-2 mt-6 max-w-2xl text-balance text-[16px] leading-[1.55] text-[#6B6A67] md:mt-9 md:text-[19px] md:leading-[1.6]">
           {fr
-            ? "Liquid Artwork connecte votre inventaire à Gmail et WhatsApp."
-            : "Liquid Artwork connects your inventory to Gmail and WhatsApp."}
+            ? "Un assistant qui connaît vos œuvres, prépare vos envois et garde l’historique de chaque collectionneur."
+            : "An assistant that knows your works, prepares what you send and keeps each collector’s history."}
         </p>
 
         <div className="hero-soft hero-d-3 mt-10 flex w-full justify-center md:mt-12">

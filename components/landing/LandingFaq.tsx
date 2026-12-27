@@ -8,20 +8,28 @@ const ease = [0.16, 1, 0.3, 1] as const;
 
 const ITEMS = [
   {
-    q: "Does Liquid Artwork replace Artlogic?",
-    a: "No. Liquid Artwork works alongside it, from your Artlogic exports — or from spreadsheets and folders — and makes that information usable in your WhatsApp conversations.",
+    q: "Does the assistant write to my collectors on its own?",
+    a: "No. It prepares the card or the reply. Someone on your team reads it and sends it, from your own Gmail or WhatsApp.",
   },
   {
-    q: "Do I need to migrate my database first?",
-    a: "No. We connect what you already have. If your artwork information isn't structured yet, Liquid Artwork can build that part for you.",
+    q: "Can it get a price wrong?",
+    a: "It takes prices and availability from your records and never makes one up. If the information is missing, it says so. Keep your records up to date and its answers will be too.",
   },
   {
-    q: "Does Liquid Artwork send messages to collectors automatically?",
-    a: "No. Liquid Artwork prepares the card and notes who it is for. A person on your team always forwards it, from their own WhatsApp.",
+    q: "Does it read all my messages?",
+    a: "No. In Gmail, it keeps the threads you open with the add-in and the replies to what you sent with Liquid Artwork. Your usual WhatsApp is not read: only the works you prepare for a collector are recorded.",
+  },
+  {
+    q: "Do I have to fill in a CRM?",
+    a: "Not for what you send with Liquid Artwork: the work, the collector and the date are added to their history. You can add notes and follow-ups yourself.",
+  },
+  {
+    q: "Does it replace Artlogic?",
+    a: "No. It works alongside it, from your Artlogic exports, or from spreadsheets.",
   },
   {
     q: "What happens if I stop?",
-    a: "You keep your data: it belongs to your gallery. Your inventory is handed back to you on request.",
+    a: "Your data belongs to your gallery. Your inventory is handed back to you on request.",
   },
 ] as const;
 

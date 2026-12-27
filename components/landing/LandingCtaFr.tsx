@@ -49,8 +49,8 @@ export default function LandingCtaFr() {
       <section className="bg-white px-4 py-24 md:px-6 md:py-32">
         <Heading
           eyebrow="Démo"
-          title="Voyez-le sur votre propre inventaire."
-          sub="Trente minutes, sur une vraie demande de collectionneur."
+          title="Voyez-le répondre à l’un de vos collectionneurs."
+          sub="Trente minutes, avec vos propres œuvres."
         />
         <div className="mt-10 flex flex-col items-center gap-4 md:mt-12">
           <EmailCta lang="fr" />

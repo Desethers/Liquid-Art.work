@@ -50,8 +50,8 @@ export default function LandingCta() {
       <section className="bg-white px-4 py-24 md:px-6 md:py-32">
         <Heading
           eyebrow="Demo"
-          title="See it on your own inventory."
-          sub="Thirty minutes, on a real collector request."
+          title="See it answer one of your collectors."
+          sub="Thirty minutes, with your own works."
         />
         <div className="mt-10 flex flex-col items-center gap-4 md:mt-12">
           <EmailCta lang="en" />

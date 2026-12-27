@@ -11,15 +11,15 @@ import LandingCta from "@/components/landing/LandingCta";
 import { alternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
-  title: { absolute: "Liquid Artwork — Your inventory in Gmail and WhatsApp" },
+  title: { absolute: "Liquid Artwork — The sales assistant for art galleries" },
   description:
-    "Find any work in your inventory and send its details from Gmail or WhatsApp. For art galleries, design and antique dealers.",
+    "An assistant that knows your works, prepares what you send in Gmail and WhatsApp, and keeps each collector’s history. You always send.",
   alternates: alternates("en", "/"),
   openGraph: {
     url: "/",
-    title: "Liquid Artwork — Your inventory in Gmail and WhatsApp",
+    title: "Liquid Artwork — The sales assistant for art galleries",
     description:
-      "Find any work in your inventory and send its details from Gmail or WhatsApp. For art galleries, design and antique dealers.",
+      "An assistant that knows your works, prepares what you send in Gmail and WhatsApp, and keeps each collector’s history. You always send.",
   },
 };
 

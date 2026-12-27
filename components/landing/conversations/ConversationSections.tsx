@@ -107,9 +107,9 @@ export type ConversationSectionsCopy = {
 
 export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
   migration: {
-    eyebrow: "Migration",
-    title: "We move your spreadsheet into Liquid Artwork.",
-    sub: "Then every work is ready in Gmail and WhatsApp.",
+    eyebrow: "Setup",
+    title: "It answers from your own records.",
+    sub: "We load them from the spreadsheet you have.",
     stages: [
       { k: "Your spreadsheet", v: "Excel, Google Sheets or an Artlogic export. As it is." },
       {
@@ -129,7 +129,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     badge: "We handle the whole migration",
     line: "About a week, nothing to retype on your side.",
     security: {
-      title: "Your data stays yours.",
+      title: "Your collectors stay yours.",
       items: [
         { k: "Your own space", v: "Each gallery has its own database, never shared elsewhere." },
         { k: "Encrypted", v: "Works and collectors encrypted, in transit and at rest." },
@@ -169,14 +169,14 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
   },
   block: {
     eyebrow: "Reply",
-    title: "Your inventory, in every conversation.",
+    title: "It prepares. You send.",
     sub: "In Gmail and on WhatsApp.",
   },
   feed: {
     eyebrow: "Remember",
-    title: "Every exchange, remembered.",
-    sub: "The conversation stays with the collector.",
-    line: "See the question, your reply and the work you shared in one history.",
+    title: "Know who to write to today.",
+    sub: "And what was said last time.",
+    line: "Conversations opens on the requests to answer and the follow-ups you set. Behind each name: what they asked, what you sent, and when.",
     kinds: [
       { label: "Inquiry waiting", body: "A collector asked. No answer yet." },
       { label: "New exchange", body: "A message came in, or a work went out." },
@@ -257,7 +257,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
         v: "The work goes into your reply, with its image and price. You hit send.",
       },
     ],
-    line: "Works in Gmail, inside the reply you are writing.",
+    line: "Open a thread with the add-in and it joins the collector’s history.",
   },
   whatsapp: {
     eyebrow: "WhatsApp",
@@ -309,9 +309,9 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
 
 export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
   migration: {
-    eyebrow: "Migration",
-    title: "Nous transférons votre tableur dans Liquid Artwork.",
-    sub: "Ensuite, chaque œuvre est prête dans Gmail et WhatsApp.",
+    eyebrow: "Installation",
+    title: "Il répond à partir de vos fiches.",
+    sub: "Nous les chargeons depuis votre tableur.",
     stages: [
       { k: "Votre tableur", v: "Excel, Google Sheets ou un export Artlogic. Tel quel." },
       {
@@ -334,7 +334,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     badge: "Nous nous occupons de toute la migration",
     line: "Une semaine environ, rien à ressaisir de votre côté.",
     security: {
-      title: "Vos données restent les vôtres.",
+      title: "Vos collectionneurs restent les vôtres.",
       items: [
         {
           k: "Votre espace",
@@ -380,14 +380,14 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
   },
   block: {
     eyebrow: "Répondre",
-    title: "Votre inventaire, dans chaque conversation.",
+    title: "Il prépare. Vous envoyez.",
     sub: "Dans Gmail et sur WhatsApp.",
   },
   feed: {
     eyebrow: "Se souvenir",
-    title: "Chaque échange, mémorisé.",
-    sub: "La conversation reste liée au collectionneur.",
-    line: "Retrouvez la question, votre réponse et l’œuvre partagée dans un même historique.",
+    title: "Sachez à qui écrire aujourd’hui.",
+    sub: "Et ce qui s’est dit la dernière fois.",
+    line: "Conversations s’ouvre sur les demandes à traiter et les relances que vous avez prévues. Derrière chaque nom : ce qu’il a demandé, ce que vous avez envoyé, et quand.",
     kinds: [
       { label: "Demande en attente", body: "Un collectionneur a demandé. Pas encore de réponse." },
       { label: "Nouvel échange", body: "Un message est arrivé, ou une œuvre est partie." },
@@ -468,7 +468,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
         v: "L’œuvre entre dans votre réponse, avec son image et son prix. C’est vous qui envoyez.",
       },
     ],
-    line: "Fonctionne dans Gmail, dans la réponse que vous écrivez.",
+    line: "Ouvrez un fil avec le module : il rejoint l’historique du collectionneur.",
   },
   whatsapp: {
     eyebrow: "WhatsApp",
