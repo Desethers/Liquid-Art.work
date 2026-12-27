@@ -53,15 +53,10 @@ const nextConfig: NextConfig = {
        * (2026-12). Les anciens domaines renvoient chaque chemin directement vers
        * replywith.art en 301, sans chaîne, pour transférer le référencement.
        * Le site est passé de liquidart.work à replywith.art le 2026-12-27.
+       * liquidart.work n'est volontairement pas redirigé : il servira à un
+       * autre projet.
        * En tête de liste : l'hôte passe avant tout le reste. */
-      ...[
-        "liquidart.work",
-        "www.liquidart.work",
-        "goodart.works",
-        "www.goodart.works",
-        "vitreen.art",
-        "www.vitreen.art",
-      ].map((value) => ({
+      ...["goodart.works", "www.goodart.works", "vitreen.art", "www.vitreen.art"].map((value) => ({
         source: "/:path*",
         has: [{ type: "host" as const, value }],
         destination: "https://replywith.art/:path*",

@@ -2,8 +2,8 @@
 
 > **Renommage (2026-12-13) :** Good Artworks (ex-Vitreen) est devenu **Liquid
 > Artwork**, domaine canonique https://replywith.art depuis le 2026-12-27
-> (liquidart.work et vitreen.art redirigent en 301 ; la marque reste Liquid
-> Artwork). Identifiants nettoyés le 2026-12-17
+> (vitreen.art redirige en 301 ; **liquidart.work ne redirige pas**, il est
+> réservé à un autre projet). Identifiants nettoyés le 2026-12-17
 > (package `liquid-artwork`, cookie `la-lang`, `WhoItIsFor`,
 > `DashboardOverviewMock`, `liquid-artwork-playbook.md`, entrées de
 > `.claude/launch.json`). Gardent un ancien nom : l'e-mail d'envoi du
