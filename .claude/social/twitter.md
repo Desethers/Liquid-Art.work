@@ -87,7 +87,7 @@ Idées :
 
 - **Tweet 1** : hook + tease (la promesse de ce qu'on va apprendre)
 - **Tweets 2-N** : un point par tweet, pas de wall of text
-- **Dernier tweet** : récap court + lien liquidart.work OU follow CTA discret
+- **Dernier tweet** : récap court + lien replywith.art OU follow CTA discret
 - Pas de "1/" à la fin du premier tweet — la numérotation indispose
 
 ### Reply
@@ -102,7 +102,7 @@ Idées :
 
 ## 5. CTA
 
-- Lien direct vers liquidart.work OU une page produit spécifique (pas de bio link inutile sur X)
+- Lien direct vers replywith.art OU une page produit spécifique (pas de bio link inutile sur X)
 - "DM open if you run a gallery" — ouvert, conversationnel
 - Pas de "Sign up now" ou "Book a demo" en hook
 

@@ -84,4 +84,4 @@ Calendrier à maintenir : prévoir 1-2 contenus signature autour de chaque pic.
 
 - Page Notion _Idées à developper_ — `33f0b73f1fb780ee9f7be92f1e430f79`
 - `CLAUDE.md` à la racine — positionnement, voix, vocabulaire produit
-- Site Liquid Artwork — liquidart.work
+- Site Liquid Artwork — replywith.art

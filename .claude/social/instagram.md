@@ -100,7 +100,7 @@ Idées issues du Notion :
 
 ## 5. CTA
 
-- "Lien en bio" (renvoyer vers liquidart.work ou un cas client)
+- "Lien en bio" (renvoyer vers replywith.art ou un cas client)
 - "DM us" pour les demandes spécifiques galeristes
 - Pas de "Cliquez ici", pas de "Profitez maintenant"
 

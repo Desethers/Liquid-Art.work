@@ -51,12 +51,20 @@ const nextConfig: NextConfig = {
     return [
       /* Vitreen est devenu Good Artworks (2026-11), puis Liquid Artwork
        * (2026-12). Les anciens domaines renvoient chaque chemin directement vers
-       * liquidart.work en 301, sans chaîne, pour transférer le référencement.
+       * replywith.art en 301, sans chaîne, pour transférer le référencement.
+       * Le site est passé de liquidart.work à replywith.art le 2026-12-27.
        * En tête de liste : l'hôte passe avant tout le reste. */
-      ...["goodart.works", "www.goodart.works", "vitreen.art", "www.vitreen.art"].map((value) => ({
+      ...[
+        "liquidart.work",
+        "www.liquidart.work",
+        "goodart.works",
+        "www.goodart.works",
+        "vitreen.art",
+        "www.vitreen.art",
+      ].map((value) => ({
         source: "/:path*",
         has: [{ type: "host" as const, value }],
-        destination: "https://liquidart.work/:path*",
+        destination: "https://replywith.art/:path*",
         statusCode: 301 as const,
       })),
       /* Studio a quitté Liquid Artwork : le site vit désormais sur son propre domaine.
