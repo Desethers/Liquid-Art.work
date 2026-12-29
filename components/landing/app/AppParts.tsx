@@ -1,24 +1,15 @@
-import type { ReactNode } from "react";
 import {
   ArrowRight,
   ArrowUp,
   CalendarHeart,
   Copy,
-  Handshake,
-  History,
-  Image as ImageIcon,
-  LogOut,
   Mail,
-  PanelLeftClose,
   Phone,
   Search,
   Settings,
-  Sparkles,
   Store,
   Sun,
-  Users,
   X,
-  type LucideIcon,
 } from "lucide-react";
 
 /*
@@ -26,8 +17,7 @@ import {
  * classes, filled with the demo gallery. Nothing here is drawn for the site.
  * When a screen changes in the app, change it here too.
  *
- *   Shell.tsx, SideNav.tsx      → AppFrame
- *   PileHome.tsx                → Pile, NextUp, HomeHeader
+ *   PileHome.tsx                → Pile, NextUp
  *   UnderPile.tsx               → WorksRow, ExchangesCard
  *   AssistantChat.tsx           → AssistantBar, AssistantPanel
  *   ContactsBrowser.tsx         → ContactsList
@@ -231,130 +221,6 @@ const MARK = {
   fair: { icon: CalendarHeart, tone: "bg-rose-50 text-rose-600" },
 } as const;
 
-/* ─── Shell.tsx + SideNav.tsx ──────────────────────────────────────────── */
-
-const row =
-  "flex items-center gap-2.5 whitespace-nowrap rounded-lg px-2.5 py-[7px] text-[13px] transition-colors";
-
-function NavRow({
-  icon: Icon,
-  label,
-  active,
-}: {
-  icon: LucideIcon;
-  label: string;
-  active?: boolean;
-}) {
-  return (
-    <span
-      className={`${row} ${active ? "bg-white font-medium text-zinc-950 shadow-[0_0_0_1px_rgb(0_0_0/0.06)]" : "text-zinc-600"}`}
-    >
-      <Icon size={15} strokeWidth={1.75} className={active ? "text-zinc-900" : "text-zinc-400"} />
-      {label}
-    </span>
-  );
-}
-
-/** The app's window: the menu on the grey ground, the page as a white sheet, and the assistant's panel as a second one. */
-export function AppFrame({
-  lang,
-  children,
-  panel,
-  className = "",
-}: {
-  lang: Lang;
-  children: ReactNode;
-  panel?: ReactNode;
-  className?: string;
-}) {
-  const t = L[lang];
-  return (
-    <div
-      aria-hidden="true"
-      className={`flex gap-1.5 overflow-hidden rounded-[26px] bg-zinc-100 p-1.5 text-left font-sans ring-1 ring-black/[0.06] ${className}`}
-    >
-      <aside className="hidden w-60 shrink-0 flex-col lg:flex">
-        <div className="flex items-start justify-between pb-2 pl-4 pr-3 pt-5">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/app/wordmark.png"
-            alt=""
-            width={1125}
-            height={625}
-            className="h-7 w-auto px-1"
-          />
-          <span className="rounded-lg p-2 text-zinc-500">
-            <PanelLeftClose size={17} strokeWidth={1.75} />
-          </span>
-        </div>
-        <div className="relative mx-3 mt-3">
-          <Search size={13} className="absolute left-2.5 top-1/2 -translate-y-1/2 text-zinc-400" />
-          <span className="block w-full rounded-lg bg-white py-[7px] pl-8 pr-2 text-[13px] text-zinc-500 ring-1 ring-zinc-200">
-            {t.search}
-          </span>
-        </div>
-        <nav className="mt-4 flex flex-col gap-0.5 px-3">
-          <NavRow icon={Sun} label={t.today} active />
-          <NavRow icon={Sparkles} label={t.assistant} />
-          <NavRow icon={Users} label={t.contacts} />
-          <NavRow icon={History} label={t.activity} />
-          <NavRow icon={ImageIcon} label={t.artworks} />
-          <NavRow icon={Handshake} label={t.offers} />
-        </nav>
-        <div className="mt-6 px-3">
-          <p className="px-2.5 pb-1.5 text-[12px] font-medium text-zinc-400">{t.groups}</p>
-          {[
-            [t.collectors, "bg-orange-300"],
-            [t.decorators, "bg-teal-300"],
-          ].map(([g, dot]) => (
-            <span key={g} className={`${row} text-zinc-600`}>
-              <span className={`mx-[3.5px] h-2 w-2 shrink-0 rounded-full ${dot}`} />
-              <span className="truncate">{g}</span>
-            </span>
-          ))}
-        </div>
-        <div className="mt-6 px-3">
-          <p className="px-2.5 pb-1.5 text-[12px] font-medium text-zinc-400">{t.account}</p>
-          <NavRow icon={Settings} label={t.settings} />
-        </div>
-        <div className="mt-auto px-3 pb-3">
-          <div className="mb-3 rounded-xl border border-zinc-200 bg-white p-3">
-            <p className="text-[12px] font-medium text-zinc-900">{t.trial}</p>
-            <div className="mt-2 h-1 overflow-hidden rounded-full bg-zinc-100">
-              <div className="h-full w-full rounded-full bg-emerald-500" />
-            </div>
-            <span className="mt-3 flex h-8 items-center justify-center rounded-lg bg-zinc-900 text-[12px] font-medium text-white">
-              {t.keep}
-            </span>
-          </div>
-          <div className="flex items-center gap-2.5 border-t border-zinc-200 px-1 pt-3">
-            <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md bg-zinc-900 text-[12px] font-semibold text-white">
-              {t.gallery.charAt(0)}
-            </span>
-            <span className="min-w-0 flex-1">
-              <span className="block truncate text-[13px] font-medium text-zinc-900">
-                {t.gallery}
-              </span>
-              <span className="block truncate text-[11px] text-zinc-500">{t.plan}</span>
-            </span>
-            <span className="rounded-md p-1.5 text-zinc-400">
-              <LogOut size={14} strokeWidth={1.75} />
-            </span>
-          </div>
-        </div>
-      </aside>
-      <div className="relative min-w-0 flex-1 overflow-hidden rounded-[20px] bg-white shadow-[0_1px_3px_rgb(0_0_0/0.04)] ring-1 ring-black/[0.06]">
-        {children}
-      </div>
-      {panel ? (
-        <div className="hidden w-[340px] shrink-0 rounded-[20px] bg-white px-5 pb-5 pt-6 shadow-[0_1px_3px_rgb(0_0_0/0.04)] ring-1 ring-black/[0.06] xl:block">
-          {panel}
-        </div>
-      ) : null}
-    </div>
-  );
-}
-
 /* ─── PileHome.tsx ─────────────────────────────────────────────────────── */
 
 const quiet = "rounded-full px-3.5 py-2 text-[15px] text-zinc-500";
@@ -364,22 +230,6 @@ function Tag({ label }: { label: string }) {
     <span className="shrink-0 rounded-[5px] bg-orange-700 px-1.5 py-0.5 text-[11px] font-medium leading-none text-white">
       {label}
     </span>
-  );
-}
-
-export function HomeHeader({ lang }: { lang: Lang }) {
-  const t = L[lang];
-  return (
-    <header>
-      <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-2">
-        <p className="text-3xl font-medium tracking-tight text-zinc-950 sm:text-4xl">{t.hello}</p>
-        <div className="-mr-3.5 flex items-center">
-          <span className={quiet}>{t.spread}</span>
-          <span className={quiet}>{t.note}</span>
-        </div>
-      </div>
-      <p className="mt-1 text-[15px] text-zinc-500">{t.date}</p>
-    </header>
   );
 }
 

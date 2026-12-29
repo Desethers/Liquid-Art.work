@@ -1,11 +1,12 @@
 "use client";
 
+import type { ReactNode } from "react";
 import { useEffect, useRef, useState } from "react";
 import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import HeroObjects from "@/components/landing/HeroObjects";
-import EmailCta from "@/components/landing/EmailCta";
+import { SIGNUP_URL } from "@/lib/app-url";
 import { IntegrationsFrame } from "@/components/SalesAssistantProductPage";
 import { WhatsAppShareWorksMock } from "@/components/shared/ArtworkAddInMocks";
 import { WA, WaBubble, type WaMessage } from "@/components/whatsapp/WaChat";
@@ -425,9 +426,12 @@ function HeroMicroSignals({ lang = "en" }: { lang?: HeroLang }) {
 export function GlideHero({
   showConnectionScene = true,
   lang = "en",
+  signals,
 }: {
   showConnectionScene?: boolean;
   lang?: HeroLang;
+  /** What sits under the button instead of the Gmail and WhatsApp signals. */
+  signals?: ReactNode;
 }) {
   const fr = lang === "fr";
   return (
@@ -478,15 +482,26 @@ export function GlideHero({
 
         <p className="hero-soft hero-d-2 mt-6 max-w-2xl text-balance text-[16px] leading-[1.55] text-[#6B6A67] md:mt-9 md:text-[19px] md:leading-[1.6]">
           {fr
-            ? "Un assistant qui connaît vos œuvres, prépare vos envois et garde l’historique de chaque collectionneur."
-            : "An assistant that knows your works, prepares what you send and keeps each collector’s history."}
+            ? "Chaque matin, Liquid Artwork vous montre à qui parler, et pourquoi. Il garde vos collectionneurs, vos œuvres et vos échanges, et son assistant prépare la suite. C’est vous qui envoyez."
+            : "Every morning, Liquid Artwork shows you who to talk to, and why. It keeps your collectors, your works and your exchanges, and its assistant prepares the rest. You are the one who sends."}
         </p>
 
-        <div className="hero-soft hero-d-3 mt-10 flex w-full justify-center md:mt-12">
-          <EmailCta lang={lang} />
+        <div className="hero-soft hero-d-3 mt-10 flex w-full flex-col items-center gap-3 md:mt-12">
+          <Button size="lg" href={SIGNUP_URL}>
+            {fr ? "Commencer mon essai gratuit" : "Start my free trial"}
+          </Button>
+          <p className="text-[13px] text-[#ADADAA]">
+            {fr ? "14 jours gratuits. Sans carte bancaire." : "14 days free. No card needed."}
+          </p>
         </div>
       </div>
-      {!showConnectionScene ? <HeroMicroSignals lang={lang} /> : null}
+      {signals ? (
+        <div className="hero-soft hero-d-3 mx-auto mt-12 flex w-full max-w-5xl justify-center px-2 md:mt-16">
+          {signals}
+        </div>
+      ) : !showConnectionScene ? (
+        <HeroMicroSignals lang={lang} />
+      ) : null}
       {showConnectionScene ? <HeroConnectionScene /> : null}
     </section>
   );

@@ -566,7 +566,7 @@ export function Heading({
 }
 
 /** A row's own heading, left-aligned above its steps, inside the shared section. */
-function RowHeading({
+export function RowHeading({
   eyebrow,
   title,
   sub,
@@ -602,7 +602,7 @@ function RowHeading({
  * long each beat holds; `stepOf` maps a beat to the step lit beside it.
  * Without motion, the scene rests on its last beat.
  */
-function useBeats(durations: number[]) {
+export function useBeats(durations: number[]) {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   const inView = useInView(ref, { amount: 0.45 });
@@ -618,7 +618,7 @@ function useBeats(durations: number[]) {
 }
 
 /** The three steps beside a scene: the current one lit, each one clickable. */
-function Steps({
+export function Steps({
   steps,
   icons,
   active,
@@ -688,7 +688,7 @@ function Steps({
  * Phones: only the current step, right under the scene, as a caption that
  * changes with it. Dots show where the loop is and jump to a step.
  */
-function StepCaption({
+export function StepCaption({
   steps,
   icons,
   active,

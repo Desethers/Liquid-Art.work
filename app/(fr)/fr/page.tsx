@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import LandingNavFr from "@/components/landing/LandingNavFr";
-import { AppHero, AppSections } from "@/components/landing/app/AppLanding";
+import { GlideHero } from "@/components/landing/glide/GlideHome";
+import AppSections from "@/components/landing/app/AppSections";
+import { AssistantBar } from "@/components/landing/app/AppParts";
 import LandingOffersFr from "@/components/landing/LandingOffersFr";
 import LandingFaqFr from "@/components/landing/LandingFaqFr";
 import LandingCtaFr from "@/components/landing/LandingCtaFr";
@@ -22,7 +24,7 @@ export default function Home() {
   return (
     <main className="relative bg-white">
       <LandingNavFr />
-      <AppHero lang="fr" />
+      <GlideHero showConnectionScene={false} lang="fr" signals={<AssistantBar lang="fr" />} />
       <AppSections lang="fr" />
       <LandingOffersFr />
       <LandingFaqFr />
