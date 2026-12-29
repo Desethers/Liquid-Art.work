@@ -126,12 +126,16 @@ export default function LandingNavFr() {
         }`}
       >
         <div className="relative mx-auto flex h-9 w-full max-w-7xl items-center justify-between">
-          <a
-            href="/fr"
-            className="font-wordmark text-lg tracking-tight text-[#111110] transition-opacity duration-200 hover:opacity-80 md:text-xl"
-          >
-            <span className="font-semibold">Liquid Art</span>
-            <span className="font-normal">work</span>
+          <a href="/fr" className="transition-opacity duration-200 hover:opacity-80">
+            {/* The app's own logo (liquid-artwork-app/public/liquid-artwork.png). */}
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src="/app/wordmark.png"
+              alt="Liquid Artworks"
+              width={1125}
+              height={625}
+              className="h-8 w-auto md:h-9"
+            />
           </a>
 
           <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">
