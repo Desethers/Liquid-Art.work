@@ -9,27 +9,31 @@ const ease = [0.16, 1, 0.3, 1] as const;
 const ITEMS = [
   {
     q: "Does the assistant write to my collectors on its own?",
-    a: "No. It prepares the card or the reply. Someone on your team reads it and sends it, from your own Gmail or WhatsApp.",
+    a: "No. It prepares the message. You review it, and you send it yourself, from your own email or your own phone.",
   },
   {
     q: "Can it get a price wrong?",
     a: "It takes prices and availability from your records and never makes one up. If the information is missing, it says so. Keep your records up to date and its answers will be too.",
   },
   {
-    q: "Does it read all my messages?",
-    a: "No. In Gmail, it keeps the threads you open with the add-in and the replies to what you sent with Liquid Artwork. Your usual WhatsApp is not read: only the works you prepare for a collector are recorded.",
+    q: "Does it read my emails or my WhatsApp?",
+    a: "No. It only knows what you recorded in Liquid Artwork: your contacts, your works, the exchanges you wrote down, your offers and your reminders.",
   },
   {
-    q: "Do I have to fill in a CRM?",
-    a: "Not for what you send with Liquid Artwork: the work, the collector and the date are added to their history. You can add notes and follow-ups yourself.",
+    q: "Do I have to enter everything by hand?",
+    a: "No. You import your contacts and your inventory from the files you already have. After that, you write down an exchange, an offer or a reminder as it happens: it takes a few seconds.",
   },
   {
     q: "Does it replace Artlogic?",
     a: "No. It works alongside it, from your Artlogic exports, or from spreadsheets.",
   },
   {
-    q: "What happens if I stop?",
-    a: "Your data belongs to your gallery. Your inventory is handed back to you on request.",
+    q: "What happens after the 14 days?",
+    a: "You choose. If you subscribe, nothing changes. If you do not, your account becomes read-only: everything you entered stays visible and can still be exported.",
+  },
+  {
+    q: "Who is it for?",
+    a: "Art galleries, dealers and antique dealers. At sign-up you say which you are, and the app speaks in the words of your trade.",
   },
 ] as const;
 

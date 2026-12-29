@@ -1,5 +1,7 @@
 "use client";
 
+import { SIGNUP_URL } from "@/lib/app-url";
+
 import { useEffect, useState, type ReactNode } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
@@ -380,10 +382,10 @@ export default function LandingNav() {
 
           <Button
             size="sm"
-            onClick={openContact}
+            href={SIGNUP_URL}
             className="shrink-0 !px-3 !py-[7px] !text-[12px] max-md:!hidden"
           >
-            Book a demo
+            Start free trial
           </Button>
           <LandingMobileMenu
             groups={[
@@ -391,7 +393,7 @@ export default function LandingNav() {
               { title: "Solutions", items: SOLUTIONS_ITEMS },
             ]}
             links={LINKS}
-            cta="Book a demo"
+            cta="Start free trial"
             label="Menu"
           />
         </div>

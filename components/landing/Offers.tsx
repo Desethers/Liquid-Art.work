@@ -1,10 +1,10 @@
 "use client";
 
 import { Button } from "@/components/ui/Button";
-import { openContact } from "@/components/landing/LandingNav";
+import { SIGNUP_URL } from "@/lib/app-url";
 
 /*
- * The single Early Access card, used by the home (LandingOffers /
+ * The single price card, used by the home (LandingOffers /
  * LandingOffersFr) and /pricing (PricingPage / PricingPageFr).
  * Any pricing change happens here, in both languages.
  */
@@ -22,55 +22,58 @@ type Copy = {
 
 const COPY: Record<"en" | "fr", Copy> = {
   en: {
-    label: "Early Access",
-    price: "€49",
-    per: "/month",
-    description: "The assistant, your inventory and your collectors’ history.",
+    label: "Free for 14 days",
+    price: "€29",
+    per: "/month, before tax",
+    description: "Your contacts, your works, what was said and offered, and the assistant.",
     features: [
       {
-        title: "Artwork inventory",
-        detail: "Keep artworks, prices and availability organised.",
+        title: "Today",
+        detail: "who to talk to, one person at a time, each with the reason.",
       },
       {
-        title: "Gmail & WhatsApp",
-        detail: "Find and share artwork information directly from your conversations.",
+        title: "Contacts and works",
+        detail: "unlimited, with exchanges, offers, options and reminders.",
       },
       {
-        title: "Conversations",
-        detail:
-          "See who is waiting for a reply, who to follow up with and which works each collector received.",
+        title: "The assistant",
+        detail: "answers from your records and prepares messages for you to review and send.",
+      },
+      {
+        title: "Your data",
+        detail: "visible and exportable as spreadsheets, even if you stop.",
       },
     ],
-    terms: "No commitment. Cancel anytime.",
-    cta: "Get early access",
-    footer:
-      "Only 3 galleries at this price. Keep your rate for as long as you stay. €99/month thereafter.",
+    terms: "No card to start. Cancel whenever you like.",
+    cta: "Start my free trial",
+    footer: "Per gallery. Price for the first three galleries, kept for as long as they stay.",
   },
   fr: {
-    label: "Offre de lancement",
-    price: "49 €",
-    per: "/mois",
-    description: "L’assistant, votre inventaire et l’historique de vos collectionneurs.",
+    label: "Gratuit pendant 14 jours",
+    price: "29 €",
+    per: "/mois HT",
+    description: "Vos contacts, vos œuvres, ce qui a été dit et proposé, et l’assistant.",
     features: [
       {
-        title: "Inventaire des œuvres",
-        detail: "Centralisez vos œuvres, leurs prix et leurs disponibilités.",
+        title: "Aujourd’hui",
+        detail: "à qui parler, une personne à la fois, chacune avec sa raison.",
       },
       {
-        title: "Gmail & WhatsApp",
-        detail:
-          "Retrouvez et partagez les informations de vos œuvres directement depuis vos conversations.",
+        title: "Contacts et œuvres",
+        detail: "illimités, avec échanges, offres, options et rappels.",
       },
       {
-        title: "Conversations",
-        detail:
-          "Voyez qui attend une réponse, qui relancer et quelles œuvres chaque collectionneur a reçues.",
+        title: "L’assistant",
+        detail: "répond d’après vos fiches et prépare les messages que vous relisez et envoyez.",
+      },
+      {
+        title: "Vos données",
+        detail: "visibles et exportables en tableurs, même si vous arrêtez.",
       },
     ],
-    terms: "Sans engagement. Résiliable à tout moment.",
-    cta: "Rejoindre Liquid Artwork",
-    footer:
-      "Offre réservée aux 3 premières galeries. Conservez votre tarif tant que votre abonnement reste actif. Puis 99 €/mois pour les nouveaux clients.",
+    terms: "Sans carte bancaire pour commencer. Résiliable à tout moment.",
+    cta: "Commencer mon essai gratuit",
+    footer: "Par galerie. Tarif des trois premières galeries, conservé tant qu’elles restent.",
   },
 };
 
@@ -126,7 +129,7 @@ export function Offers({ lang }: { lang: "en" | "fr" }) {
 
       <p className="mt-8 text-[13px] text-[#6B6A67]">{copy.terms}</p>
 
-      <Button size="lg" onClick={openContact} className="mt-3 w-full">
+      <Button size="lg" href={SIGNUP_URL} className="mt-3 w-full">
         {copy.cta}
       </Button>
 

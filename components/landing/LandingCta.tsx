@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import LandingLanguageSwitch from "@/components/landing/LandingLanguageSwitch";
-import EmailCta from "@/components/landing/EmailCta";
+import { SIGNUP_URL } from "@/lib/app-url";
 import {
   CONVERSATION_SECTIONS_EN,
   Heading,
@@ -46,16 +46,20 @@ export default function LandingCta() {
     <div className={`flex flex-col bg-[#111110] ${SHOW_STATEMENT ? "min-h-[100svh]" : ""}`}>
       {/* Same title+subtitle scale as CtaBand.tsx on main: both 30/44, leading-[1.15], tracking-[-0.03em]. */}
       {/* The closing statement opens the footer, with the final action under it. */}
-      {/* Closing call to action: the home's own heading over the hero's email field. */}
+      {/* Closing call to action: the home's own heading over the trial button. */}
       <section className="bg-white px-4 py-24 md:px-6 md:py-32">
         <Heading
-          eyebrow="Demo"
-          title="See it answer one of your collectors."
-          sub="Thirty minutes, with your own works."
+          eyebrow="Free trial"
+          title="Try it with your own contacts."
+          sub="Fourteen days, without a card."
         />
         <div className="mt-10 flex flex-col items-center gap-4 md:mt-12">
-          <EmailCta lang="en" />
-          <p className="text-[13px] text-[#ADADAA]">Nothing to prepare. Free, no commitment.</p>
+          <Button size="lg" href={SIGNUP_URL}>
+            Start my free trial
+          </Button>
+          <p className="text-[13px] text-[#ADADAA]">
+            Not sure yet? Look around with the example gallery first.
+          </p>
         </div>
       </section>
 

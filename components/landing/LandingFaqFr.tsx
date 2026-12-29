@@ -9,27 +9,31 @@ const ease = [0.16, 1, 0.3, 1] as const;
 const ITEMS = [
   {
     q: "L’assistant écrit-il seul à mes collectionneurs ?",
-    a: "Non. Il prépare la fiche ou la réponse. Une personne de votre équipe la relit et l’envoie, depuis votre Gmail ou votre WhatsApp.",
+    a: "Non. Il prépare le message. Vous le relisez, et vous l’envoyez vous-même, depuis votre messagerie ou votre téléphone.",
   },
   {
     q: "Peut-il se tromper de prix ?",
     a: "Il prend les prix et les disponibilités dans vos fiches et n’en invente jamais. Si l’information manque, il le dit. Gardez vos fiches à jour et ses réponses le seront aussi.",
   },
   {
-    q: "Lit-il tous mes messages ?",
-    a: "Non. Dans Gmail, il garde les fils que vous ouvrez avec le module et les réponses à vos envois faits avec Liquid Artwork. Votre WhatsApp habituel n’est pas lu : seules les œuvres préparées pour un collectionneur sont notées.",
+    q: "Lit-il mes e-mails ou mon WhatsApp ?",
+    a: "Non. Il ne connaît que ce que vous avez enregistré dans Liquid Artwork : vos contacts, vos œuvres, les échanges que vous avez notés, vos offres et vos rappels.",
   },
   {
-    q: "Dois-je remplir un CRM ?",
-    a: "Pas pour ce que vous envoyez avec Liquid Artwork : l’œuvre, le collectionneur et la date rejoignent son historique. Vous pouvez y ajouter des notes et des relances.",
+    q: "Dois-je tout saisir à la main ?",
+    a: "Non. Vous importez vos contacts et votre inventaire depuis les fichiers que vous avez déjà. Ensuite, vous notez un échange, une offre ou un rappel au moment où il a lieu : quelques secondes suffisent.",
   },
   {
     q: "Remplace-t-il Artlogic ?",
     a: "Non. Il fonctionne à côté, à partir de vos exports Artlogic ou de vos tableurs.",
   },
   {
-    q: "Que se passe-t-il si j’arrête ?",
-    a: "Vos données appartiennent à votre galerie. Votre inventaire vous est rendu sur simple demande.",
+    q: "Que se passe-t-il après les 14 jours ?",
+    a: "Vous choisissez. Si vous vous abonnez, rien ne change. Sinon, votre compte passe en lecture seule : tout ce que vous avez saisi reste visible et peut encore être exporté.",
+  },
+  {
+    q: "À qui s’adresse-t-il ?",
+    a: "Aux galeries d’art, aux marchands et aux antiquaires. À l’inscription, vous indiquez votre métier, et l’app parle avec vos mots.",
   },
 ] as const;
 

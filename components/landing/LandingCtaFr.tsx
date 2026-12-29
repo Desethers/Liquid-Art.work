@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import LandingLanguageSwitch from "@/components/landing/LandingLanguageSwitch";
-import EmailCta from "@/components/landing/EmailCta";
+import { SIGNUP_URL } from "@/lib/app-url";
 import {
   CONVERSATION_SECTIONS_FR,
   Heading,
@@ -45,16 +45,20 @@ export default function LandingCtaFr() {
   return (
     <div className={`flex flex-col bg-[#111110] ${SHOW_STATEMENT ? "min-h-[100svh]" : ""}`}>
       {/* The closing statement opens the footer, with the final action under it. */}
-      {/* Closing call to action: the home's own heading over the hero's email field. */}
+      {/* Closing call to action: the home's own heading over the trial button. */}
       <section className="bg-white px-4 py-24 md:px-6 md:py-32">
         <Heading
-          eyebrow="Démo"
-          title="Voyez-le répondre à l’un de vos collectionneurs."
-          sub="Trente minutes, avec vos propres œuvres."
+          eyebrow="Essai gratuit"
+          title="Essayez avec vos propres contacts."
+          sub="Quatorze jours, sans carte bancaire."
         />
         <div className="mt-10 flex flex-col items-center gap-4 md:mt-12">
-          <EmailCta lang="fr" />
-          <p className="text-[13px] text-[#ADADAA]">Rien à préparer. Gratuit et sans engagement.</p>
+          <Button size="lg" href={SIGNUP_URL}>
+            Commencer mon essai gratuit
+          </Button>
+          <p className="text-[13px] text-[#ADADAA]">
+            Pas encore sûr ? Découvrez d’abord avec la galerie d’exemple.
+          </p>
         </div>
       </section>
 

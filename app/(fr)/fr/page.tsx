@@ -1,36 +1,29 @@
 import type { Metadata } from "next";
 import LandingNavFr from "@/components/landing/LandingNavFr";
-import { GlideHero } from "@/components/landing/glide/GlideHome";
-import ConversationSections, {
-  CONVERSATION_SECTIONS_FR,
-} from "@/components/landing/conversations/ConversationSections";
+import { AppHero, AppSections } from "@/components/landing/app/AppLanding";
 import LandingOffersFr from "@/components/landing/LandingOffersFr";
 import LandingFaqFr from "@/components/landing/LandingFaqFr";
 import LandingCtaFr from "@/components/landing/LandingCtaFr";
 
 import { alternates } from "@/lib/seo";
 
+const TITLE = "Liquid Artwork — À qui parler aujourd’hui, et pourquoi";
+const DESCRIPTION =
+  "Vos collectionneurs, vos œuvres et ce que vous vous êtes dit, au même endroit. Chaque matin, Liquid Artwork montre à qui parler, et son assistant prépare la suite. C’est vous qui envoyez.";
+
 export const metadata: Metadata = {
-  title: {
-    absolute: "Liquid Artwork — L’assistant de vente des galeries d’art",
-  },
-  description:
-    "Un assistant qui connaît vos œuvres, prépare vos envois dans Gmail et WhatsApp, et garde l’historique de chaque collectionneur. C’est toujours vous qui envoyez.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: alternates("fr", "/"),
-  openGraph: {
-    url: "/fr",
-    title: "Liquid Artwork — L’assistant de vente des galeries d’art",
-    description:
-      "Un assistant qui connaît vos œuvres, prépare vos envois dans Gmail et WhatsApp, et garde l’historique de chaque collectionneur. C’est toujours vous qui envoyez.",
-  },
+  openGraph: { url: "/fr", title: TITLE, description: DESCRIPTION },
 };
 
 export default function Home() {
   return (
     <main className="relative bg-white">
       <LandingNavFr />
-      <GlideHero showConnectionScene={false} lang="fr" />
-      <ConversationSections copy={CONVERSATION_SECTIONS_FR} />
+      <AppHero lang="fr" />
+      <AppSections lang="fr" />
       <LandingOffersFr />
       <LandingFaqFr />
       <LandingCtaFr />

@@ -1,34 +1,29 @@
 import type { Metadata } from "next";
 import LandingNav from "@/components/landing/LandingNav";
-import { GlideHero } from "@/components/landing/glide/GlideHome";
-import ConversationSections, {
-  CONVERSATION_SECTIONS_EN,
-} from "@/components/landing/conversations/ConversationSections";
+import { AppHero, AppSections } from "@/components/landing/app/AppLanding";
 import LandingOffers from "@/components/landing/LandingOffers";
 import LandingFaq from "@/components/landing/LandingFaq";
 import LandingCta from "@/components/landing/LandingCta";
 
 import { alternates } from "@/lib/seo";
 
+const TITLE = "Liquid Artwork — Who to talk to today, and why";
+const DESCRIPTION =
+  "Your collectors, your works and what you said to each other, in one place. Every morning, Liquid Artwork shows who to talk to, and its assistant prepares the rest. You are the one who sends.";
+
 export const metadata: Metadata = {
-  title: { absolute: "Liquid Artwork — The sales assistant for art galleries" },
-  description:
-    "An assistant that knows your works, prepares what you send in Gmail and WhatsApp, and keeps each collector’s history. You always send.",
+  title: { absolute: TITLE },
+  description: DESCRIPTION,
   alternates: alternates("en", "/"),
-  openGraph: {
-    url: "/",
-    title: "Liquid Artwork — The sales assistant for art galleries",
-    description:
-      "An assistant that knows your works, prepares what you send in Gmail and WhatsApp, and keeps each collector’s history. You always send.",
-  },
+  openGraph: { url: "/", title: TITLE, description: DESCRIPTION },
 };
 
 export default function Home() {
   return (
     <main className="relative bg-white">
       <LandingNav />
-      <GlideHero showConnectionScene={false} />
-      <ConversationSections copy={CONVERSATION_SECTIONS_EN} />
+      <AppHero lang="en" />
+      <AppSections lang="en" />
       <LandingOffers />
       <LandingFaq />
       <LandingCta />

@@ -1,5 +1,7 @@
 "use client";
 
+import { SIGNUP_URL } from "@/lib/app-url";
+
 import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import { Button } from "@/components/ui/Button";
@@ -110,10 +112,8 @@ export default function LandingMobileMenu({
             </nav>
             <Button
               size="lg"
-              onClick={() => {
-                setOpen(false);
-                window.dispatchEvent(new Event("open-contact-modal"));
-              }}
+              href={SIGNUP_URL}
+              onClick={() => setOpen(false)}
               className="mt-auto w-full"
             >
               {cta}
