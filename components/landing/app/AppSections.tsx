@@ -1,7 +1,8 @@
 "use client";
 
 import type { ReactNode } from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import { useEffect, useRef, useState } from "react";
+import { AnimatePresence, motion, useInView, useReducedMotion } from "framer-motion";
 import {
   ArchiveRestore,
   BellRing,
@@ -32,6 +33,7 @@ import {
   StartCards,
   WorksRow,
   type Lang,
+  type ListRow,
 } from "@/components/landing/app/AppParts";
 
 /*
@@ -213,6 +215,93 @@ function Scene({ beat, children }: { beat: number; children: ReactNode }) {
   );
 }
 
+/**
+ * The pop of the old memory feed: one row first, then each new one drops in on
+ * top with a spring while the card grows; once all are in, it holds, fades
+ * and starts over. Without motion, every row is there from the start.
+ */
+function PopList({ rows }: { rows: ListRow[] }) {
+  const reduce = useReducedMotion();
+  const ref = useRef<HTMLDivElement>(null);
+  // Starts as soon as the list comes into view, not once it is mostly on screen.
+  const inView = useInView(ref, { amount: 0.1 });
+  const total = rows.length;
+  const [n, setN] = useState(1);
+  // Each loop is its own list: the whole card empties at once, then starts from one row.
+  const [cycle, setCycle] = useState(0);
+
+  useEffect(() => {
+    if (reduce) {
+      setN(total);
+      return;
+    }
+    if (!inView) return;
+    const t = window.setTimeout(
+      () => {
+        if (n >= total) {
+          setCycle((k) => k + 1);
+          setN(1);
+        } else {
+          setN(n + 1);
+        }
+      },
+      n >= total ? 4500 : 1300
+    );
+    return () => window.clearTimeout(t);
+  }, [n, inView, reduce, total]);
+
+  const shown = rows.slice(0, n).reverse();
+
+  // The card's height follows the list: it grows as rows arrive.
+  const listRef = useRef<HTMLDivElement>(null);
+  const [listH, setListH] = useState<number | "auto">("auto");
+  useEffect(() => {
+    const el = listRef.current;
+    if (!el) return;
+    const ro = new ResizeObserver(() => setListH(el.offsetHeight));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  return (
+    <motion.div
+      ref={ref}
+      className="overflow-hidden"
+      animate={{ height: listH }}
+      transition={{ type: "spring", stiffness: 260, damping: 32 }}
+    >
+      <div ref={listRef}>
+        <AnimatePresence mode="wait" initial={false}>
+          <motion.ul
+            key={cycle}
+            className="divide-y divide-zinc-100 px-4 sm:px-6"
+            exit={{ opacity: 0, transition: { duration: 0.35 } }}
+          >
+            <AnimatePresence initial={cycle > 0}>
+              {shown.map((r) => (
+                <motion.li
+                  key={r.key}
+                  layout="position"
+                  initial={reduce ? false : { opacity: 0, y: -14, scale: 0.92 }}
+                  animate={{ opacity: 1, y: 0, scale: 1 }}
+                  exit={reduce ? undefined : { opacity: 0, transition: { duration: 0.2 } }}
+                  transition={{
+                    layout: { type: "spring", stiffness: 260, damping: 30 },
+                    default: { type: "spring", stiffness: 380, damping: 24 },
+                  }}
+                  style={{ transformOrigin: "50% 0%" }}
+                >
+                  {r.node}
+                </motion.li>
+              ))}
+            </AnimatePresence>
+          </motion.ul>
+        </AnimatePresence>
+      </div>
+    </motion.div>
+  );
+}
+
 function TodayRow({ c, lang }: { c: Row; lang: Lang }) {
   const { ref, beat, setBeat } = useBeats(BEATS);
   // Phones: heading, scene, caption. Desktop: scene left, heading and steps right.
@@ -320,7 +409,7 @@ export default function AppSections({ lang }: { lang: Lang }) {
           {c.memory.line}
         </p>
         <div aria-hidden="true" className="mx-auto mt-14 max-w-4xl md:mt-20">
-          <ContactsList lang={lang} />
+          <ContactsList lang={lang} renderList={(rows) => <PopList rows={rows} />} />
           <div className="mt-12 overflow-hidden">
             <WorksRow lang={lang} />
           </div>

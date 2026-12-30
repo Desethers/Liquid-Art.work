@@ -1,3 +1,4 @@
+import type { ReactNode } from "react";
 import {
   ArrowRight,
   ArrowUp,
@@ -503,7 +504,18 @@ export function AssistantPanel({ lang, className = "" }: { lang: Lang; className
 const GRID =
   "sm:grid sm:grid-cols-[minmax(0,2fr)_minmax(0,1.3fr)_124px_110px_56px] sm:items-center sm:gap-5";
 
-export function ContactsList({ lang, className = "" }: { lang: Lang; className?: string }) {
+export type ListRow = { key: string; node: ReactNode };
+
+/** `renderList` lets the site bring the rows in its own way (one by one); the rows themselves stay the app's. */
+export function ContactsList({
+  lang,
+  className = "",
+  renderList,
+}: {
+  lang: Lang;
+  className?: string;
+  renderList?: (rows: ListRow[]) => ReactNode;
+}) {
   const t = L[lang];
   const people = [
     ["IC", "Inès Castel", "Paris", t.decorators, t.d3, "", "1"],
@@ -511,6 +523,42 @@ export function ContactsList({ lang, className = "" }: { lang: Lang; className?:
     ["MB", "Marie Beaumont", "Lyon", t.collectors, t.d1, lang === "fr" ? "1 janv." : "1 Jan", "2"],
     ["PB", "Paul Brennan", "Dublin", t.collectors, t.d4, "", "2"],
   ] as const;
+  const rows: ListRow[] = people.map(([initials, name, city, group, last, due, offers]) => ({
+    key: name,
+    node: (
+      <span
+        className={`-mx-2.5 flex items-center gap-3.5 rounded-[14px] px-2.5 py-3.5 text-[15px] text-zinc-500 sm:-mx-3.5 sm:px-3.5 ${GRID}`}
+      >
+        <span className="flex min-w-0 items-center gap-3.5">
+          <Avatar initials={initials} />
+          <span className="min-w-0">
+            <span className="block truncate text-[16px] text-zinc-950">{name}</span>
+            <span className="block truncate text-[14px]">{city}</span>
+          </span>
+        </span>
+        <span className="max-sm:hidden">
+          <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
+            {group}
+          </span>
+        </span>
+        <span className="max-sm:hidden">{last}</span>
+        <span className="max-sm:hidden">
+          {due ? (
+            <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
+              {due}
+            </span>
+          ) : null}
+        </span>
+        <span className="text-right max-sm:hidden">
+          {offers ? (
+            <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[13px] text-indigo-700">
+              {offers}
+            </span>
+          ) : null}
+        </span>
+      </span>
+    ),
+  }));
   return (
     <div className={`font-sans ${className}`}>
       <div className="flex items-center justify-between text-[15px]">
@@ -533,43 +581,15 @@ export function ContactsList({ lang, className = "" }: { lang: Lang; className?:
           <span>{t.reminder}</span>
           <span className="text-right">{t.offers}</span>
         </div>
-        <ul className="divide-y divide-zinc-100 px-4 sm:px-6">
-          {people.map(([initials, name, city, group, last, due, offers]) => (
-            <li key={name}>
-              <span
-                className={`-mx-2.5 flex items-center gap-3.5 rounded-[14px] px-2.5 py-3.5 text-[15px] text-zinc-500 sm:-mx-3.5 sm:px-3.5 ${GRID}`}
-              >
-                <span className="flex min-w-0 items-center gap-3.5">
-                  <Avatar initials={initials} />
-                  <span className="min-w-0">
-                    <span className="block truncate text-[16px] text-zinc-950">{name}</span>
-                    <span className="block truncate text-[14px]">{city}</span>
-                  </span>
-                </span>
-                <span className="max-sm:hidden">
-                  <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
-                    {group}
-                  </span>
-                </span>
-                <span className="max-sm:hidden">{last}</span>
-                <span className="max-sm:hidden">
-                  {due ? (
-                    <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
-                      {due}
-                    </span>
-                  ) : null}
-                </span>
-                <span className="text-right max-sm:hidden">
-                  {offers ? (
-                    <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[13px] text-indigo-700">
-                      {offers}
-                    </span>
-                  ) : null}
-                </span>
-              </span>
-            </li>
-          ))}
-        </ul>
+        {renderList ? (
+          renderList(rows)
+        ) : (
+          <ul className="divide-y divide-zinc-100 px-4 sm:px-6">
+            {rows.map((r) => (
+              <li key={r.key}>{r.node}</li>
+            ))}
+          </ul>
+        )}
       </div>
     </div>
   );
