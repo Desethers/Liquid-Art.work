@@ -72,7 +72,7 @@ const COPY: Record<"en" | "fr", Copy> = {
       },
     ],
     terms: "Sans carte bancaire pour commencer. Résiliable à tout moment.",
-    cta: "Commencer mon essai gratuit",
+    cta: "Démarrer mon essai gratuit",
     footer: "Par galerie. Tarif des trois premières galeries, conservé tant qu’elles restent.",
   },
 };

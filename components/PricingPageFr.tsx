@@ -32,6 +32,10 @@ const FAQ = [
     a: "Quelques minutes. Vous importez vos contacts et votre inventaire depuis les fichiers que vous avez déjà : Excel, CSV, Google Contacts, Outlook ou Contacts d’Apple.",
   },
   {
+    q: "Y a-t-il une limite ?",
+    a: "Contacts, œuvres et offres sont illimités. Les images et fichiers sont limités à 10 Go par galerie, et à 500 Mo pendant l’essai.",
+  },
+  {
     q: "L’assistant est-il compris ?",
     a: "Oui. Il répond d’après vos fiches et prépare les messages que vous relisez et envoyez, dans la limite de 100 questions par jour.",
   },

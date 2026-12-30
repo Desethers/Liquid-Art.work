@@ -14,7 +14,7 @@ const FOOTER_COLUMNS = [
   {
     title: "L’app",
     links: [
-      { label: "Commencer l’essai gratuit", href: SIGNUP_URL },
+      { label: "Démarrer l’essai gratuit", href: SIGNUP_URL },
       { label: "Se connecter", href: LOGIN_URL },
     ],
   },
@@ -44,7 +44,7 @@ export default function LandingCtaFr() {
         />
         <div className="mt-10 flex flex-col items-center gap-4 md:mt-12">
           <Button size="lg" href={SIGNUP_URL}>
-            Commencer mon essai gratuit
+            Démarrer mon essai gratuit
           </Button>
           <p className="text-[13px] text-[#ADADAA]">
             Pas encore sûr ? Découvrez d’abord avec la galerie d’exemple.

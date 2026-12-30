@@ -32,6 +32,10 @@ const FAQ = [
     a: "A few minutes. You import your contacts and your inventory from the files you already have: Excel, CSV, Google Contacts, Outlook or Apple Contacts.",
   },
   {
+    q: "Is there a limit?",
+    a: "Contacts, works and offers are unlimited. Pictures and files are limited to 10 GB per gallery, and to 500 MB during the trial.",
+  },
+  {
     q: "Is the assistant included?",
     a: "Yes. It answers from your records and prepares the messages you review and send, up to 100 questions a day.",
   },

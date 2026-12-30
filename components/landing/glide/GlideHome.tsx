@@ -488,7 +488,7 @@ export function GlideHero({
 
         <div className="hero-soft hero-d-3 mt-10 flex w-full flex-col items-center gap-3 md:mt-12">
           <Button size="lg" href={SIGNUP_URL}>
-            {fr ? "Commencer mon essai gratuit" : "Start my free trial"}
+            {fr ? "Démarrer mon essai gratuit" : "Start my free trial"}
           </Button>
           <p className="text-[13px] text-[#ADADAA]">
             {fr ? "14 jours gratuits. Sans carte bancaire." : "14 days free. No card needed."}

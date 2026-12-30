@@ -68,7 +68,7 @@ const L = {
     done: "It is done",
     later: "Later",
     next: "Next up",
-    reminderToday: "Reminder due today",
+    reminderToday: "Reminder for today",
     noAnswer: "Offer without an answer recorded",
     bought: "Bought from you, and nothing recorded since",
     discussed: "Works being discussed",
