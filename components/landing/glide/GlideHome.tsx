@@ -453,28 +453,27 @@ export function GlideHero({
           {fr ? (
             <>
               <span className="hero-reveal hero-d-1 md:block">
-                L’intelligence
-                <br className="md:hidden" /> relationnelle
+                Cultivez
+                <br className="md:hidden" /> vos relations
                 <br className="md:hidden" />
               </span>{" "}
               <span className="hero-reveal hero-d-2 md:block">
-                pour vendre
+                avec vos
                 <HeroObjects object="poster" order={1} />
-                <br className="md:hidden" /> l’art et le design.
+                <br className="md:hidden" /> collectionneurs.
               </span>
             </>
           ) : (
             <>
               <span className="hero-reveal hero-d-1 md:block">
-                Relationship
-                <br className="md:hidden" /> intelligence
+                Nurture
+                <br className="md:hidden" /> your relationships
                 <br className="md:hidden" />
               </span>{" "}
               <span className="hero-reveal hero-d-2 md:block">
-                for selling
+                with your
                 <HeroObjects object="poster" order={1} />
-                <br className="md:hidden" /> art &amp;
-                <HeroObjects object="chair" order={2} /> design.
+                <br className="md:hidden" /> collectors.
               </span>
             </>
           )}
@@ -482,8 +481,8 @@ export function GlideHero({
 
         <p className="hero-soft hero-d-2 mt-6 max-w-2xl text-balance text-[16px] leading-[1.55] text-[#6B6A67] md:mt-9 md:text-[19px] md:leading-[1.6]">
           {fr
-            ? "Chaque matin, Liquid Artwork vous montre à qui parler, et pourquoi. Il garde vos collectionneurs, vos œuvres et vos échanges, et son assistant prépare la suite. C’est vous qui envoyez."
-            : "Every morning, Liquid Artwork shows you who to talk to, and why. It keeps your collectors, your works and your exchanges, and its assistant prepares the rest. You are the one who sends."}
+            ? "Liquid Artwork rassemble vos contacts, vos œuvres et vos échanges. Chaque matin, votre assistant vous suggère qui recontacter, quelles œuvres proposer et prépare vos messages."
+            : "Liquid Artwork brings together your contacts, your works and your exchanges. Every morning, your assistant suggests who to get back to and which works to offer, and prepares your messages."}
         </p>
 
         <div className="hero-soft hero-d-3 mt-10 flex w-full flex-col items-center gap-3 md:mt-12">

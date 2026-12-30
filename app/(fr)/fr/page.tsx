@@ -11,7 +11,7 @@ import { alternates } from "@/lib/seo";
 
 const TITLE = "Liquid Artwork — À qui parler aujourd’hui, et pourquoi";
 const DESCRIPTION =
-  "Vos collectionneurs, vos œuvres et ce que vous vous êtes dit, au même endroit. Chaque matin, Liquid Artwork montre à qui parler, et son assistant prépare la suite. C’est vous qui envoyez.";
+  "Liquid Artwork rassemble vos contacts, vos œuvres et vos échanges. Chaque matin, votre assistant vous suggère qui recontacter, quelles œuvres proposer et prépare vos messages.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },
