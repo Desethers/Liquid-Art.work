@@ -26,12 +26,11 @@ import {
 import {
   AssistantBar,
   AssistantPanel,
-  ContactsList,
+  activityRows,
   ExchangesCard,
   NextUp,
   Pile,
   StartCards,
-  WorksRow,
   type Lang,
   type ListRow,
 } from "@/components/landing/app/AppParts";
@@ -220,7 +219,7 @@ function Scene({ beat, children }: { beat: number; children: ReactNode }) {
  * top with a spring while the card grows; once all are in, it holds, fades
  * and starts over. Without motion, every row is there from the start.
  */
-function PopList({ rows }: { rows: ListRow[] }) {
+function PopList({ rows, className }: { rows: ListRow[]; className: string }) {
   const reduce = useReducedMotion();
   const ref = useRef<HTMLDivElement>(null);
   // Starts as soon as the list comes into view, not once it is mostly on screen.
@@ -274,7 +273,7 @@ function PopList({ rows }: { rows: ListRow[] }) {
         <AnimatePresence mode="wait" initial={false}>
           <motion.ul
             key={cycle}
-            className="divide-y divide-zinc-100 px-4 sm:px-6"
+            className={className}
             exit={{ opacity: 0, transition: { duration: 0.35 } }}
           >
             <AnimatePresence initial={cycle > 0}>
@@ -408,11 +407,12 @@ export default function AppSections({ lang }: { lang: Lang }) {
         <p className="mx-auto mt-6 max-w-2xl text-center font-display text-[16px] leading-[1.5] tracking-[-0.015em] text-[#6B6A67] md:text-[18px]">
           {c.memory.line}
         </p>
-        <div aria-hidden="true" className="mx-auto mt-14 max-w-4xl md:mt-20">
-          <ContactsList lang={lang} renderList={(rows) => <PopList rows={rows} />} />
-          <div className="mt-12 overflow-hidden">
-            <WorksRow lang={lang} />
-          </div>
+        {/* The app's Activity page, its last four entries: the oldest first, so the newest lands on top. */}
+        <div aria-hidden="true" className="mx-auto mt-14 max-w-[660px] md:mt-20">
+          <PopList
+            rows={activityRows(lang).slice(0, 4).reverse()}
+            className="divide-y divide-zinc-100"
+          />
         </div>
       </section>
 
