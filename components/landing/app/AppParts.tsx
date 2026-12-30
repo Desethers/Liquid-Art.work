@@ -618,8 +618,8 @@ export function activityRows(lang: Lang): ListRow[] {
   return entries.map((e) => ({
     key: `${e.day}-${e.name}`,
     node: (
-      <div className="grid grid-cols-[1fr_96px] gap-x-6 py-7 text-left font-sans text-[16px] leading-[1.45] sm:grid-cols-[88px_1fr_152px]">
-        <span className="text-zinc-500 max-sm:col-span-2 max-sm:mb-1 max-sm:text-[14px]">
+      <div className="grid grid-cols-[1fr_96px] gap-x-6 py-6 text-left font-sans text-[15px] leading-[1.45] sm:grid-cols-[80px_1fr_136px]">
+        <span className="text-zinc-500 max-sm:col-span-2 max-sm:mb-1 max-sm:text-[13px]">
           {e.day}
         </span>
         <div className="min-w-0">
