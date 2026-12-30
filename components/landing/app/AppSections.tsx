@@ -216,7 +216,7 @@ function Scene({ beat, children }: { beat: number; children: ReactNode }) {
 
 /**
  * The pop of the old memory feed: one row first, then each new one drops in on
- * top with a spring while the card grows; once all are in, it holds, fades
+ * top with a spring while the bordered card grows around them; once all are in, it holds, fades
  * and starts over. Without motion, every row is there from the start.
  */
 function PopList({ rows, className }: { rows: ListRow[]; className: string }) {
@@ -265,7 +265,7 @@ function PopList({ rows, className }: { rows: ListRow[]; className: string }) {
   return (
     <motion.div
       ref={ref}
-      className="overflow-hidden"
+      className="overflow-hidden rounded-[22px] border border-[#E8E8E6] bg-white"
       animate={{ height: listH }}
       transition={{ type: "spring", stiffness: 260, damping: 32 }}
     >
@@ -411,7 +411,7 @@ export default function AppSections({ lang }: { lang: Lang }) {
         <div aria-hidden="true" className="mx-auto mt-14 max-w-[660px] md:mt-20">
           <PopList
             rows={activityRows(lang).slice(0, 4).reverse()}
-            className="divide-y divide-zinc-100"
+            className="divide-y divide-zinc-100 px-5 sm:px-7"
           />
         </div>
       </section>
