@@ -1,8 +1,11 @@
 # Liquid Artwork
 
-> Relationship intelligence for selling art & design. Liquid Artwork puts a gallery's artwork records inside Gmail and WhatsApp, prepares replies to collectors from that inventory, and remembers who received what. A person on the gallery's team always reviews and sends; nothing is sent automatically.
+> Relationship intelligence for selling art & design. Liquid Artwork is a personal CRM for art galleries, dealers and antique dealers: it keeps contacts, works, exchanges, offers and reminders in one place, shows each morning who to talk to and why, and has an assistant that answers from the gallery's own records and prepares messages. A person always reviews and sends; nothing is sent automatically, and the assistant does not read Gmail or WhatsApp.
 
-Liquid Artwork works alongside Artlogic, set up from Artlogic exports or from spreadsheets and folders. It costs €249 per month per gallery (or €199 per month paid yearly), with unlimited users and setup included; setup takes about a week.
+Liquid Artwork works alongside Artlogic, from Artlogic exports or spreadsheets: contacts and inventory are imported from Excel, CSV, Google Contacts, Outlook or Apple Contacts. It costs €29 per month before tax, per gallery, after a 14-day free trial with no card needed. Everything entered can be exported as spreadsheets at any time.
+
+- [Home](https://liquidart.work): what the app does, with its own screens.
+- [Start a free trial](https://liquid-artwork-app.vercel.app/signup)
 
 ## Product
 

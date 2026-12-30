@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import type { Lang } from "@/lib/lang";
 
-export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://replywith.art";
+/* This branch is the site served on liquidart.work: its pages, its sitemap and
+ * its robots.txt must name that address, whatever the Vercel project's own
+ * NEXT_PUBLIC_SITE_URL says (the project also builds replywith.art). */
+export const SITE_URL = "https://liquidart.work";
 export const SITE_NAME = "Liquid Artwork";
 
 /* English is served at the root, French under /fr. Keeping the English URLs
