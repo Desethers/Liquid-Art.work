@@ -64,9 +64,9 @@ export default function LandingNav({ lang = "en" }: { lang?: "en" | "fr" }) {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src="/app/wordmark.png"
-              alt="Liquid Artworks"
+              alt="Liquid Artwork"
               width={1125}
-              height={625}
+              height={648}
               className="h-8 w-auto md:h-9"
             />
           </a>
