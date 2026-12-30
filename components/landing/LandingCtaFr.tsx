@@ -24,6 +24,8 @@ const FOOTER_COLUMNS = [
       { label: "À propos", href: "/fr/about" },
       { label: "Tarifs", href: "/fr/pricing" },
       { label: "Contact", href: "#contact", opensContact: true },
+      { label: "Confidentialité", href: "/fr/privacy" },
+      { label: "Conditions", href: "/fr/terms" },
     ],
   },
 ] as const;

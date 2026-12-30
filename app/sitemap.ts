@@ -10,7 +10,7 @@ function abs(path: string) {
 }
 
 /** Every indexable path, unprefixed. English is served here, French under /fr. */
-const paths: string[] = ["/", "/about", "/pricing"];
+const paths: string[] = ["/", "/about", "/pricing", "/privacy", "/terms"];
 
 function priorityFor(path: string) {
   if (path === "/") return 1;
