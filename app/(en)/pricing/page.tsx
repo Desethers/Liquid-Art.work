@@ -8,7 +8,7 @@ const seo = {
   path: "/pricing",
   title: "Pricing",
   description:
-    "A clear setup price and monthly partnership for a Liquid Artwork system built around your gallery.",
+    "€29 a month before tax, after a 14-day free trial with no card. Unlimited contacts and works, the assistant included, no commitment.",
 } as const;
 
 export const metadata: Metadata = pageMetadata(seo);

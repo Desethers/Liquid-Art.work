@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import LandingLanguageSwitch from "@/components/landing/LandingLanguageSwitch";
-import { SIGNUP_URL } from "@/lib/app-url";
+import { LOGIN_URL, SIGNUP_URL } from "@/lib/app-url";
 import {
   CONVERSATION_SECTIONS_FR,
   Heading,
@@ -12,20 +12,10 @@ import {
 
 const FOOTER_COLUMNS = [
   {
-    title: "Produit",
+    title: "L’app",
     links: [
-      { label: "Inventaire des œuvres", href: "/fr/product/artwork-inventory" },
-      { label: "Conversations de vente", href: "/fr/product/sales-conversations" },
-      { label: "Mémoire des collectionneurs", href: "/fr/product/collectors-memory" },
-    ],
-  },
-  {
-    title: "Solutions",
-    links: [
-      { label: "Galeries d’art", href: "/fr/solutions/art-galleries" },
-      { label: "Galeries de design", href: "/fr/solutions/design-galleries" },
-      { label: "Conseillers et marchands", href: "/fr/solutions/art-advisors-dealers" },
-      { label: "Antiquaires", href: "/fr/solutions/antique-dealers" },
+      { label: "Commencer l’essai gratuit", href: SIGNUP_URL },
+      { label: "Se connecter", href: LOGIN_URL },
     ],
   },
   {
@@ -86,7 +76,7 @@ export default function LandingCtaFr() {
                 </p>
               </div>
 
-              <nav aria-label="Pied de page" className="grid gap-10 sm:grid-cols-3 lg:gap-8">
+              <nav aria-label="Pied de page" className="grid gap-10 sm:grid-cols-2 lg:gap-8">
                 {FOOTER_COLUMNS.map((column) => (
                   <div key={column.title}>
                     <h3 className="text-[12px] font-medium text-[#6B6A67]">{column.title}</h3>

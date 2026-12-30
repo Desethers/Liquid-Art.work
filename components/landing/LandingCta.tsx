@@ -3,7 +3,7 @@
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import LandingLanguageSwitch from "@/components/landing/LandingLanguageSwitch";
-import { SIGNUP_URL } from "@/lib/app-url";
+import { LOGIN_URL, SIGNUP_URL } from "@/lib/app-url";
 import {
   CONVERSATION_SECTIONS_EN,
   Heading,
@@ -12,20 +12,10 @@ import {
 
 const FOOTER_COLUMNS = [
   {
-    title: "Product",
+    title: "The app",
     links: [
-      { label: "Artwork inventory", href: "/product/artwork-inventory" },
-      { label: "Sales conversations", href: "/product/sales-conversations" },
-      { label: "Collectors memory", href: "/product/collectors-memory" },
-    ],
-  },
-  {
-    title: "Solutions",
-    links: [
-      { label: "Art Galleries", href: "/solutions/art-galleries" },
-      { label: "Design Galleries", href: "/solutions/design-galleries" },
-      { label: "Art Advisors & Dealers", href: "/solutions/art-advisors-dealers" },
-      { label: "Antique Dealers", href: "/solutions/antique-dealers" },
+      { label: "Start a free trial", href: SIGNUP_URL },
+      { label: "Sign in", href: LOGIN_URL },
     ],
   },
   {
@@ -87,7 +77,7 @@ export default function LandingCta() {
                 </p>
               </div>
 
-              <nav aria-label="Footer" className="grid gap-10 sm:grid-cols-3 lg:gap-8">
+              <nav aria-label="Footer" className="grid gap-10 sm:grid-cols-2 lg:gap-8">
                 {FOOTER_COLUMNS.map((column) => (
                   <div key={column.title}>
                     <h3 className="text-[12px] font-medium text-[#6B6A67]">{column.title}</h3>

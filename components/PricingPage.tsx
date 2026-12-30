@@ -9,27 +9,31 @@ import { CONTAINER, EYEBROW, H2, H2_SUB } from "@/components/landing/styles";
 const FAQ = [
   {
     q: "Who owns my data?",
-    a: "You do. A complete export is available at any time.",
+    a: "You do. You can export everything as spreadsheets at any time, from the settings.",
   },
   {
-    q: "What is Early Access?",
-    a: "The first three galleries on Liquid Artwork pay €49/month and keep that rate for as long as their subscription stays active. After that, the price is €99/month.",
+    q: "What is the price for the first galleries?",
+    a: "The first three galleries on Liquid Artwork pay €29 a month before tax and keep that price for as long as their subscription stays active.",
+  },
+  {
+    q: "How does the trial work?",
+    a: "Fourteen days free, with no card. You open your account with your email and start straight away, with your own contacts or with the example gallery.",
   },
   {
     q: "Is there a commitment?",
-    a: "No. Liquid Artwork is month to month, and you can cancel anytime.",
+    a: "No. Liquid Artwork is paid monthly, and you can cancel whenever you like.",
   },
   {
     q: "What happens if I stop?",
-    a: "You keep your data. A complete export is available at any time.",
+    a: "Your account turns read-only. Everything you entered stays visible and can still be exported.",
   },
   {
     q: "How long does setup take?",
-    a: "About a week: we import your inventory, connect Gmail and WhatsApp, and walk your team through it.",
+    a: "A few minutes. You import your contacts and your inventory from the files you already have: Excel, CSV, Google Contacts, Outlook or Apple Contacts.",
   },
   {
-    q: "Who keeps the system running day to day?",
-    a: "Your team, using Liquid Artwork independently. Early Access galleries also have a direct line to the founder.",
+    q: "Is the assistant included?",
+    a: "Yes. It answers from your records and prepares the messages you review and send, up to 100 questions a day.",
   },
 ];
 

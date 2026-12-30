@@ -9,11 +9,15 @@ import { CONTAINER, EYEBROW, H2, H2_SUB } from "@/components/landing/styles";
 const FAQ = [
   {
     q: "À qui appartiennent mes données ?",
-    a: "À vous. Un export complet est possible à tout moment.",
+    a: "À vous. Vous pouvez tout exporter en tableurs à tout moment, depuis les réglages.",
   },
   {
-    q: "Qu’est-ce que l’offre de lancement ?",
-    a: "Les trois premières galeries sur Liquid Artwork paient 49 €/mois et gardent ce tarif tant que leur abonnement reste actif. Ensuite, le prix est de 99 €/mois.",
+    q: "Qu’est-ce que le tarif des premières galeries ?",
+    a: "Les trois premières galeries sur Liquid Artwork paient 29 €/mois HT et gardent ce tarif tant que leur abonnement reste actif.",
+  },
+  {
+    q: "Comment se passe l’essai ?",
+    a: "Quatorze jours gratuits, sans carte bancaire. Vous ouvrez votre compte avec votre e-mail et vous commencez tout de suite, avec vos contacts ou avec la galerie d’exemple.",
   },
   {
     q: "Y a-t-il un engagement ?",
@@ -21,15 +25,15 @@ const FAQ = [
   },
   {
     q: "Que se passe-t-il si j’arrête ?",
-    a: "Vous gardez vos données. Un export complet est possible à tout moment.",
+    a: "Votre compte passe en lecture seule. Tout ce que vous avez saisi reste visible et peut encore être exporté.",
   },
   {
-    q: "Combien de temps dure l’installation ?",
-    a: "Une semaine environ : nous importons votre inventaire, connectons Gmail et WhatsApp, et accompagnons la prise en main de votre équipe.",
+    q: "Combien de temps dure la mise en place ?",
+    a: "Quelques minutes. Vous importez vos contacts et votre inventaire depuis les fichiers que vous avez déjà : Excel, CSV, Google Contacts, Outlook ou Contacts d’Apple.",
   },
   {
-    q: "Qui fait fonctionner le système au quotidien ?",
-    a: "Votre équipe, en autonomie avec Liquid Artwork. Les galeries de l’offre de lancement ont aussi une ligne directe avec le fondateur.",
+    q: "L’assistant est-il compris ?",
+    a: "Oui. Il répond d’après vos fiches et prépare les messages que vous relisez et envoyez, dans la limite de 100 questions par jour.",
   },
 ];
 

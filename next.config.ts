@@ -72,33 +72,17 @@ const nextConfig: NextConfig = {
         destination: "https://forart.world/:path*",
         permanent: true,
       },
-      /* Pages renommées pour des URL lisibles (2026-10) : /tools/* devient
-       * /product/*, les solutions prennent un slug explicite, Viewing Rooms et
-       * Artistes ne sont plus publiées. Chaque ancienne URL — y compris les
-       * plus anciennes (/products/*, /tools/archive, custom-operations) — va
-       * directement à sa destination finale, sans chaîne. */
-      ...[
-        ["/tools/artwork-inventory", "/product/artwork-inventory"],
-        ["/tools/archive", "/product/artwork-inventory"],
-        ["/products/archive", "/product/artwork-inventory"],
-        ["/products/artwork-inventory", "/product/artwork-inventory"],
-        ["/tools/sales-assistant", "/product/sales-conversations"],
-        ["/tools/custom-operations", "/product/sales-conversations"],
-        ["/products/custom-operations", "/product/sales-conversations"],
-        ["/products/sales-assistant", "/product/sales-conversations"],
-        ["/solutions/galleries", "/solutions/art-galleries"],
-        ["/solutions/advisors", "/solutions/art-advisors-dealers"],
-        ["/tools/viewing-rooms", "/"],
-        ["/products/viewing-rooms", "/"],
-        ["/solutions/artists", "/"],
-      ].flatMap(([source, destination]) => [
-        { source, destination, permanent: true },
-        {
-          source: `/fr${source}`,
-          destination: destination === "/" ? "/fr" : `/fr${destination}`,
-          permanent: true,
-        },
-      ]),
+      /* Les pages Produit et Solutions décrivaient l'ancien produit (inventaire
+       * dans Gmail et WhatsApp). Depuis le 2026-12-30 elles ne sont plus
+       * publiées : leurs adresses, et toutes les plus anciennes qui y menaient,
+       * renvoient directement à l'accueil, sans chaîne. Redirection temporaire :
+       * une page réécrite peut reprendre son adresse. */
+      ...["/product/:path*", "/solutions/:path*", "/tools/:path*", "/products/:path*"].flatMap(
+        (source) => [
+          { source, destination: "/", permanent: false },
+          { source: `/fr${source}`, destination: "/fr", permanent: false },
+        ]
+      ),
     ];
   },
 };

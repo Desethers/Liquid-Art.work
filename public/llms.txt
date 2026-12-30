@@ -7,19 +7,6 @@ Liquid Artwork works alongside Artlogic, from Artlogic exports or spreadsheets: 
 - [Home](https://liquidart.work): what the app does, with its own screens.
 - [Start a free trial](https://liquid-artwork-app.vercel.app/signup)
 
-## Product
-
-- [Artwork inventory](https://liquidart.work/product/artwork-inventory): every work, its images, price and availability in one inventory, moved in from spreadsheets or exports.
-- [Sales conversations](https://liquidart.work/product/sales-conversations): artwork records in Gmail and WhatsApp; replies to collectors prepared from the inventory and reviewed before sending; artwork PDFs on WhatsApp.
-- [Collectors memory](https://liquidart.work/product/collectors-memory): what each collector asked, saw and received, in one history, with the next follow-up.
-
-## Solutions
-
-- [Art galleries](https://liquidart.work/solutions/art-galleries)
-- [Design galleries](https://liquidart.work/solutions/design-galleries)
-- [Art advisors and dealers](https://liquidart.work/solutions/art-advisors-dealers)
-- [Antique dealers](https://liquidart.work/solutions/antique-dealers)
-
 ## Company
 
 - [Pricing](https://liquidart.work/pricing)

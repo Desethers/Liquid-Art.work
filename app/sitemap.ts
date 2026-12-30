@@ -1,5 +1,4 @@
 import type { MetadataRoute } from "next";
-import { ROLE_PATH_SLUGS } from "@/lib/solutions";
 import { SITE_URL, localeUrls } from "@/lib/seo";
 
 /* Les canoniques rendues par `alternates()` n'ont pas de slash final ("/" est
@@ -10,17 +9,8 @@ function abs(path: string) {
   return `${SITE_URL}${path === "/" ? "" : path}`;
 }
 
-/* Only the product pages we actually link to and want indexed. */
-const productSlugs = ["artwork-inventory", "sales-conversations", "collectors-memory"] as const;
-
 /** Every indexable path, unprefixed. English is served here, French under /fr. */
-const paths: string[] = [
-  "/",
-  "/about",
-  "/pricing",
-  ...productSlugs.map((slug) => `/product/${slug}`),
-  ...ROLE_PATH_SLUGS.map((role) => `/solutions/${role}`),
-];
+const paths: string[] = ["/", "/about", "/pricing"];
 
 function priorityFor(path: string) {
   if (path === "/") return 1;

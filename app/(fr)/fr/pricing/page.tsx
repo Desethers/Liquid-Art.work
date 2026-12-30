@@ -8,7 +8,7 @@ const seo = {
   path: "/pricing",
   title: "Tarifs",
   description:
-    "Un prix d’installation clair et un partenariat mensuel pour un système Liquid Artwork construit autour de votre galerie.",
+    "29 € par mois HT, après 14 jours d’essai gratuit sans carte bancaire. Contacts et œuvres illimités, assistant compris, sans engagement.",
 } as const;
 
 export const metadata: Metadata = pageMetadata(seo);

@@ -11,16 +11,15 @@ export const SITE_NAME = "Liquid Artwork";
  * unprefixed preserves whatever equity the live pages already have. */
 export const SITE: Record<Lang, { title: string; description: string; ogLocale: string }> = {
   en: {
-    title: "Liquid Artwork — Sales and inventory software for art galleries",
+    title: "Liquid Artwork — Who to talk to today, and why",
     description:
-      "Sales and inventory tools for art galleries and dealers in design and collectible objects.",
+      "A personal CRM for art galleries, dealers and antique dealers: your collectors, your works and your exchanges in one place, and an assistant that prepares what you send.",
     ogLocale: "en_GB",
   },
   fr: {
-    title:
-      "Liquid Artwork — Outils de vente et inventaire pour l’art, le design et les objets de collection",
+    title: "Liquid Artwork — À qui parler aujourd’hui, et pourquoi",
     description:
-      "Liquid Artwork propose des outils de vente et de gestion d’inventaire pour les galeries d’art, marchands de design et professionnels des objets de collection. Retrouvez œuvres, prix, disponibilités et relations clients depuis Gmail, WhatsApp et Gallery OS.",
+      "Un CRM personnel pour les galeries d’art, les marchands et les antiquaires : vos collectionneurs, vos œuvres et vos échanges au même endroit, et un assistant qui prépare ce que vous envoyez.",
     ogLocale: "fr_FR",
   },
 };
