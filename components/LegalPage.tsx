@@ -26,7 +26,7 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
         title: "Who we are",
         body: (
           <p>
-            Liquid Artwork is an app for art galleries, dealers and antique dealers: it keeps their
+            Liquid Art is an app for art galleries, dealers and antique dealers: it keeps their
             contacts, their works and their exchanges in one place, and its assistant prepares what
             they send. It is published by R.R Studio. For any question about this policy, write to{" "}
             {mail}.
@@ -72,8 +72,8 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
         body: (
           <p>
             If you choose to sign in with Google, we receive your name and your email address, only
-            to open your account. Liquid Artwork’s use and transfer of information received from
-            Google APIs to any other app will adhere to the{" "}
+            to open your account. Liquid Art’s use and transfer of information received from Google
+            APIs to any other app will adhere to the{" "}
             {google("Google API Services User Data Policy")}, including the Limited Use
             requirements.
           </p>
@@ -122,9 +122,9 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
         title: "Qui nous sommes",
         body: (
           <p>
-            Liquid Artwork est une application pour les galeries d’art, les marchands et les
-            antiquaires : elle garde leurs contacts, leurs œuvres et leurs échanges au même endroit,
-            et son assistant prépare ce qu’ils envoient. Elle est éditée par R.R Studio. Pour toute
+            Liquid Art est une application pour les galeries d’art, les marchands et les antiquaires
+            : elle garde leurs contacts, leurs œuvres et leurs échanges au même endroit, et son
+            assistant prépare ce qu’ils envoient. Elle est éditée par R.R Studio. Pour toute
             question sur cette politique, écrivez à {mail}.
           </p>
         ),
@@ -176,7 +176,7 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
           <p>
             Si vous choisissez de vous connecter avec Google, nous recevons votre nom et votre
             adresse e-mail, uniquement pour ouvrir votre compte. L’utilisation et le transfert par
-            Liquid Artwork des informations reçues des API Google respectent les{" "}
+            Liquid Art des informations reçues des API Google respectent les{" "}
             {google("règles relatives aux données utilisateur des services API Google")}, y compris
             les exigences d’utilisation limitée.
           </p>
@@ -230,7 +230,7 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "The service",
         body: (
           <p>
-            Liquid Artwork is an app for art galleries, dealers and antique dealers: a register of
+            Liquid Art is an app for art galleries, dealers and antique dealers: a register of
             contacts and works, a record of exchanges, offers and reminders, and an assistant that
             answers from those records. These terms apply to anyone who opens an account.
           </p>
@@ -272,8 +272,8 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "Acceptable use",
         body: (
           <p>
-            Do not use Liquid Artwork to send unsolicited messages, to break the law, or to access
-            data that is not yours. Do not try to disrupt the service or get around its security.
+            Do not use Liquid Art to send unsolicited messages, to break the law, or to access data
+            that is not yours. Do not try to disrupt the service or get around its security.
           </p>
         ),
       },
@@ -281,9 +281,9 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "Availability",
         body: (
           <p>
-            We work to keep Liquid Artwork available and your data safe, but the service is provided
-            “as is”. To the extent the law allows, we are not liable for indirect losses or for
-            losses caused by services we do not control.
+            We work to keep Liquid Art available and your data safe, but the service is provided “as
+            is”. To the extent the law allows, we are not liable for indirect losses or for losses
+            caused by services we do not control.
           </p>
         ),
       },
@@ -316,10 +316,10 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "Le service",
         body: (
           <p>
-            Liquid Artwork est une application pour les galeries d’art, les marchands et les
-            antiquaires : un registre de contacts et d’œuvres, l’historique des échanges, des offres
-            et des rappels, et un assistant qui répond d’après ces fiches. Ces conditions
-            s’appliquent à toute personne qui ouvre un compte.
+            Liquid Art est une application pour les galeries d’art, les marchands et les antiquaires
+            : un registre de contacts et d’œuvres, l’historique des échanges, des offres et des
+            rappels, et un assistant qui répond d’après ces fiches. Ces conditions s’appliquent à
+            toute personne qui ouvre un compte.
           </p>
         ),
       },
@@ -361,9 +361,9 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "Usage acceptable",
         body: (
           <p>
-            N’utilisez pas Liquid Artwork pour envoyer des messages non sollicités, enfreindre la
-            loi ou accéder à des données qui ne sont pas les vôtres. N’essayez pas de perturber le
-            service ni de contourner sa sécurité.
+            N’utilisez pas Liquid Art pour envoyer des messages non sollicités, enfreindre la loi ou
+            accéder à des données qui ne sont pas les vôtres. N’essayez pas de perturber le service
+            ni de contourner sa sécurité.
           </p>
         ),
       },
@@ -371,7 +371,7 @@ const TERMS: Record<Lang, { title: string; updated: string; sections: Section[] 
         title: "Disponibilité",
         body: (
           <p>
-            Nous faisons en sorte que Liquid Artwork reste disponible et que vos données soient en
+            Nous faisons en sorte que Liquid Art reste disponible et que vos données soient en
             sécurité, mais le service est fourni « tel quel ». Dans la limite permise par la loi,
             nous ne sommes pas responsables des pertes indirectes ni de celles causées par des
             services que nous ne maîtrisons pas.
@@ -409,8 +409,8 @@ export default function LegalPage({ kind, lang }: { kind: "privacy" | "terms"; l
         <a href={lang === "fr" ? "/fr" : "/"} className="!no-underline">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/app/wordmark.png"
-            alt="Liquid Artwork"
+            src="/app/liquid-art.png"
+            alt="Liquid Art"
             width={1125}
             height={648}
             className="h-9 w-auto"

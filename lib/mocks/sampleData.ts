@@ -5,7 +5,7 @@
  */
 
 export const SAMPLE_GALLERY = {
-  name: "Liquid Artwork Gallery",
+  name: "Liquid Art Gallery",
 } as const;
 
 /** Featured artist shown across the marketing mocks. */

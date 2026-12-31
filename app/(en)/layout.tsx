@@ -8,12 +8,12 @@ const site = SITE.en;
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
-  title: { default: site.title, template: "%s — Liquid Artwork" },
+  title: { default: site.title, template: "%s — Liquid Art" },
   description: site.description,
   applicationName: SITE_NAME,
-  authors: [{ name: "Liquid Artwork" }],
-  creator: "Liquid Artwork",
-  publisher: "Liquid Artwork",
+  authors: [{ name: "Liquid Art" }],
+  creator: "Liquid Art",
+  publisher: "Liquid Art",
   formatDetection: { email: false, address: false, telephone: false },
   alternates: alternates("en", "/"),
   openGraph: {

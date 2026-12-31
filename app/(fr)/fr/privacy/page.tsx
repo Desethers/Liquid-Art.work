@@ -5,7 +5,7 @@ import { alternates } from "@/lib/seo";
 export const metadata: Metadata = {
   title: "Politique de confidentialité",
   description:
-    "Comment Liquid Artwork collecte, utilise et protège les données, dans l’app et sur ce site.",
+    "Comment Liquid Art collecte, utilise et protège les données, dans l’app et sur ce site.",
   alternates: alternates("fr", "/privacy"),
 };
 

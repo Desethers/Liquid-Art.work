@@ -13,7 +13,7 @@ const FAQ = [
   },
   {
     q: "Qu’est-ce que le tarif des premières galeries ?",
-    a: "Les trois premières galeries sur Liquid Artwork paient 29 €/mois HT et gardent ce tarif tant que leur abonnement reste actif.",
+    a: "Les trois premières galeries sur Liquid Art paient 29 €/mois HT et gardent ce tarif tant que leur abonnement reste actif.",
   },
   {
     q: "Comment se passe l’essai ?",
@@ -21,7 +21,7 @@ const FAQ = [
   },
   {
     q: "Y a-t-il un engagement ?",
-    a: "Non. Liquid Artwork se paie au mois, et vous pouvez résilier à tout moment.",
+    a: "Non. Liquid Art se paie au mois, et vous pouvez résilier à tout moment.",
   },
   {
     q: "Que se passe-t-il si j’arrête ?",

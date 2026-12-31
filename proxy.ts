@@ -1,7 +1,7 @@
 import { NextResponse, type NextRequest } from "next/server";
 
 const COOKIE = "la-lang";
-/* Nom porté avant le renommage en Liquid Artwork : encore lu pour garder le
+/* Nom porté avant le renommage en Liquid Art : encore lu pour garder le
  * choix de langue des visiteurs qui l’ont posé avant le changement. */
 const LEGACY_COOKIE = "vitreen-lang";
 const COOKIE_MAX_AGE = 60 * 60 * 24 * 365; // 1 year

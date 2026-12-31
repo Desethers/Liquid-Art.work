@@ -17,7 +17,7 @@ const ITEMS = [
   },
   {
     q: "Does it read my emails or my WhatsApp?",
-    a: "No. It only knows what you recorded in Liquid Artwork: your contacts, your works, the exchanges you wrote down, your offers and your reminders.",
+    a: "No. It only knows what you recorded in Liquid Art: your contacts, your works, the exchanges you wrote down, your offers and your reminders.",
   },
   {
     q: "Do I have to enter everything by hand?",

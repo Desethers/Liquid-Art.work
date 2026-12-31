@@ -1,5 +1,5 @@
 /**
- * The public demo number: a WhatsApp contact anyone can message to try Liquid Artwork.
+ * The public demo number: a WhatsApp contact anyone can message to try Liquid Art.
  *
  * Digits only, with the country code and no "+" (the wa.me format). Set
  * NEXT_PUBLIC_WHATSAPP_DEMO_NUMBER to the real number; until then the
@@ -11,8 +11,8 @@ export const WHATSAPP_DEMO_NUMBER =
   (process.env.NEXT_PUBLIC_WHATSAPP_DEMO_NUMBER ?? "").replace(/\D/g, "") || PLACEHOLDER;
 
 const PREFILL = {
-  en: "Hi Liquid Artwork, I’d like to try the demo.",
-  fr: "Bonjour Liquid Artwork, je voudrais essayer la démo.",
+  en: "Hi Liquid Art, I’d like to try the demo.",
+  fr: "Bonjour Liquid Art, je voudrais essayer la démo.",
 } as const;
 
 /** wa.me link that opens WhatsApp on the demo number with a ready-to-send message. */

@@ -9,9 +9,9 @@ import LandingCtaFr from "@/components/landing/LandingCtaFr";
 
 import { alternates } from "@/lib/seo";
 
-const TITLE = "Liquid Artwork — À qui parler aujourd’hui, et pourquoi";
+const TITLE = "Liquid Art — À qui parler aujourd’hui, et pourquoi";
 const DESCRIPTION =
-  "Liquid Artwork rassemble vos contacts, vos œuvres et vos échanges. Chaque matin, votre assistant vous suggère qui recontacter, quelles œuvres proposer et prépare vos messages.";
+  "Liquid Art rassemble vos contacts, vos œuvres et vos échanges. Chaque matin, votre assistant vous suggère qui recontacter, quelles œuvres proposer et prépare vos messages.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

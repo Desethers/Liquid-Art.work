@@ -49,7 +49,7 @@ const nextConfig: NextConfig = {
      * fait rediriger une seconde fois — une chaîne que Google suit mais qui
      * dilue le signal. */
     return [
-      /* Vitreen est devenu Good Artworks (2026-11), puis Liquid Artwork
+      /* Vitreen est devenu Good Artworks (2026-11), puis Liquid Art
        * (2026-12). Les anciens domaines renvoient chaque chemin directement vers
        * replywith.art en 301, sans chaîne, pour transférer le référencement.
        * Le site est passé de liquidart.work à replywith.art le 2026-12-27.
@@ -62,7 +62,7 @@ const nextConfig: NextConfig = {
         destination: "https://replywith.art/:path*",
         statusCode: 301 as const,
       })),
-      /* Studio a quitté Liquid Artwork : le site vit désormais sur son propre domaine.
+      /* Studio a quitté Liquid Art : le site vit désormais sur son propre domaine.
        * La redirection préserve la structure de chemin, donc /studio/fr arrive
        * sur forart.world/fr et les anciennes URL d'images retombent sur leurs
        * équivalentes — un seul saut dans tous les cas. */

@@ -1,5 +1,11 @@
 # Liquid Artwork — guide de collaboration
 
+> **Renommage (2026-12-31) :** le nom affiché devient **Liquid Art** (site et
+> application), l'adresse reste https://liquidart.work. Le code du site et de
+> l'app dit « Liquid Art » ; ce guide et le playbook écrivent encore « Liquid
+> Artwork » : lire « Liquid Art ». Les identifiants (dépôts, package,
+> `liquid-artwork-app.vercel.app`, cookies) ne changent pas.
+
 > **Renommage (2026-12-13) :** Good Artworks (ex-Vitreen) est devenu **Liquid
 > Artwork**, domaine canonique https://replywith.art depuis le 2026-12-27
 > (vitreen.art redirige en 301 ; **liquidart.work ne redirige pas**, il est

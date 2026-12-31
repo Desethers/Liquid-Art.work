@@ -4,7 +4,7 @@ import { alternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Conditions d’utilisation",
-  description: "Les conditions qui s’appliquent quand vous ouvrez un compte Liquid Artwork.",
+  description: "Les conditions qui s’appliquent quand vous ouvrez un compte Liquid Art.",
   alternates: alternates("fr", "/terms"),
 };
 

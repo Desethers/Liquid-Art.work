@@ -10,7 +10,7 @@ const inter = Inter({
   display: "swap",
 });
 
-/* Only the Liquid Artwork wordmark in the nav uses it: SemiBold for "Liquid Art", Regular for "work". */
+/* Only the Liquid Art wordmark in the nav uses it: SemiBold for "Liquid Art", Regular for "work". */
 const notoSans = Noto_Sans({
   subsets: ["latin"],
   weight: ["400", "600"],
@@ -47,7 +47,7 @@ export default function SiteLayout({ lang, children }: { lang: Lang; children: R
   const softwareJsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    name: "Liquid Artwork",
+    name: "Liquid Art",
     url: SITE_URL,
     applicationCategory: "BusinessApplication",
     operatingSystem: "Web",

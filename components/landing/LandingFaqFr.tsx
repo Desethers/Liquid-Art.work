@@ -17,7 +17,7 @@ const ITEMS = [
   },
   {
     q: "Lit-il mes e-mails ou mon WhatsApp ?",
-    a: "Non. Il ne connaît que ce que vous avez enregistré dans Liquid Artwork : vos contacts, vos œuvres, les échanges que vous avez notés, vos offres et vos rappels.",
+    a: "Non. Il ne connaît que ce que vous avez enregistré dans Liquid Art : vos contacts, vos œuvres, les échanges que vous avez notés, vos offres et vos rappels.",
   },
   {
     q: "Dois-je tout saisir à la main ?",

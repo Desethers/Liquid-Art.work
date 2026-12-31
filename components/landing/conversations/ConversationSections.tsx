@@ -25,7 +25,7 @@ import { WA, WaBubble, WaTyping, type WaMessage } from "@/components/whatsapp/Wa
  * WhatsApp. Each is a scene that plays in beats, in step with three numbered
  * steps beside it. Only what the product does today:
  *  - email: the site's real Gmail mockup (`IntegrationsFrame`): search a work
- *    from the Liquid Artwork panel and insert it into the reply;
+ *    from the Liquid Art panel and insert it into the reply;
  *  - WhatsApp: the assistant number (`src/lib/whatsapp/i18n.ts`, `inventory.ts`).
  */
 
@@ -39,7 +39,7 @@ type Who = { name: string; status: string; initials: string };
 const EMAIL_STEP_ICONS: LucideIcon[] = [Reply, Search, Send];
 const WHATSAPP_STEP_ICONS: LucideIcon[] = [Search, UserRound, Forward];
 
-/** One line of the simulated feed, shaped like a Liquid Artwork Conversations event. */
+/** One line of the simulated feed, shaped like a Liquid Art Conversations event. */
 export type FeedEvent = {
   /** Index into `feed.kinds`: inquiry waiting, new exchange, reminder, keep in touch. */
   kind: 0 | 1 | 2 | 3;
@@ -52,7 +52,7 @@ export type FeedEvent = {
 };
 
 export type ConversationSectionsCopy = {
-  /** Spreadsheet → Liquid Artwork inventory → Gmail and WhatsApp, and who does the move. */
+  /** Spreadsheet → Liquid Art inventory → Gmail and WhatsApp, and who does the move. */
   migration: {
     eyebrow: string;
     title: string;
@@ -113,7 +113,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     stages: [
       { k: "Your spreadsheet", v: "Excel, Google Sheets or an Artlogic export. As it is." },
       {
-        k: "Your Liquid Artwork inventory",
+        k: "Your Liquid Art inventory",
         v: "Cleaned up and loaded by us: images, prices, statuses.",
       },
       { k: "Gmail and WhatsApp", v: "Find a work and send it where the collector wrote." },
@@ -122,7 +122,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     file: "inventory.xlsx",
     drop: "Drop your spreadsheet or Artlogic export",
     importing: "Importing",
-    inventory: "Liquid Artwork · Inventory",
+    inventory: "Liquid Art · Inventory",
     imported: "works imported",
     gmail: "Insert in your reply",
     whatsapp: "Ready to forward",
@@ -235,7 +235,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
         who: "Marie Beaumont",
         initials: "MB",
         title: "You forwarded “Evening field” to Marie Beaumont",
-        body: "Prepared in Liquid Artwork, sent from your WhatsApp.",
+        body: "Prepared in Liquid Art, sent from your WhatsApp.",
         when: "Today",
       },
     ],
@@ -243,7 +243,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
   statement: {
     lines: ["Your inventory.", "Your CRM."],
     linked: "Linked to",
-    body: "Your stock and your collector records live in Liquid Artwork, linked to the conversations where you sell. Nothing to retype.",
+    body: "Your stock and your collector records live in Liquid Art, linked to the conversations where you sell. Nothing to retype.",
   },
   email: {
     eyebrow: "Gmail",
@@ -251,7 +251,7 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
     sub: "Answer with the work, not a search.",
     steps: [
       { k: "You reply", v: "Write to Marie as you always do, in Gmail." },
-      { k: "You search", v: "Open Liquid Artwork in the draft and type “Elron”." },
+      { k: "You search", v: "Open Liquid Art in the draft and type “Elron”." },
       {
         k: "You send",
         v: "The work goes into your reply, with its image and price. You hit send.",
@@ -270,12 +270,12 @@ export const CONVERSATION_SECTIONS_EN: ConversationSectionsCopy = {
       },
       {
         k: "You prepare",
-        v: "Tap “Send to…”, pick Marie. Liquid Artwork notes it in her history.",
+        v: "Tap “Send to…”, pick Marie. Liquid Art notes it in her history.",
       },
-      { k: "You forward", v: "The card, from your own WhatsApp. Liquid Artwork never sends." },
+      { k: "You forward", v: "The card, from your own WhatsApp. Liquid Art never sends." },
     ],
     line: "Your usual WhatsApp is never read.",
-    assistant: { name: "Liquid Artwork", status: "assistant", initials: "GA" },
+    assistant: { name: "Liquid Art", status: "assistant", initials: "GA" },
     collector: { name: "Marie Beaumont", status: "online", initials: "MB" },
     ask: [
       { from: "me", time: "10:41", text: "elron evening field" },
@@ -315,7 +315,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     stages: [
       { k: "Votre tableur", v: "Excel, Google Sheets ou un export Artlogic. Tel quel." },
       {
-        k: "Votre inventaire Liquid Artwork",
+        k: "Votre inventaire Liquid Art",
         v: "Nettoyé et chargé par nous : images, prix, statuts.",
       },
       {
@@ -327,7 +327,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     file: "inventaire.xlsx",
     drop: "Déposez votre tableur ou votre export Artlogic",
     importing: "Import en cours",
-    inventory: "Liquid Artwork · Inventaire",
+    inventory: "Liquid Art · Inventaire",
     imported: "œuvres importées",
     gmail: "À insérer dans votre réponse",
     whatsapp: "Prête à transférer",
@@ -446,7 +446,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
         who: "Marie Beaumont",
         initials: "MB",
         title: "Vous avez transféré « Evening field » à Marie Beaumont",
-        body: "Préparée dans Liquid Artwork, envoyée depuis votre WhatsApp.",
+        body: "Préparée dans Liquid Art, envoyée depuis votre WhatsApp.",
         when: "Aujourd’hui",
       },
     ],
@@ -454,7 +454,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
   statement: {
     lines: ["Votre inventaire.", "Votre CRM."],
     linked: "Relié à",
-    body: "Votre stock et vos fiches collectionneurs vivent dans Liquid Artwork, reliés aux conversations où vous vendez. Rien à ressaisir.",
+    body: "Votre stock et vos fiches collectionneurs vivent dans Liquid Art, reliés aux conversations où vous vendez. Rien à ressaisir.",
   },
   email: {
     eyebrow: "Gmail",
@@ -462,7 +462,7 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
     sub: "Répondez avec l’œuvre, pas avec une recherche.",
     steps: [
       { k: "Vous répondez", v: "Écrivez à Marie comme d’habitude, dans Gmail." },
-      { k: "Vous cherchez", v: "Ouvrez Liquid Artwork dans le brouillon et tapez « Elron »." },
+      { k: "Vous cherchez", v: "Ouvrez Liquid Art dans le brouillon et tapez « Elron »." },
       {
         k: "Vous envoyez",
         v: "L’œuvre entre dans votre réponse, avec son image et son prix. C’est vous qui envoyez.",
@@ -481,15 +481,15 @@ export const CONVERSATION_SECTIONS_FR: ConversationSectionsCopy = {
       },
       {
         k: "Vous préparez",
-        v: "Touchez « Envoyer à… », choisissez Marie. Liquid Artwork le note dans son historique.",
+        v: "Touchez « Envoyer à… », choisissez Marie. Liquid Art le note dans son historique.",
       },
       {
         k: "Vous transférez",
-        v: "La fiche, depuis votre propre WhatsApp. Liquid Artwork n’envoie rien.",
+        v: "La fiche, depuis votre propre WhatsApp. Liquid Art n’envoie rien.",
       },
     ],
     line: "Votre WhatsApp habituel n’est jamais lu.",
-    assistant: { name: "Liquid Artwork", status: "assistant", initials: "GA" },
+    assistant: { name: "Liquid Art", status: "assistant", initials: "GA" },
     collector: { name: "Marie Beaumont", status: "en ligne", initials: "MB" },
     ask: [
       { from: "me", time: "10:41", text: "elron evening field" },
@@ -1090,7 +1090,7 @@ function WhatsAppSection({ c }: { c: ConversationSectionsCopy["whatsapp"] }) {
   );
 }
 
-/* ─── Feed: the exchanges, as Liquid Artwork keeps them (simulated) ─────────── */
+/* ─── Feed: the exchanges, as Liquid Art keeps them (simulated) ─────────── */
 
 /** The app's own pill colours, in the order of `feed.kinds`. */
 const KIND_TONES = [
@@ -1449,9 +1449,9 @@ export function StatementSection({
   );
 }
 
-/* ─── Migration: the spreadsheet dropped into the Liquid Artwork artworks ───── */
+/* ─── Migration: the spreadsheet dropped into the Liquid Art artworks ───── */
 
-/** The works as Liquid Artwork lists them once imported (demo gallery). */
+/** The works as Liquid Art lists them once imported (demo gallery). */
 const SCREEN_ROWS = [
   {
     title: "Evening field",
@@ -1603,7 +1603,7 @@ const ONBOARDING_METHODS = [
   },
 ];
 
-/** Liquid Artwork onboarding, step "Inventory", as OnboardingWizard renders it. */
+/** Liquid Art onboarding, step "Inventory", as OnboardingWizard renders it. */
 function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"]; beat: number }) {
   const picking = beat <= 1;
   return (
@@ -1623,7 +1623,7 @@ function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"
                 <div>
                   <p className="text-[15px] font-semibold text-zinc-900">Connect your inventory</p>
                   <p className="mt-0.5 text-[12px] text-zinc-700">
-                    Choose how to bring your works into Liquid Artwork
+                    Choose how to bring your works into Liquid Art
                   </p>
                 </div>
                 <div className="space-y-2">
@@ -1769,7 +1769,7 @@ function OnboardingScreen({ c, beat }: { c: ConversationSectionsCopy["migration"
   );
 }
 
-/** Liquid Artwork · Artworks, as workspace/inventory/artworks renders it. */
+/** Liquid Art · Artworks, as workspace/inventory/artworks renders it. */
 function ArtworksScreen({
   loaded,
   holding,

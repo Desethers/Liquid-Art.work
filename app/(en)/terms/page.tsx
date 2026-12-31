@@ -4,7 +4,7 @@ import { alternates } from "@/lib/seo";
 
 export const metadata: Metadata = {
   title: "Terms of Service",
-  description: "The terms that apply when you open a Liquid Artwork account.",
+  description: "The terms that apply when you open a Liquid Art account.",
   alternates: alternates("en", "/terms"),
 };
 

@@ -694,7 +694,7 @@ function TypingDots() {
 
 /*
  * Vignette du step « Keep the conversation connected », rejouant la séquence
- * réelle de Liquid Artwork : le client répond depuis une sélection privée (frappe →
+ * réelle de Liquid Art : le client répond depuis une sélection privée (frappe →
  * bulle), et l’inquiry arrive déjà rattachée à son contexte — vignette œuvre,
  * disponibilité/prix, et sélection d’origine en sous-titre, comme dans la liste
  * d’inquiries du dashboard (CompactInquiryRow : artwork + ovrTitle).
@@ -740,12 +740,12 @@ function ConnectedInquiry() {
 
   return (
     <div className="flex h-full w-full flex-col overflow-hidden bg-white font-sans text-zinc-900">
-      {/* header d’écran, comme les autres visuels Liquid Artwork (cf. SearchSelection) */}
+      {/* header d’écran, comme les autres visuels Liquid Art (cf. SearchSelection) */}
       <div className="flex h-14 shrink-0 items-center justify-between border-b border-zinc-100 px-5 lg:h-[62px] lg:px-7">
         <div>
           <h3 className="text-[13px] font-medium text-zinc-900 lg:text-[15px]">Inquiries</h3>
           <p className="mt-0.5 text-[9px] text-zinc-400 lg:text-[10px]">
-            Liquid Artwork · Collector inbox
+            Liquid Art · Collector inbox
           </p>
         </div>
         <span className="rounded-full border border-zinc-200 px-2.5 py-1 text-[9px] text-zinc-500 lg:px-3 lg:py-1.5 lg:text-[10px]">

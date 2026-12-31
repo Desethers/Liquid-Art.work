@@ -5,19 +5,19 @@ import type { Lang } from "@/lib/lang";
  * its robots.txt must name that address, whatever the Vercel project's own
  * NEXT_PUBLIC_SITE_URL says (the project also builds replywith.art). */
 export const SITE_URL = "https://liquidart.work";
-export const SITE_NAME = "Liquid Artwork";
+export const SITE_NAME = "Liquid Art";
 
 /* English is served at the root, French under /fr. Keeping the English URLs
  * unprefixed preserves whatever equity the live pages already have. */
 export const SITE: Record<Lang, { title: string; description: string; ogLocale: string }> = {
   en: {
-    title: "Liquid Artwork — Who to talk to today, and why",
+    title: "Liquid Art — Who to talk to today, and why",
     description:
       "A personal CRM for art galleries, dealers and antique dealers: your collectors, your works and your exchanges in one place, and an assistant that prepares what you send.",
     ogLocale: "en_GB",
   },
   fr: {
-    title: "Liquid Artwork — À qui parler aujourd’hui, et pourquoi",
+    title: "Liquid Art — À qui parler aujourd’hui, et pourquoi",
     description:
       "Un CRM personnel pour les galeries d’art, les marchands et les antiquaires : vos collectionneurs, vos œuvres et vos échanges au même endroit, et un assistant qui prépare ce que vous envoyez.",
     ogLocale: "fr_FR",

@@ -359,7 +359,7 @@ function HeroWorkflowAnimation() {
         {/* Native Google Workspace add-on card header */}
         <div className="border-b border-[#DADCE0] px-4 py-3">
           <p className="text-[12px] font-medium text-[#202124]">Insérer une œuvre</p>
-          <p className="mt-0.5 text-[9px] text-[#5F6368]">Recherche dans Liquid Artwork</p>
+          <p className="mt-0.5 text-[9px] text-[#5F6368]">Recherche dans Liquid Art</p>
         </div>
 
         {/* CardService TextInput + ButtonSet */}
@@ -461,7 +461,7 @@ export default function HeroDashboardMock() {
           </div>
         </motion.div>
 
-        {/* Desktop: framed photo with the draggable Liquid Artwork stage. */}
+        {/* Desktop: framed photo with the draggable Liquid Art stage. */}
         <motion.div
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}

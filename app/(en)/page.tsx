@@ -9,9 +9,9 @@ import LandingCta from "@/components/landing/LandingCta";
 
 import { alternates } from "@/lib/seo";
 
-const TITLE = "Liquid Artwork — Who to talk to today, and why";
+const TITLE = "Liquid Art — Who to talk to today, and why";
 const DESCRIPTION =
-  "Liquid Artwork brings together your contacts, your works and your exchanges. Every morning, your assistant suggests who to get back to and which works to offer, and prepares your messages.";
+  "Liquid Art brings together your contacts, your works and your exchanges. Every morning, your assistant suggests who to get back to and which works to offer, and prepares your messages.";
 
 export const metadata: Metadata = {
   title: { absolute: TITLE },

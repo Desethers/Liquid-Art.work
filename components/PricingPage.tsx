@@ -13,7 +13,7 @@ const FAQ = [
   },
   {
     q: "What is the price for the first galleries?",
-    a: "The first three galleries on Liquid Artwork pay €29 a month before tax and keep that price for as long as their subscription stays active.",
+    a: "The first three galleries on Liquid Art pay €29 a month before tax and keep that price for as long as their subscription stays active.",
   },
   {
     q: "How does the trial work?",
@@ -21,7 +21,7 @@ const FAQ = [
   },
   {
     q: "Is there a commitment?",
-    a: "No. Liquid Artwork is paid monthly, and you can cancel whenever you like.",
+    a: "No. Liquid Art is paid monthly, and you can cancel whenever you like.",
   },
   {
     q: "What happens if I stop?",

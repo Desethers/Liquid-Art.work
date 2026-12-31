@@ -3,7 +3,7 @@
 import React, { useState } from "react";
 
 /* ──────────────────────────────────────────────────────────────────────
- * Mockups statiques du dashboard Liquid Artwork — 4 piliers Liquid Artwork.
+ * Mockups statiques du dashboard Liquid Art — 4 piliers Liquid Art.
  * Visuels calqués sur le vrai produit (palette zinc, lucide-style icons,
  * typo/density identiques à le dashboard).
  * ────────────────────────────────────────────────────────────────────── */
@@ -381,7 +381,7 @@ const Icon = {
   ),
 };
 
-/* ─── Sidebar Liquid Artwork (reproduit fidèlement) ─────────────────────── */
+/* ─── Sidebar Liquid Art (reproduit fidèlement) ─────────────────────── */
 
 type NavId =
   | "overview"
@@ -432,7 +432,7 @@ export function DashboardSidebar({
             <Icon.Stack size={8} />
           </div>
           <span className="flex-1 text-[10px] font-semibold tracking-tight text-zinc-900">
-            Liquid Artwork
+            Liquid Art
           </span>
           <Icon.Search size={9} className="text-zinc-500" />
           <Icon.Bell size={9} className="text-zinc-500" />
@@ -469,7 +469,7 @@ export function DashboardSidebar({
       {/* Footer */}
       <div className="flex items-center justify-between px-3 py-3">
         <p className="text-[7.5px] text-zinc-400">Sign out</p>
-        <p className="text-[7.5px] text-zinc-300">© Liquid Artwork</p>
+        <p className="text-[7.5px] text-zinc-300">© Liquid Art</p>
       </div>
     </aside>
   );
@@ -640,7 +640,7 @@ function StatusBadge({ s }: { s: "available" | "reserved" | "sold" }) {
   );
 }
 
-/** The inventory's own navigation, as in the current Liquid Artwork: four sections, no app sidebar. */
+/** The inventory's own navigation, as in the current Liquid Art: four sections, no app sidebar. */
 const INVENTORY_NAV: {
   label: string;
   icon: (p: { size?: number; className?: string }) => React.JSX.Element;
@@ -688,7 +688,7 @@ function ArtworkStatusBadge({ s }: { s: "available" | "reserved" | "sold" }) {
   );
 }
 
-/** The Artworks screen of the Liquid Artwork inventory, shown small: header card, filters, then the list. */
+/** The Artworks screen of the Liquid Art inventory, shown small: header card, filters, then the list. */
 export function ArchiveMock({
   interactive = false,
   headerActions,
