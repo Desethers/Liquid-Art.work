@@ -411,9 +411,9 @@ export default function LegalPage({ kind, lang }: { kind: "privacy" | "terms"; l
           <img
             src="/app/liquid-art.png"
             alt="Liquid Art"
-            width={1125}
-            height={648}
-            className="h-9 w-auto"
+            width={1230}
+            height={296}
+            className="h-[22px] w-auto"
           />
         </a>
         <h1 className="mt-12 font-display text-[36px] leading-[1.1] tracking-[-0.03em] text-[#111110] md:text-[44px]">

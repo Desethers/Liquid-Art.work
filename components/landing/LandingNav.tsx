@@ -65,9 +65,9 @@ export default function LandingNav({ lang = "en" }: { lang?: "en" | "fr" }) {
             <img
               src="/app/liquid-art.png"
               alt="Liquid Art"
-              width={1125}
-              height={648}
-              className="h-8 w-auto md:h-9"
+              width={1230}
+              height={296}
+              className="h-5 w-auto md:h-[22px]"
             />
           </a>
 
