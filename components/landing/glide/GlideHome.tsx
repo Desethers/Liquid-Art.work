@@ -444,8 +444,10 @@ export function GlideHero({
     >
       <div className="mx-auto flex max-w-6xl flex-col items-center pt-12 text-center md:pt-20">
         <h1
-          className={`m-0 mx-auto max-w-5xl whitespace-nowrap font-display font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] md:text-[68px] ${
-            fr ? "text-[clamp(28px,9vw,44px)]" : "text-[clamp(30px,10vw,48px)]"
+          className={`m-0 mx-auto max-w-5xl whitespace-nowrap font-display font-medium leading-[1.2] tracking-[-0.04em] text-[#111110] ${
+            fr
+              ? "text-[clamp(30px,9.5vw,46px)] md:text-[min(7.3vw,72px)]"
+              : "text-[clamp(32px,10.5vw,50px)] md:text-[min(8.1vw,72px)]"
           }`}
         >
           {/* Phones: lines break only at the <br>s, so a slot that opens never
