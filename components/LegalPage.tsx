@@ -11,7 +11,7 @@ type Lang = "en" | "fr";
 type Section = { title: string; body: ReactNode };
 
 const CONTACT_EMAIL = "bonjour@liquidart.work";
-const UPDATED = { en: "30 December 2026", fr: "30 décembre 2026" };
+const UPDATED = { en: "1 January 2027", fr: "1 janvier 2027" };
 const mail = <a href={`mailto:${CONTACT_EMAIL}`}>{CONTACT_EMAIL}</a>;
 const google = (label: string) => (
   <a href="https://developers.google.com/terms/api-services-user-data-policy">{label}</a>
@@ -64,6 +64,20 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
             our artificial intelligence provider, to produce the answer. Email addresses, phone
             numbers, private notes and purchase prices are not. If you do not use the assistant,
             nothing is passed on. The app does not read your Gmail or your WhatsApp.
+          </p>
+        ),
+      },
+      {
+        title: "Connecting ChatGPT",
+        body: (
+          <p>
+            You can connect ChatGPT to your account from the settings. ChatGPT (OpenAI) can then
+            read your contacts, works, exchanges, offers and reminders to answer you, without email
+            addresses, phone numbers, private notes or purchase prices. It can propose contacts,
+            exchanges and reminders: nothing is recorded until you accept it in the app. What
+            ChatGPT reads is then handled by OpenAI under its own terms, as is anything else you
+            give it, such as your emails. You withdraw this access at any time by removing the
+            connector in ChatGPT. If you do not connect it, nothing is passed on.
           </p>
         ),
       },
@@ -167,6 +181,21 @@ const PRIVACY: Record<Lang, { title: string; updated: string; sections: Section[
             réponse. Les adresses e-mail, les téléphones, les notes privées et les prix d’achat ne
             le sont pas. Si vous n’utilisez pas l’assistant, rien ne lui est transmis. L’app ne lit
             ni votre Gmail ni votre WhatsApp.
+          </p>
+        ),
+      },
+      {
+        title: "Relier ChatGPT",
+        body: (
+          <p>
+            Vous pouvez relier ChatGPT à votre compte depuis les réglages. ChatGPT (OpenAI) peut
+            alors lire vos contacts, vos œuvres, vos échanges, vos offres et vos rappels pour vous
+            répondre, sans les adresses e-mail, les téléphones, les notes privées ni les prix
+            d’achat. Il peut proposer des contacts, des échanges et des rappels : rien n’est
+            enregistré tant que vous ne l’acceptez pas dans l’app. Ce que ChatGPT lit est alors
+            traité par OpenAI selon ses propres conditions, comme tout ce que vous lui confiez par
+            ailleurs, vos e-mails par exemple. Vous retirez cet accès à tout moment en supprimant le
+            connecteur dans ChatGPT. Si vous ne le reliez pas, rien ne lui est transmis.
           </p>
         ),
       },
