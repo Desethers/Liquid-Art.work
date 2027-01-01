@@ -1,4 +1,4 @@
-export default function Wordmark({ className = "h-5 md:h-[22px]" }: { className?: string }) {
+export default function Wordmark({ className = "h-6 md:h-7" }: { className?: string }) {
   return (
     // eslint-disable-next-line @next/next/no-img-element
     <img
