@@ -1,5 +1,6 @@
 "use client";
 
+import Wordmark from "@/components/Wordmark";
 import { usePathname } from "next/navigation";
 import { localeHref, stripLocale, translations, useLang, type Lang } from "@/lib/lang";
 
@@ -91,11 +92,8 @@ export default function Footer() {
         <div className="mx-auto max-w-7xl py-14 md:py-20">
           <div className="grid gap-14 md:grid-cols-[minmax(240px,1fr)_minmax(0,1.5fr)] md:gap-20 lg:gap-28">
             <div>
-              <a
-                href={href("/")}
-                className="font-display text-[18px] tracking-[-0.025em] text-white"
-              >
-                Liquid Art
+              <a href={href("/")} className="inline-block">
+                <Wordmark className="h-6 brightness-0 invert" />
               </a>
               <p className="mt-5 max-w-[23rem] text-[14px] leading-[1.65] text-[#ADADAA]">
                 {t.footer.tagline}

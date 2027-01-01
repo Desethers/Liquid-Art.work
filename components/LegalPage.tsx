@@ -1,3 +1,4 @@
+import Wordmark from "@/components/Wordmark";
 import type { ReactNode } from "react";
 
 /*
@@ -436,14 +437,7 @@ export default function LegalPage({ kind, lang }: { kind: "privacy" | "terms"; l
     <main className="bg-white px-4 py-24 md:px-6 md:py-32">
       <article className="mx-auto max-w-2xl text-[15px] leading-[1.7] text-[#3F3E3B] [&_a]:underline [&_a]:underline-offset-2 [&_li]:mt-2 [&_p+p]:mt-4 [&_ul]:mt-3 [&_ul]:list-disc [&_ul]:pl-5">
         <a href={lang === "fr" ? "/fr" : "/"} className="!no-underline">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/app/liquid-art.png"
-            alt="Liquid Art"
-            width={1230}
-            height={296}
-            className="h-[22px] w-auto"
-          />
+          <Wordmark className="h-[22px]" />
         </a>
         <h1 className="mt-12 font-display text-[36px] leading-[1.1] tracking-[-0.03em] text-[#111110] md:text-[44px]">
           {page.title}

@@ -1,5 +1,6 @@
 "use client";
 
+import Wordmark from "@/components/Wordmark";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/Button";
 import ContactModal from "@/components/ContactModal";
@@ -60,15 +61,7 @@ export default function LandingNav({ lang = "en" }: { lang?: "en" | "fr" }) {
       >
         <div className="relative mx-auto flex h-9 w-full max-w-7xl items-center justify-between">
           <a href={t.home} className="transition-opacity duration-200 hover:opacity-80">
-            {/* The app's own logo (liquid-artwork-app/public/liquid-art.png). */}
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/app/liquid-art.png"
-              alt="Liquid Art"
-              width={1230}
-              height={296}
-              className="h-5 w-auto md:h-[22px]"
-            />
+            <Wordmark />
           </a>
 
           <nav className="absolute left-1/2 hidden -translate-x-1/2 items-center gap-7 md:flex">

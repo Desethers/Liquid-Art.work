@@ -1,5 +1,6 @@
 "use client";
 
+import Wordmark from "@/components/Wordmark";
 import { Button } from "@/components/ui/Button";
 import { openContact } from "@/components/landing/LandingNav";
 import LandingLanguageSwitch from "@/components/landing/LandingLanguageSwitch";
@@ -70,8 +71,8 @@ export default function LandingCtaFr() {
           <div className="mx-auto max-w-7xl py-12 md:py-8">
             <div className="grid gap-14 md:grid-cols-[minmax(240px,1fr)_minmax(0,1.5fr)] md:gap-20 lg:gap-28">
               <div>
-                <a href="/fr" className="font-display text-[18px] tracking-[-0.025em] text-white">
-                  Liquid Art
+                <a href="/fr" className="inline-block">
+                  <Wordmark className="h-6 brightness-0 invert" />
                 </a>
                 <p className="mt-5 max-w-[23rem] text-[14px] leading-[1.65] text-[#ADADAA]">
                   L’intelligence relationnelle pour vendre l’art et le design.

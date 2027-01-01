@@ -1,5 +1,6 @@
 "use client";
 
+import Wordmark from "@/components/Wordmark";
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { useLang } from "@/lib/lang";
@@ -79,11 +80,8 @@ export default function Nav() {
                 }`}
               />
             </button>
-            <a
-              href={href("/")}
-              className="w-32 shrink-0 font-display text-[15px] tracking-tight text-[#111110] md:text-base"
-            >
-              Liquid Art
+            <a href={href("/")} className="w-32 shrink-0">
+              <Wordmark />
             </a>
           </div>
 
