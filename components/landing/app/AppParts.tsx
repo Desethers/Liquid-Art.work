@@ -109,7 +109,7 @@ const L = {
     w5: "Sun Dog",
     w9: "Untitled (Horizon)",
     w10: "Study in black",
-    s1t: "Bring your contacts in.",
+    s1t: "Bring your contacts in",
     s1d: "Your address book, a spreadsheet, an export from another tool: as it is.",
     s1b: "Import contacts",
     s2t: "Bring your inventory in",
@@ -196,10 +196,10 @@ const L = {
     w5: "Parhélie",
     w9: "Sans titre (Horizon)",
     w10: "Étude en noir",
-    s1t: "Faites entrer vos contacts.",
+    s1t: "Importez vos contacts",
     s1d: "Votre carnet d’adresses, un tableur, l’export d’un autre outil : tel quel.",
     s1b: "Importer des contacts",
-    s2t: "Faites entrer votre inventaire",
+    s2t: "Ajoutez vos œuvres",
     s2d: "Depuis un tableur tel quel, ou une par une : un titre, un prix et une photo suffisent.",
     s2b: "Ajouter une œuvre",
     s3t: "Voir avec des exemples",
@@ -478,11 +478,11 @@ export function AssistantPanel({ lang, className = "" }: { lang: Lang; className
       </div>
       <div className="mt-3 flex min-h-0 flex-1 flex-col">
         <div className="space-y-4 pb-1">
-          <p className="ml-auto w-fit max-w-[85%] whitespace-pre-line break-words rounded-2xl bg-zinc-900 px-4 py-2 text-[14px] leading-relaxed text-white">
+          <p className="ml-auto w-fit max-w-[85%] whitespace-pre-line break-words rounded-[16px] bg-zinc-900 px-4 py-2 text-[14px] leading-relaxed text-white">
             {t.question}
           </p>
           <div>
-            <div className="space-y-2.5 rounded-2xl border border-zinc-200 bg-white px-4 py-3 text-[14px] leading-relaxed text-zinc-800">
+            <div className="space-y-2.5 rounded-[16px] border border-zinc-200 bg-white px-4 py-3 text-[14px] leading-relaxed text-zinc-800">
               <p>
                 <strong className="font-medium text-zinc-950">Marie Beaumont</strong>{" "}
                 {t.answerIntro}
@@ -531,7 +531,7 @@ function MomentLine({ line, last }: { line: Line; last: boolean }) {
   return (
     <li className="relative flex gap-3 pb-3 last:pb-0">
       {!last ? <span className="absolute bottom-0 left-[13px] top-7 w-px bg-zinc-200" /> : null}
-      <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg ${tone}`}>
+      <span className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-[8px] ${tone}`}>
         <Icon size={14} />
       </span>
       <div className="min-w-0 flex-1 pt-0.5">
@@ -672,21 +672,21 @@ export function ContactsList({
           </span>
         </span>
         <span className="max-sm:hidden">
-          <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
+          <span className="rounded-[8px] bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
             {group}
           </span>
         </span>
         <span className="max-sm:hidden">{last}</span>
         <span className="max-sm:hidden">
           {due ? (
-            <span className="rounded-lg bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
+            <span className="rounded-[8px] bg-zinc-100 px-2 py-0.5 text-[13px] text-zinc-700">
               {due}
             </span>
           ) : null}
         </span>
         <span className="text-right max-sm:hidden">
           {offers ? (
-            <span className="rounded-md bg-indigo-50 px-2 py-0.5 text-[13px] text-indigo-700">
+            <span className="rounded-[6px] bg-indigo-50 px-2 py-0.5 text-[13px] text-indigo-700">
               {offers}
             </span>
           ) : null}

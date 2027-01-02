@@ -110,7 +110,7 @@ export default function LandingCtaFr() {
             </div>
 
             <div className="mt-16 grid gap-3 pt-6 text-[12px] text-[#6B6A67] sm:grid-cols-[1fr_auto_1fr] sm:items-center md:mt-20">
-              <p>© 2026 Liquid Art</p>
+              <p suppressHydrationWarning>© {new Date().getFullYear()} Liquid Art</p>
               <div className="flex items-center gap-4">
                 <LandingLanguageSwitch lang="fr" />
                 <p>Paris, France</p>
