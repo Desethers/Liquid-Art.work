@@ -737,7 +737,7 @@ const card =
 const tile =
   "relative flex h-40 items-center justify-center overflow-hidden rounded-[14px] bg-zinc-100/70";
 const pill =
-  "mt-5 inline-flex h-9 w-fit items-center rounded-full bg-white px-4 text-[14px] font-medium text-zinc-950 shadow-[0_1px_2px_rgb(0_0_0/0.08)] ring-1 ring-black/[0.08]";
+  "mt-5 inline-flex min-h-9 w-fit items-center rounded-[20px] bg-white px-4 py-[7px] text-[14px] font-medium leading-[21px] text-zinc-950 shadow-[0_1px_2px_rgb(0_0_0/0.08)] ring-1 ring-black/[0.08]";
 const bar = "block h-1.5 rounded-full bg-zinc-200";
 
 function WorkLine({ n, tone }: { n: string; tone: string }) {
