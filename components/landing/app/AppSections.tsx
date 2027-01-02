@@ -191,13 +191,28 @@ const ASSISTANT_ICONS: LucideIcon[] = [MessageCircleQuestion, FileSearch, SendHo
 const DATA_ICONS: LucideIcon[] = [ArchiveRestore, BotOff, LockKeyhole, Database];
 const BEATS = [4200, 4200, 4200];
 
-/** The frame every scene sits in: the same bordered panel as before, the app's screen inside. */
-function Scene({ beat, children }: { beat: number; children: ReactNode }) {
+const SCENE_PAD = "flex justify-center px-5 pt-8 md:px-6 md:pt-10 lg:px-10";
+
+/**
+ * The frame every scene sits in: the same bordered panel as before, the app's screen inside.
+ * `tallest` is the scene that needs the most room: laid out unseen, it sets the height, so
+ * nothing is cut at any width and the frame never moves between steps.
+ */
+function Scene({
+  beat,
+  tallest,
+  children,
+}: {
+  beat: number;
+  tallest?: ReactNode;
+  children: ReactNode;
+}) {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none relative h-[400px] overflow-hidden rounded-[20px] border border-[#E8E8E6] bg-white md:h-[500px]"
+      className={`pointer-events-none relative overflow-hidden rounded-[20px] border border-[#E8E8E6] bg-white ${tallest ? "min-h-[400px] md:min-h-[500px]" : "h-[400px] md:h-[500px]"}`}
     >
+      {tallest ? <div className={`invisible ${SCENE_PAD}`}>{tallest}</div> : null}
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
           key={beat}
@@ -205,7 +220,7 @@ function Scene({ beat, children }: { beat: number; children: ReactNode }) {
           animate={{ opacity: 1, y: 0 }}
           exit={{ opacity: 0 }}
           transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-          className="absolute inset-0 flex justify-center px-5 pt-8 md:px-10 md:pt-10"
+          className={`absolute inset-0 ${SCENE_PAD}`}
         >
           {children}
         </motion.div>
@@ -343,6 +358,7 @@ function TodayRow({ c, lang }: { c: Row; lang: Lang }) {
 
 function AssistantRow({ c, lang }: { c: Row; lang: Lang }) {
   const { ref, beat, setBeat } = useBeats(BEATS);
+  const answer = <AssistantPanel lang={lang} className="w-full max-w-[380px] pb-6" />;
   // Phones: heading, scene, caption. Desktop: heading and steps left, scene right.
   return (
     <div
@@ -354,13 +370,13 @@ function AssistantRow({ c, lang }: { c: Row; lang: Lang }) {
       </div>
       <div className="md:col-start-2 md:row-span-3 md:row-start-1 md:self-center">
         {/* The answer stays on screen for the last two steps: reading it, then sending. */}
-        <Scene beat={Math.min(beat, 1)}>
+        <Scene beat={Math.min(beat, 1)} tallest={answer}>
           {beat === 0 ? (
             <div className="flex w-full flex-col justify-end pb-8">
               <AssistantBar lang={lang} className="mx-auto" />
             </div>
           ) : (
-            <AssistantPanel lang={lang} className="w-full max-w-[380px] pb-6" />
+            answer
           )}
         </Scene>
       </div>
